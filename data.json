@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T08:00:00+01:00",
+    "generated_at": "2026-11-29T08:00:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones en X al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños pactos (desde 2026-11-25) — spending-limit",
-      "polémica en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE (desde 2026-11-25) — spending-limit",
-      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares (desde 2026-11-25) — spending-limit",
-      "debate en X esta semana Desokupa okupación desalojo vecinos propietarios ley (desde 2026-11-25) — spending-limit"
+      "debate en X esta semana reacciones al mitin de Sanchez Feijoo Abascal campana elecciones generales 29N sondeos escanos Espana (desde 2026-11-26) — FALLIDA: personal-team-blocked:spending-limit",
+      "debate en X esta semana sanchismo UCO Cerdan Zapatero corrupcion PSOE Espana (desde 2026-11-26) — FALLIDA: personal-team-blocked:spending-limit",
+      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares Espana (desde 2026-11-26) — FALLIDA: personal-team-blocked:spending-limit",
+      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler Espana (desde 2026-11-26) — FALLIDA: personal-team-blocked:spending-limit"
     ],
     "stale_topics": [
       "acampada-sol",
@@ -30,11 +30,11 @@
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-11-27T08:00:00+01:00",
+    "previous_generated_at": "2026-11-28T08:00:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
     "fallback": "full",
-    "blocked_streak_days": 5,
-    "notes": "Fallback completo (0/13): la primera tanda de 4 busquedas (elecciones, sanchismo, inmigracion, okupacion) devolvio identicamente personal-team-blocked:spending-limit, lo que confirma bloqueo de cuenta (sin credito Grok / sin suscripcion) y no de forma de query. Dia 5 del bloqueo (desde el 24-11, que murio a media run con 3/13). topics, news, trends, accounts y virals se reutilizan VERBATIM del commit anterior: los 13 topicos miden como mucho el 23-11. meta.inactive_accounts queda EXACTAMENTE como estaba: sin chequeo no hay evidencia ni de actividad ni de inactividad. NO se anade snapshot a history.json: con cero medicion fresca un punto de hoy falsearia la grafica de evolucion. Recarga en https://grok.com/?_s=usage (una recarga rinde 1-2 dias operativos)."
+    "blocked_streak_days": 6,
+    "notes": "Fallback total (0/13), dia 6 del bloqueo. La primera tanda de 4 busquedas (elecciones, sanchismo, inmigracion, acampada-sol) devolvio IDENTICAMENTE personal-team-blocked:spending-limit, lo que confirma bloqueo de cuenta xAI (sin credito Grok / sin suscripcion) y no una forma de query invalida: un fallo de query-shape da 'no citations returned despite filters', nunca este error. El ultimo run con medicion real fue el 23-11 (parcial, 3/13); desde entonces 24, 25, 26, 27, 28 y 29-11 estan congelados. topics, news, trends, accounts y virals se reutilizan VERBATIM del commit anterior (mismos valores que el 28-11, que a su vez repite el 27-11): los datos visibles miden como mucho el 23-11. meta.inactive_accounts queda EXACTAMENTE como estaba: sin chequeo de actividad no hay evidencia ni de actividad ni de inactividad. NO se anade snapshot a history.json (un punto sin medicion falsearia el grafico de evolucion de 12 semanas). Unica solucion: recargar credito en https://grok.com/?_s=usage — cada recarga da 1-2 dias operativos segun el historico observado."
   },
   "topics": [
     {
