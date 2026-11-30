@@ -1,40 +1,35 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T08:00:00+01:00",
+    "generated_at": "2026-11-30T08:15:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al mitin de Sanchez Feijoo Abascal campana elecciones generales 29N sondeos escanos Espana (desde 2026-11-26) — FALLIDA: personal-team-blocked:spending-limit",
-      "debate en X esta semana sanchismo UCO Cerdan Zapatero corrupcion PSOE Espana (desde 2026-11-26) — FALLIDA: personal-team-blocked:spending-limit",
-      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares Espana (desde 2026-11-26) — FALLIDA: personal-team-blocked:spending-limit",
-      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler Espana (desde 2026-11-26) — FALLIDA: personal-team-blocked:spending-limit"
+      "debate en X esta semana reacciones al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños España (desde 2026-11-27)",
+      "debate en X esta semana sanchismo UCO Cerdán Zapatero corrupción PSOE España (desde 2026-11-27)",
+      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-11-27)",
+      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-11-27)",
+      "debate en X esta semana Desokupa okupación desalojo vecinos propietarios España (desde 2026-11-27)",
+      "debate en X esta semana independentismo Cataluña procés Puigdemont presupuestos autodeterminación (desde 2026-11-27)",
+      "debate en X esta semana memoria histórica ley nietos exhumación Franco concordia (desde 2026-11-27)",
+      "debate en X esta semana feminismo abolicionista prostitución Irene Montero ley solo sí es sí (desde 2026-11-27)",
+      "debate en X esta semana ideología woke corrección política cultura polémica España (desde 2026-11-27)",
+      "polémica en X esta semana cultura de la cancelación linchamiento digital censura Rosalía Lorca Valladolid (desde 2026-11-27)",
+      "debate en X esta semana ley trans autodeterminación menores bloqueadores protocolo Madrid (desde 2026-11-27)",
+      "debate en X esta semana despoblación España vaciada Teruel Existe incendios mundo rural (desde 2026-11-27)",
+      "tuiteros llamando fachas a PP Vox esta semana insulto político España post elecciones 29N (1er intento: respuesta truncada)",
+      "debate en X esta semana acusaciones de fascismo facha entre tuiteros españoles tras las elecciones del 29N PP Vox (desde 2026-11-27)",
+      "actividad 4 tandas de 4 handles: @profsecundario @dianitanoticias @Tagelca @elxokas / @TemplarExtre @geoestratego @13mescribano @VictorLapuente / @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost / @billkilgore_ @elmundotoday @littleragergirl @LaBugsBunnyIA (desde 2026-11-27)",
+      "tweets virales de @elxokas @Tagelca @profsecundario @billkilgore_ @armesillaconde con enlaces y engagement (desde 2026-11-27)"
     ],
-    "stale_topics": [
-      "acampada-sol",
-      "sanchismo",
-      "inmigracion",
-      "okupacion",
-      "independentismo",
-      "memoria",
-      "feminismo",
-      "woke",
-      "cultura-cancelacion",
-      "ley-trans",
-      "elecciones",
-      "espana-vaciada",
-      "facha"
-    ],
+    "stale_topics": [],
     "inactive_accounts": [
       "@dianitanoticias",
-      "@elxokas",
       "@VictorLapuente",
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-11-28T08:00:00+01:00",
+    "previous_generated_at": "2026-11-29T08:00:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
-    "fallback": "full",
-    "blocked_streak_days": 6,
-    "notes": "Fallback total (0/13), dia 6 del bloqueo. La primera tanda de 4 busquedas (elecciones, sanchismo, inmigracion, acampada-sol) devolvio IDENTICAMENTE personal-team-blocked:spending-limit, lo que confirma bloqueo de cuenta xAI (sin credito Grok / sin suscripcion) y no una forma de query invalida: un fallo de query-shape da 'no citations returned despite filters', nunca este error. El ultimo run con medicion real fue el 23-11 (parcial, 3/13); desde entonces 24, 25, 26, 27, 28 y 29-11 estan congelados. topics, news, trends, accounts y virals se reutilizan VERBATIM del commit anterior (mismos valores que el 28-11, que a su vez repite el 27-11): los datos visibles miden como mucho el 23-11. meta.inactive_accounts queda EXACTAMENTE como estaba: sin chequeo de actividad no hay evidencia ni de actividad ni de inactividad. NO se anade snapshot a history.json (un punto sin medicion falsearia el grafico de evolucion de 12 semanas). Unica solucion: recargar credito en https://grok.com/?_s=usage — cada recarga da 1-2 dias operativos segun el historico observado."
+    "notes": "Recuperacion tras 6 dias de bloqueo por credito xAI (24-29 nov congelados). 13/13 topicos medidos en fresco hoy. El primer intento de 'facha' devolvio una respuesta truncada (titulo + citas, sin analisis) y se rehizo con otro enfoque: NO se marca stale. @elxokas vuelve a estar activo (post viral del 29-N) y sale de inactive_accounts; siguen inactivas @dianitanoticias, @VictorLapuente, @elmundotoday y @littleragergirl (ventana 27-30 nov sin posts detectables). La tanda de actividad de @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost se trunco en el primer intento y se repitio con 3 handles, con datos completos. @TemplarExtre se sigue resolviendo como @TemplarExtrem. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
   },
   "topics": [
     {
@@ -43,23 +38,23 @@
       "icon": "⛺",
       "tag": "🔥 Tendencia moderada",
       "tagClass": "tag-moderate",
-      "intensity": 66,
-      "momentum": 45,
-      "momentumDir": "left",
-      "summary": "Sin nueva acampada en Puerta del Sol: la conversación vive de los ecos de la huelga de vivienda (~115 detenidos y oleada represiva), de la ILP contra el sinhogarismo nacida del 26S y de una carta abierta en El Salto que exige responsabilidad al Sindicato de Inquilinas por quienes sufrieron las consecuencias. La derecha rentabiliza la baja asistencia a las manifestaciones.",
-      "quote": "«Invocar a la huelga y a una escalada en la presión debería conllevar una responsabilidad equivalente con quienes sufren las consecuencias» — carta abierta en El Salto.",
+      "intensity": 78,
+      "momentum": 58,
+      "momentumDir": "right",
+      "summary": "La acampada del Sindicato de Inquilinas pasa de hito social a chivo expiatorio: parte de la izquierda la culpa de precipitar el adelanto y regalar el Gobierno a PP y Vox. El sindicato responde con «gobierne quien gobierne, la vivienda se defiende» y llama a seguir organizándose.",
+      "quote": "«Gobierne quien gobierne, la vivienda se defiende» — @InquilinatoMad, 30-N, tras la victoria de la derecha.",
       "details": [
         [
           "Volumen en X",
-          "Moderado, en descenso"
+          "Alto por la resaca electoral"
         ],
         [
           "Sentimiento",
-          "Dividido; crítica interna en la izquierda"
+          "Reproches cruzados en la izquierda"
         ],
         [
           "Impulsado por",
-          "Huelga de vivienda, ILP y carta en El Salto"
+          "Debate sobre el «decreto Maricarmen»"
         ]
       ]
     },
@@ -72,20 +67,20 @@
       "intensity": 96,
       "momentum": 93,
       "momentumDir": "right",
-      "summary": "La UCO marca la semana: Cerdán entregó acta y carnet tras quedar asociado a la trama Ábalos-Koldo, y Zapatero aparece con las joyas halladas en su despacho y el caso Plus Ultra —rescate público de 53 millones y ~530.000 € en comisiones— mientras Sánchez admite en Salvados que fue «un golpe muy duro» y que pensó en dimitir y convocar elecciones anticipadas. La oposición lo martillea como «patrón» de corrupción sistémica (Koldo, Ábalos, Begoña Gómez, David Sánchez) en plena campaña, con la UCO como amenaza próxima a más figuras del PSOE y fugas de voto PP→Vox tras el informe sobre Cerdán.",
-      "quote": "«Cerdán entregó el acta y el carnet; Zapatero, las joyas y el Plus Ultra: 530.000 €» — listado viral de casos anti-PSOE",
+      "summary": "El relato dominante es el «día 1 después del sanchismo»: UCO, Justicia y prensa como las tres patas de la caída. Zapatero y el caso de las joyas con Pepe Bono como presunto intermediario, Cerdán y Koldo-Ábalos copan los hilos, con el calendario judicial como próximo episodio.",
+      "quote": "«La UCO, la Justicia y la Prensa libre son las 3 patas de la caída histórica del sanchismo» — hilo viral del 30-N.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto, la corrupción del PSOE es el martillo de campaña"
+          "Muy alto y sostenido"
         ],
         [
           "Sentimiento",
-          "Crítico casi unánime, sin contraataque visible del PSOE"
+          "Crítico y celebrador"
         ],
         [
           "Impulsado por",
-          "UCO sobre Cerdán, joyas y Plus Ultra de Zapatero, entrevista en Salvados"
+          "Caso joyas de Zapatero, Cerdán, Ábalos"
         ]
       ]
     },
@@ -96,22 +91,22 @@
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
       "intensity": 97,
-      "momentum": 92,
+      "momentum": 95,
       "momentumDir": "right",
-      "summary": "El Hierro y Ceuta monopolizan la conversación: cinco cayucos en un solo domingo en La Restinga, casi 13.000 llegadas en noviembre y un +39,4% de inmigración irregular que contradice el relato del Gobierno. Circulan los traslados a la Península en «aviones-patera» (28 en noviembre) y las acusaciones de que Interior no contabiliza los saltos de Ceuta.",
-      "quote": "«Ceuta sigue invadida. Y El Hierro no puede soportar más presión migratoria. Mientras tanto, Sánchez y Víctor Torres bailan sobre el drama» — @rosadiezglez.",
+      "summary": "El Hierro desbordado: más de 2.000 personas en un solo día y cifras mensuales que superan la población de la isla. La inmigración se lee ya como causa directa del castigo al PSOE, con exigencias de expulsiones, militarización de Ceuta y fin de las regularizaciones.",
+      "quote": "«Más de 2.100 personas en un día en El Hierro, una isla de 11.000 habitantes» — dato que arrasa en los hilos del 29-30-N.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto, sostenido toda la semana"
+          "Muy alto, pico el 27-28-N"
         ],
         [
           "Sentimiento",
-          "Crítico dominante"
+          "Indignación y exigencia de control"
         ],
         [
           "Impulsado por",
-          "Cayucos en El Hierro y saltos en Ceuta"
+          "Récord de cayucos en El Hierro y Ceuta"
         ]
       ]
     },
@@ -121,23 +116,23 @@
       "icon": "🏠",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 84,
+      "intensity": 88,
       "momentum": 85,
       "momentumDir": "right",
-      "summary": "Una resolución judicial que facilita desalojos aunque el okupa exija «negociación extrajudicial» reaviva el debate: los propietarios celebran que «los okupas pierden su as legal» y Desokupa —con Dani Esteve al frente de «Desokupa News»— se consolida como símbolo polarizador, héroe para unos y «paramilitar» para otros. Feijóo promete desalojo en 48 horas si gobierna y el argumentario pro-desalojo se mezcla con la defensa de los pequeños propietarios frente a inquiokupas y morosos, mientras la izquierda lo ata a la violencia de Vox y recircula audios antiguos de Esteve prometiendo okupar pisos.",
-      "quote": "«Los okupas pierden el 'as' legal que tenían para evitar desahucios» — @elEconomistaes",
+      "summary": "PP promete desalojo en 48 horas y Vox en 24, con exención de suministros e impuestos para el propietario. El meme de «llamar a Desokupa para desalojar La Moncloa» explota tras el escrutinio y convive con el caso de Nines, la vecina del Barrio del Pilar a la que un fondo buitre trata de okupa.",
+      "quote": "«Feijóo ya tiene los escaños. Ahora falta saber si Sánchez le entrega las llaves o le toca llamar a Desokupa» — @jaimeporta, 30-N.",
       "details": [
         [
           "Volumen en X",
-          "Alto, con el giro judicial y los vídeos de Desokupa"
+          "Alto, en subida"
         ],
         [
           "Sentimiento",
-          "Pro-propietario mayoritario; Desokupa divide"
+          "Pro-propietario dominante"
         ],
         [
           "Impulsado por",
-          "Resolución judicial sobre desahucios y la promesa de Feijóo (48h)"
+          "Propuestas PP/Vox y meme Desokupa-Moncloa"
         ]
       ]
     },
@@ -147,23 +142,23 @@
       "icon": "🗺️",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 83,
+      "intensity": 85,
       "momentum": 78,
       "momentumDir": "right",
-      "summary": "La entrevista de Puigdemont en El Mundo es el detonante: describe a Sánchez como «amoral» con «ambición desmedida» y presume de haber arrancado la amnistía con 7 votos «para derrotar a España», lo que Vox quiere llevar a la Fiscalía como cohecho, prevaricación y traición. El constitucionalismo lo lee como confesión del «pacto bastardo» y enlaza con la prórroga presupuestaria (más de 1.000 días sin PGE) y la financiación singular congelada, mientras parte del independentismo lo critica como «tiro en el pie» en plena campaña. Sánchez lo despacha riendo en Salvados.",
-      "quote": "«Describió a Sánchez como 'amoral' y presumió de sacar la amnistía para 'derrotar a España'» — entrevista de Puigdemont en El Mundo",
+      "summary": "Con PP+Vox en mayoría, el independentismo pierde el chantaje parlamentario que sostuvo a Sánchez. Todo mira al 12-D, cuando Puigdemont anuncia su vuelta «sin pedir permiso ni perdón», y al 17-D con su hoja de ruta; Junts habla de «tercer bloque» mientras ERC se queda sin palancas.",
+      "quote": "«Vuelvo el 12 de diciembre, sin pedir permiso ni perdón» — anuncio de Puigdemont que reactiva el debate del procés.",
       "details": [
         [
           "Volumen en X",
-          "Alto, con pico tras la entrevista de El Mundo"
+          "Alto y en ascenso"
         ],
         [
           "Sentimiento",
-          "Crítico con las cesiones; independentismo dividido"
+          "Expectación y rechazo cruzado"
         ],
         [
           "Impulsado por",
-          "Entrevista de Puigdemont y las denuncias de Vox a la Fiscalía"
+          "Retorno de Puigdemont y fin del bloque de investidura"
         ]
       ]
     },
@@ -173,23 +168,23 @@
       "icon": "📜",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 85,
-      "momentum": 79,
+      "intensity": 88,
+      "momentum": 82,
       "momentumDir": "right",
-      "summary": "El 51 aniversario de la muerte de Franco (20-N) y la campaña del 29-N reactivan el choque memoria vs «concordia»: la marcha de Falange ante Ferraz (autorizada por un juez pese a la oposición de la Delegación del Gobierno) y la Ley de Nietos con el voto exterior como combustible real —acusaciones de «pucherazo», urnas sin custodia policial y nacionalizaciones masivas en Argentina. PP y Vox proponen derogar la Ley de Memoria Democrática por una Ley de Concordia, que la izquierda tacha de «negacionismo de la dictadura disfrazado», mientras los beneficiarios de la ley se movilizan para votar en consulados.",
-      "quote": "«Ante una dictadura no cabe la equidistancia. El 29N elige recordar» — César Luena (PSOE)",
+      "summary": "El PP confirma que derogará la Ley de Memoria Democrática y la sustituirá por una Ley de Concordia; Vox habla de «superar» las leyes de memoria. En paralelo, la derecha pide auditoría de la Ley de Nietos («coladero», ~163.000 nacionalidades) y reaparece el debate sobre devolver los restos de Franco a Cuelgamuros.",
+      "quote": "«No podemos volver a una España que censure a Lorca» — Luis García Montero, citado en miles de hilos.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto, con el 20-N y el voto exterior de los 'nietos'"
+          "Muy alto post-29N"
         ],
         [
           "Sentimiento",
-          "Denuncia de pucherazo contra defensa de la memoria"
+          "Máxima polarización"
         ],
         [
           "Impulsado por",
-          "20-N, marcha de Falange y el censo de la Ley de Nietos"
+          "Derogación anunciada y auditoría de la Ley de Nietos"
         ]
       ]
     },
@@ -197,25 +192,25 @@
       "id": "feminismo",
       "name": "Feminismo Radical",
       "icon": "⚡",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 70,
-      "momentum": 62,
+      "tag": "🔥 Tendencia alta",
+      "tagClass": "tag-hot",
+      "intensity": 82,
+      "momentum": 72,
       "momentumDir": "right",
-      "summary": "El 25-N y la campaña ponen el feminismo en primera línea: las abolicionistas vascas movilizan «si no es abolicionista, no es feminismo» e Irene Montero reivindica el feminismo con alto engagement tras los asesinatos machistas. La ley del solo sí es sí vuelve como arma contra ella —1.233 rebajas de condena y 126 excarcelaciones se repiten en cada reply— mientras el contra-discurso pro-trabajo sexual ataca el abolicionismo por criminalizar a las trabajadoras y el «Plan Camino». El choque es entre abolicionismo, crítica a Montero y la disputa sobre qué feminismo centra la agenda.",
-      "quote": "«Si apartas al feminismo, crece el machismo» — Irene Montero tras los asesinatos machistas",
+      "summary": "Irene Montero deja la política institucional tras el fracaso de Podemos y su legado se convierte en el ajuste de cuentas de la semana: el «solo sí es sí», las reducciones de penas y el vídeo del «calladita» de Xokas, con 118K likes. Las abolicionistas, por su parte, cargan contra la izquierda por no llevar agenda real contra la prostitución.",
+      "quote": "«Hola Irene. Sólo quería reírme de ti públicamente. Nosotros ganamos, tú perdiste... Y tú calladita 🤫» — @elxokas, 118,9K likes y 1,9M de views.",
       "details": [
         [
           "Volumen en X",
-          "Moderado-alto, con el 25-N y Montero como ejes"
+          "Muy alto, pico el 29-N"
         ],
         [
           "Sentimiento",
-          "Crítico con Montero y la ley del solo sí es sí"
+          "Mofa en derecha, autocrítica en izquierda"
         ],
         [
           "Impulsado por",
-          "Movilización abolicionista del 25-N y la ley del solo sí es sí"
+          "Salida de Montero y balance del solo sí es sí"
         ]
       ]
     },
@@ -223,25 +218,25 @@
       "id": "woke",
       "name": "Wokismo / Ideología Woke",
       "icon": "🌿",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 78,
-      "momentum": 72,
+      "tag": "🔥 Tendencia alta",
+      "tagClass": "tag-hot",
+      "intensity": 84,
+      "momentum": 84,
       "momentumDir": "right",
-      "summary": "El anti-woke domina el engagement: el juez Eutimius viraliza un vídeo contra el «migrante» en vez de «inmigrante ilegal» (1.400+ likes) y las críticas se extienden al casting de la Odisea de Nolan, a GTA 6 y a The Rings of Power como «basura woke». El nuevo partido vasco Euskal Langileen Ezkerra («rechaza la moda woke») y la polémica de Nancy Mace («ni el maquillaje ni las hormonas convierten a un hombre en mujer») alimentan la narrativa de la «muerte del woke», mientras la izquierda defiende que el término es un comodín para descalificar cualquier progresismo.",
-      "quote": "«Ni el maquillaje ni las hormonas convierten a un hombre en mujer» — Nancy Mace, viral esta semana",
+      "summary": "El 29-N se lee como «el fin del experimento woke»: fin del Ministerio de Igualdad, revisión de ayudas al cine y a la cultura y reversión de lo que Vox llama hegemonía gramsciana. La izquierda debate si el exceso identitario le costó la clase trabajadora o si todo fue xenofobia.",
+      "quote": "«El experimento woke terminó en aborto natural» — post viral de @webmty_com celebrando el resultado del 29-N.",
       "details": [
         [
           "Volumen en X",
-          "Alto, con el vídeo de Eutimius y la polémica woke del entretenimiento"
+          "Muy alto"
         ],
         [
           "Sentimiento",
-          "Anti-woke dominante en engagement"
+          "Triunfalismo anti-woke"
         ],
         [
           "Impulsado por",
-          "Eutimius, casting de Nolan, GTA 6 y Nancy Mace"
+          "Promesas culturales de PP y Vox"
         ]
       ]
     },
@@ -251,23 +246,23 @@
       "icon": "🔇",
       "tag": "🔥 Tendencia moderada",
       "tagClass": "tag-moderate",
-      "intensity": 68,
-      "momentum": 50,
-      "momentumDir": "center",
-      "summary": "La suspensión de obras sobre Lorca en Valladolid (gobierno PP-Vox) y la retirada de cinco piezas en Pinto (PP) reactivan el marco de la censura cultural: Lola Herrera alerta del «peligro de la vuelta a la censura» y la izquierda denuncia la cancelación de memoria histórica, feminismo y anarquismo con dinero público. El lado conservador lo tacha de bulo de la «sanchosfera» —Pinto desmiente y recuerda que abrió temporada con una obra de Lorca— e invierte el argumento: la verdadera cultura de la cancelación es de la izquierda contra disidentes.",
-      "quote": "«Cancelan memoria histórica, feminismo, anarquismo y a Lorca» — hilo de @DinaBousselham sobre las obras retiradas",
+      "intensity": 74,
+      "momentum": 40,
+      "momentumDir": "left",
+      "summary": "El eje se invierte: la polémica ya no es la cancelación «woke» sino la censura desde el poder. El Ayuntamiento de Pinto (PP) suspende cinco obras de Lorca y Castilla y León cancela una obra teatral sobre el poeta, con listas virales de «censuras» de gobiernos de derecha.",
+      "quote": "«Una compañía denuncia que el Ayuntamiento de Pinto ha suspendido cinco obras de Lorca por su crítica contra el fascismo» — @sextaNoticias.",
       "details": [
         [
           "Volumen en X",
-          "Moderado-alto, con Lorca/Valladolid y Pinto como detonante"
+          "Moderado-alto"
         ],
         [
           "Sentimiento",
-          "Dividido: censura ideológica contra bulo electoral"
+          "Acusación de censura institucional"
         ],
         [
           "Impulsado por",
-          "Suspensión de obras de Lorca en Valladolid y Pinto, y Lola Herrera"
+          "Obras de Lorca canceladas en Pinto y CyL"
         ]
       ]
     },
@@ -275,25 +270,25 @@
       "id": "ley-trans",
       "name": "Ley Trans",
       "icon": "⚧️",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 77,
-      "momentum": 75,
+      "tag": "🔥 Tendencia alta",
+      "tagClass": "tag-hot",
+      "intensity": 80,
+      "momentum": 80,
       "momentumDir": "right",
-      "summary": "El vídeo de una tertulia con dos hombres gays criticando la autodeterminación desde los 14 años reaviva el debate, con miles de likes y el choque entre «LGBT de derecha» y el activismo mainstream. El PP promete revisar la autodeterminación registral y aplicar el sexo biológico en el deporte femenino, mientras los críticos citan la Cass Review y los bloqueadores como «no inocuos». Los defensores niegan la «mutilación de niños», recuerdan que las cirugías en menores están muy restringidas y atacan las reformas autonómicas de Ayuso en Madrid como recortes.",
-      "quote": "«Proteger a los menores no es discriminar» — argumento crítico con la autodeterminación a los 14 años",
+      "summary": "Con mayoría absoluta, la Ley Trans estatal de 2023 queda a tiro de reforma: el PP habla de revisar la autodeterminación registral y blindar a los menores, Vox de derogación. El precedente es Madrid, donde la ley autonómica ya exige apoyo de salud mental para hormonas en menores y el TC anuló varios preceptos.",
+      "quote": "«Derogar la ley trans. Pagarán con cárcel el daño a miles de menores» — post de @womaninfight, uno de los más compartidos del eje.",
       "details": [
         [
           "Volumen en X",
-          "Alto, con el vídeo de la tertulia gay-crítica"
+          "Alto, en subida"
         ],
         [
           "Sentimiento",
-          "Crítico con la medicalización; defensa minoritaria de la ley"
+          "Ofensiva contra la autodeterminación"
         ],
         [
           "Impulsado por",
-          "Vídeo de la tertulia, promesas del PP y la Cass Review"
+          "Reforma de Madrid 2023 y mayoría PP-Vox"
         ]
       ]
     },
@@ -304,10 +299,10 @@
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
       "intensity": 99,
-      "momentum": 87,
+      "momentum": 92,
       "momentumDir": "right",
-      "summary": "Recta final del 29-N con la campaña en máximos: Sánchez llenó el Centro de Convenciones de Córdoba (~5.000 personas, gente fuera) con el «soy garrapatero y zurdo» y la actuación de la cantante palestina Miriam Toukan, mientras Feijóo cancela actos para ir a platós y Abascal llama a una «movilización gigantesca» el 29-N.",
-      "quote": "«Soy garrapatero y zurdo» — Sánchez en Córdoba, el clip más compartido del mitin, contestado por la derecha con el baile de la pancarta de Adamuz y la presencia de Toukan.",
+      "summary": "El 29-N rompe ocho años de sanchismo: PP ronda los 132 escaños y Vox los 52, con mayoría absoluta y participación récord (~79,5%). X vive una resaca triunfal de la derecha mezclada con el duelo de la izquierda, que busca culpables entre Montero, el Sindicato de Inquilinas y su propia campaña.",
+      "quote": "«Hemos esquivado una bala» — @profsecundario, 29-N, uno de los posts más compartidos de la noche (1,5K likes).",
       "details": [
         [
           "Volumen en X",
@@ -315,11 +310,11 @@
         ],
         [
           "Sentimiento",
-          "Muy polarizado; euforia de la derecha con los sondeos"
+          "Euforia en derecha, duelo en izquierda"
         ],
         [
           "Impulsado por",
-          "Sondeos PP+Vox 190-197 y mitin de Córdoba"
+          "Escrutinio 29-N, discursos de Montero y Abascal"
         ]
       ]
     },
@@ -329,23 +324,23 @@
       "icon": "🏘️",
       "tag": "📌 Estable",
       "tagClass": "tag-stable",
-      "intensity": 55,
-      "momentum": 50,
-      "momentumDir": "center",
-      "summary": "Teruel Existe propone al menos 4 viviendas públicas por pueblo para fijar población y critica los macroparques eólicos del Clúster Maestrazgo, mientras PSOE y PP son acusados de esconder el drama de la despoblación —ausente del cara a cara— y el tema pierde fuelle electoral («poca población, pocos votos»). El vínculo técnico que más circula es el de despoblación → combustible forestal → megaincendios, con expertos pidiendo una «nueva inteligencia territorial» y gestión activa del monte en vez de solo más aviones.",
-      "quote": "«Una ley de despoblación sin servicios es solo papel» — PP de Guadalajara",
+      "intensity": 62,
+      "momentum": 60,
+      "momentumDir": "right",
+      "summary": "El voto rural se lee como factor del vuelco a la derecha y Teruel Existe se queda fuera («no ha podido ser», admite). La izquierda acusa al PP de 40 años de despoblación e incendios en Castilla y León mientras la derecha promete 0% de impuesto en vivienda habitual y un Mecanismo Rural de Garantía.",
+      "quote": "«No ha podido ser. Seguiremos defendiendo esta provincia» — @TeruelExiste_, tras quedarse sin representación el 29-N.",
       "details": [
         [
           "Volumen en X",
-          "Moderado, disperso y muy territorial"
+          "Moderado"
         ],
         [
           "Sentimiento",
-          "Reivindicativo, sin choque frontal"
+          "Frustración rural y reproche político"
         ],
         [
           "Impulsado por",
-          "Propuestas de Teruel Existe y el debate despoblación-incendios"
+          "Fracaso de Teruel Existe y voto rural"
         ]
       ]
     },
@@ -353,129 +348,130 @@
       "id": "facha",
       "name": "Facha / Insulto Político",
       "icon": "🗣️",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 77,
-      "momentum": 40,
+      "tag": "🔥 Tendencia alta",
+      "tagClass": "tag-hot",
+      "intensity": 85,
+      "momentum": 45,
       "momentumDir": "left",
-      "summary": "«Facha» es el insulto comodín de la campaña: un vídeo «troleando a un facha» supera los 19.000 likes y un millón de views, y Podemos contrapone «si entra Podemos, sale un fascista de PP y Vox». La derecha denuncia el vaciado del término —«todo es facha»— e incluso habla de delito de odio contra los 3 millones de votantes de Vox, mientras recuerda la hipocresía de Sánchez pidiendo no «deshumanizar al rival». El término funciona como grito de guerra identitario, no como análisis histórico.",
-      "quote": "«Llamar fachas a 3 millones de votantes de Vox es delito de odio» — @Danielbetico72",
+      "summary": "El insulto se dispara tras la mayoría absoluta: «ha pasado el fascismo en España como en 1939» (Petro, miles de likes) frente a la respuesta de la derecha de que llamar facha a todo vació la palabra y les costó las elecciones. La Falange real sacó ~7.800 votos y cero escaños.",
+      "quote": "«Gritos de “Viva Franco” en la celebración de VOX. El fascismo fusiló a gente y os habéis olvidado» — @rupertroupert, +20K likes.",
       "details": [
         [
           "Volumen en X",
-          "Alto, escalando con la campaña"
+          "Muy alto, pico 29-30-N"
         ],
         [
           "Sentimiento",
-          "Insulto cruzado y deshumanización mutua"
+          "Acusación mutua de extremismo"
         ],
         [
           "Impulsado por",
-          "Campaña del 29-N y el vídeo viral «troleando a un facha»"
+          "Victoria PP-Vox y reacciones internacionales"
         ]
       ]
     }
   ],
   "news": [
     {
-      "title": "Sánchez llena Córdoba en el mitin más comentado de la campaña: «soy garrapatero y zurdo»",
-      "date": "23 nov 2026",
-      "summary": "El Centro de Convenciones de Córdoba se quedó pequeño (~5.000 personas, gente fuera) en el acto central del PSOE, con la actuación de la cantante palestina Miriam Toukan y el lema «Córdoba no vuelve atrás». La derecha respondió con el vídeo del baile junto a la pancarta de Adamuz, acusaciones de blanquear «terrorismo yihadista» y el lapsus de las urnas «verdes».",
-      "source": "ABC / La Voz del Sur / X",
+      "title": "PP y Vox suman mayoría absoluta en el 29-N con una participación récord del 79,5%",
+      "date": "29 nov 2026",
+      "summary": "El PP de Feijóo ronda los 132 escaños y Vox los 52, suficiente para gobernar sin socios. Sánchez reconoce la derrota tras ocho años y Podemos se hunde, dejando a Irene Montero fuera de la política institucional. Es la primera vez que Vox entra con peso real en el Gobierno de España.",
+      "source": "Escrutinio 29-N / X",
       "tags": [
         "Elecciones",
-        "PSOE"
+        "PP",
+        "Vox"
       ]
     },
     {
-      "title": "Sondeos de la recta final: PP ~20 escaños por delante y PP+Vox en 190-197",
-      "date": "23 nov 2026",
-      "summary": "Sociométrica-El Español, El Debate y el votómetro de The Objective coinciden en dar al PP unos 3 puntos y ~20 escaños de ventaja sobre el PSOE, con Vox en tercera posición con ~62 escaños y ~18% del voto. PP+Vox superarían la mayoría absoluta de 176 y algunos análisis hablan de más de 200 escaños, mientras el PSOE repunta levemente y se abre el debate sobre voto útil y el CERA.",
-      "source": "El Debate / El Español / X",
+      "title": "El PP anuncia la derogación de la Ley de Memoria Democrática y una «Ley de Concordia»",
+      "date": "30 nov 2026",
+      "summary": "La medida programática del PP sustituiría la ley de 2022 por un marco que «proteja la investigación histórica y el legado de la Transición», sin «adoctrinamiento». Vox va más allá y habla de «superar» las leyes de memoria. En paralelo crece la exigencia de auditar la Ley de Nietos y reaparece la idea de devolver los restos de Franco a Cuelgamuros.",
+      "source": "PP / X",
       "tags": [
-        "Elecciones",
-        "Sondeos"
+        "Memoria Histórica",
+        "Ley de Concordia"
       ]
     },
     {
-      "title": "El Hierro encadena cayucos y la ruta canaria roza las 13.000 llegadas en noviembre",
-      "date": "23 nov 2026",
-      "summary": "Cinco cayucos llegaron a La Restinga en un solo domingo y otros cuatro a Tenerife, con más de 800 personas en siete embarcaciones en una jornada. La inmigración irregular sube un 39,4% (sin Ceuta) frente al relato de reducción del Gobierno, y se documentan 28 «aviones-patera» de traslado a la Península solo en noviembre.",
-      "source": "Alerta Global 24H / RTVE / X",
+      "title": "El Hierro cierra noviembre con récord de cayucos: más de 2.000 personas en un solo día",
+      "date": "29 nov 2026",
+      "summary": "Una quincena de embarcaciones llegó en una sola jornada a La Restinga y el mes supera las 13.000-16.000 llegadas a Canarias, por encima de la población de la propia isla. El récord se produce justo antes del 29-N y se convierte en el argumento central del castigo electoral al PSOE en materia migratoria.",
+      "source": "El Español / X",
       "tags": [
         "Inmigración",
         "Canarias"
       ]
     },
     {
-      "title": "Ceuta: la derecha acusa a Interior de no contabilizar los saltos de la valla",
-      "date": "22 nov 2026",
-      "summary": "Rosa Díez y cuentas de alerta local denuncian un goteo constante de entradas irregulares en Ceuta que no aparecería en las estadísticas oficiales, con intentos de colarse en autobuses y saltos a la valla. En el debate a ocho de RTVE, Vox fue acusado de monotema por repetir «Ceuta, inmigración» en cada intervención.",
-      "source": "El Faro de Ceuta / X",
+      "title": "Puigdemont anuncia su vuelta a Cataluña el 12 de diciembre «sin pedir permiso ni perdón»",
+      "date": "29 nov 2026",
+      "summary": "El expresident planea un acto de masas el 12-D y un discurso de hoja de ruta el 17-D amparado en la amnistía. Con PP y Vox en mayoría absoluta, Junts pierde la capacidad de condicionar investiduras y el debate se divide entre quienes ven el procés desactivado y quienes anticipan un «procés 2.0».",
+      "source": "Mundiario / X",
       "tags": [
-        "Inmigración",
-        "Ceuta"
+        "Independentismo",
+        "Puigdemont"
       ]
     },
     {
-      "title": "Huelga de vivienda: ~115 detenidos y carta abierta al Sindicato de Inquilinas",
-      "date": "22 nov 2026",
-      "summary": "La escalada por la vivienda deja una oleada represiva con unos 115 detenidos y movilizaciones en Madrid, Zaragoza, Barcelona, Alicante, Valencia y Castelló bajo el lema «la vida por encima del beneficio». Una carta abierta en El Salto reprocha al sindicato la responsabilidad sobre quienes sufrieron las consecuencias, mientras del entorno del 26S sale una ILP contra el sinhogarismo.",
-      "source": "Público / El Salto / X",
+      "title": "Irene Montero deja la política y su legado del «solo sí es sí» centra el ajuste de cuentas",
+      "date": "29 nov 2026",
+      "summary": "La exministra de Igualdad abandona la política institucional tras el batacazo de Podemos. En X se mezclan las burlas de alto engagement (el «calladita» de Xokas supera los 118.000 likes) con el balance de las reducciones de penas y la autocrítica de las feministas abolicionistas, que reprochan a la izquierda no haber llevado una agenda real contra la prostitución.",
+      "source": "X / esDiario",
       "tags": [
-        "Vivienda",
-        "Acampada de Sol"
+        "Feminismo",
+        "Podemos"
       ]
     }
   ],
   "trends": [
     {
-      "name": "Elecciones 29-N / sondeos",
+      "name": "Elecciones 29-N / mayoría PP-Vox",
       "change": "up",
-      "pct": "+4%",
-      "detail": "Sondeos de PP+Vox en 190-197 y el mitin de Córdoba de Sánchez como pico del ciclo."
+      "pct": "+6%",
+      "detail": "Escrutinio, investidura y reparto de escaños dominan el timeline."
+    },
+    {
+      "name": "Sanchismo / UCO-Cerdán",
+      "change": "up",
+      "pct": "+9%",
+      "detail": "«Día 1 después del sanchismo» y calendario judicial (joyas de Zapatero, Cerdán)."
     },
     {
       "name": "Inmigración / El Hierro y Ceuta",
       "change": "up",
-      "pct": "+3%",
-      "detail": "Cinco cayucos en un domingo en La Restinga y el +39,4% de inmigración irregular."
+      "pct": "+5%",
+      "detail": "Récord de cayucos y lectura electoral del castigo al PSOE."
+    },
+    {
+      "name": "Memoria histórica / Ley de Concordia",
+      "change": "up",
+      "pct": "+8%",
+      "detail": "Derogación anunciada y auditoría de la Ley de Nietos."
+    },
+    {
+      "name": "Ley trans / reforma",
+      "change": "up",
+      "pct": "+7%",
+      "detail": "Mayoría absoluta abre la puerta a reformar la autodeterminación."
+    },
+    {
+      "name": "Okupación / Desokupa-Moncloa",
+      "change": "up",
+      "pct": "+4%",
+      "detail": "Plazos de desalojo de PP y Vox más el meme de desalojar La Moncloa."
     },
     {
       "name": "Acampada de Sol / Inquilinas",
       "change": "down",
-      "pct": "-9%",
-      "detail": "Sin acampada activa: quedan la huelga de vivienda, la ILP y la carta abierta en El Salto."
+      "pct": "-6%",
+      "detail": "De hito social a chivo expiatorio de la derrota de la izquierda."
     },
     {
-      "name": "Sanchismo / UCO-Cerdán",
-      "change": "stable",
-      "pct": "0%",
-      "detail": "Sin medición fresca este run (créditos xAI agotados a media ejecución); se mantiene el valor del 23-N."
-    },
-    {
-      "name": "Independentismo / Puigdemont",
-      "change": "stable",
-      "pct": "0%",
-      "detail": "Sin medición fresca este run (créditos xAI agotados a media ejecución); se mantiene el valor del 23-N."
-    },
-    {
-      "name": "Memoria histórica / Ley de Nietos",
-      "change": "stable",
-      "pct": "0%",
-      "detail": "Sin medición fresca este run (créditos xAI agotados a media ejecución); se mantiene el valor del 23-N."
-    },
-    {
-      "name": "Okupación / Desokupa",
-      "change": "stable",
-      "pct": "0%",
-      "detail": "Sin medición fresca este run (créditos xAI agotados a media ejecución); se mantiene el valor del 23-N."
-    },
-    {
-      "name": "Facha / insulto político",
-      "change": "stable",
-      "pct": "0%",
-      "detail": "Sin medición fresca este run (créditos xAI agotados a media ejecución); se mantiene el valor del 23-N."
+      "name": "España vaciada / Teruel Existe",
+      "change": "down",
+      "pct": "-4%",
+      "detail": "Teruel Existe se queda fuera y el foco pasa a los pactos de investidura."
     }
   ],
   "accounts": [
@@ -484,162 +480,162 @@
       "name": "Profe de historia",
       "category": "Muy derecha",
       "color": "#003399",
-      "desc": "Doctor en Historia y profesor de secundaria (~61,6K seguidores). 22 nov: anunció que MANTIENE la cuenta (7k+ likes) tras el vaivén por el impacto en su mujer; se centrará en educación y cultura dejando la «política dura» para otros espacios."
+      "desc": "Doctor en Historia y profesor (~61,6K seguidores). Activo 29-30 nov: «Hemos esquivado una bala» (1,5K likes) y «Ganador.» (670 likes), más un hilo sobre el Estado de derecho como garantía para rectificar errores."
     },
     {
       "handle": "@dianitanoticias",
       "name": "Dianita",
       "category": "Muy derecha",
       "color": "#003399",
-      "desc": "Cuenta de actualidad y soberanía con tono crítico (~16,7K seguidores). Marcada como INACTIVA: sin publicaciones recientes detectables en la ventana 18-23 nov. Se mantiene en el directorio y en meta.inactive_accounts."
+      "desc": "Cuenta de actualidad y soberanía (~16,7K seguidores). Marcada como INACTIVA: sin publicaciones recientes detectables en la ventana 27-30 nov. Se mantiene en el directorio y en meta.inactive_accounts."
     },
     {
       "handle": "@Tagelca",
       "name": "Tage",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Humor negro, fútbol y actualidad (~68,4K seguidores). Muy activa con quotes diarios (22 nov): IShowSpeed, el eclipse del Villarreal, el baile de Sánchez, GTA 6. Alto engagement en quotes virales."
+      "desc": "Humor negro y actualidad (~68K seguidores). Muy activa en la resaca electoral: quote sobre Bertrand Ndongo («será deportado en business», 6,3K likes), vídeos sobre Lamine Yamal y RT del «calladita» de Xokas."
     },
     {
       "handle": "@elxokas",
       "name": "ElXokas",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Streamer de gran alcance (~1,53M seguidores). Marcado como INACTIVO en X: sin publicaciones recientes detectables en la ventana 18-23 nov; su actividad se concentra en Twitch/YouTube. Se mantiene en el directorio y en meta.inactive_accounts."
+      "desc": "Streamer (~1,53M seguidores). Protagonista absoluto del 29-N con el post a Irene Montero («a mamar, y tú calladita»): 118,9K likes, 17,9K RTs y 1,9M de views. RETIRADO de meta.inactive_accounts: vuelve a estar activo en X."
     },
     {
       "handle": "@TemplarExtre",
       "name": "Templar Extremeño",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Cuenta conservadora-cristiana (~1,3K seguidores). Solo replies el 20 nov («le cloaques de PSOÉ», corrupción institucional); poco contenido original y engagement muy bajo. Las búsquedas resuelven el handle como @TemplarExtrem."
+      "desc": "Cuenta conservadora-cristiana (~1,3K seguidores). Activa el 29-30 nov celebrando la «victoria aplastante» tras «8 putos años de lucha» y llamando a «desSanchificar España». Las búsquedas siguen resolviendo el handle como @TemplarExtrem."
     },
     {
       "handle": "@geoestratego",
       "name": "Pedro Baños",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Analista de geopolítica y defensa (~455K seguidores). Activo con RTs y promoción de su libro El tao de la guerra, la portada de The Economist World Ahead 2027 y un quote a El País sobre Núcleo Nacional con ~834 likes (18 nov)."
+      "desc": "Analista de geopolítica (~455K seguidores). Activo el 30 nov proponiendo a Margarita Torres como ministra de Cultura del «nuevo gobierno» y citando a PP y Vox; el resto, RTs de sus entrevistas."
     },
     {
       "handle": "@13mescribano",
       "name": "Luis Escribano",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Crítica sistémica a la partidocracia (~8K seguidores). Muy activo 18-23 nov con posts repetitivos sobre #YoNoVoto, abstención activa y corrupción del «régimen del 78»."
+      "desc": "Crítica sistémica a la partidocracia (~8K seguidores). Muy activo: avisa de que «el cambio de gobierno» no frenará los abusos sin democracia real, y mantiene su campaña de abstención activa y #YoNoVoto."
     },
     {
       "handle": "@VictorLapuente",
       "name": "Víctor Lapuente",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Politólogo (~21K seguidores), Oficina de Tendencias Globales del Banco de España. Marcado como INACTIVO: sin publicaciones recientes detectables en la ventana 18-23 nov. Se mantiene en el directorio y en meta.inactive_accounts."
+      "desc": "Politólogo (~21K seguidores), Banco de España. Marcado como INACTIVO: sin publicaciones ni RTs detectables en la ventana 27-30 nov. Se mantiene en el directorio y en meta.inactive_accounts."
     },
     {
       "handle": "@EstefMolina_",
       "name": "Estefanía Molina",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Politóloga y columnista (~64K seguidores). Activa sobre todo en RTs (22 nov): voto joven, Cataluña y su RT destacado sobre la izquierda que «acalla el debate» de la inmigración."
+      "desc": "Politóloga y columnista (~64,8K seguidores). Muy activa 29-30 nov: autocrítica de que durante ocho años toda crítica democrática se tildaba de fascismo, y análisis de la crisis de la izquierda española (PSOE y Sumar)."
     },
     {
       "handle": "@nicolasdepedro",
       "name": "Nicolás de Pedro",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Analista de geopolítica (~15K seguidores, IStatecraft). RTs casi exclusivos sobre Rusia/Ucrania (19-22 nov): la corbeta Merkury en llamas y la amenaza rusa a la industria de defensa holandesa."
+      "desc": "Analista de geopolítica (~15K seguidores, IStatecraft). En este ciclo casi solo RTs: la salida de Montero («haciendo el ridículo hasta el último día»), presupuestos y humor político."
     },
     {
       "handle": "@armesillaconde",
       "name": "Santiago Armesilla",
       "category": "Izquierda",
       "color": "#e84700",
-      "desc": "Rector y divulgador (~130K seguidores). Activo 22-23 nov con análisis de Primo de Rivera/Gustavo Bueno y RTs de la convocatoria «NO VOTES EL 29N» de Vanguardia Española."
+      "desc": "Rector y divulgador (~130K seguidores). Su post más viral del ciclo: «Adiós Podemos. El daño que habéis hecho a España jamás lo olvidaremos» (5,7K likes, 770 RTs). También critica la ley d'Hondt."
     },
     {
       "handle": "@Anujbost",
       "name": "Anuj",
       "category": "Izquierda",
       "color": "#e84700",
-      "desc": "Análisis político internacional (~84K seguidores). Activo 20-22 nov: post viral sobre Canal Red México y Montero (~118K views, 3,8K likes) y entrevistas semanales en Twitch/YouTube."
+      "desc": "Análisis político en directo (~84K seguidores). Cubrió la noche electoral con 24.000 concurrentes entre Twitch y YouTube (1,7K likes, 27,8K views) y analizó en vivo los discursos de Montero y Abascal."
     },
     {
       "handle": "@billkilgore_",
       "name": "Kilgore de Lezo",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Humor y gaming (~285K seguidores). Activo el 19 nov con vídeos cortos y replies con ~3,6K likes y 100K+ views."
+      "desc": "Humor y sátira política (~285K seguidores). Activo el 29 nov: la broma de la circuncisión y la baliza V16 (9K likes), «no mujer no hace falta os fletamos ferrys» (3,5K likes) y RTs satíricos de la noche electoral."
     },
     {
       "handle": "@elmundotoday",
       "name": "El Mundo Today",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Medio satírico (~1,4M seguidores). Marcado como INACTIVO: sin publicaciones recientes recuperables en la ventana 18-23 nov. Se mantiene en el directorio y en meta.inactive_accounts."
+      "desc": "Medio satírico (~1,4M seguidores). Marcado como INACTIVO: sin publicaciones recientes recuperables en la ventana 27-30 nov (los últimos posts indexados son de enero de 2025). Se mantiene en meta.inactive_accounts."
     },
     {
       "handle": "@littleragergirl",
       "name": "Abby",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Cuenta pequeña de streamer (~108 seguidores en el handle exacto). Marcada como INACTIVA: sin actividad reciente en ninguna de sus variantes de handle. Se mantiene en meta.inactive_accounts."
+      "desc": "Cuenta pequeña de streamer (~108 seguidores en el handle exacto). Marcada como INACTIVA: sin actividad reciente detectada en el periodo 27-30 nov. Se mantiene en meta.inactive_accounts."
     },
     {
       "handle": "@LaBugsBunnyIA",
       "name": "Fábrica de Memes",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Fábrica de memes (~40K seguidores). Activa 22-23 nov con RTs de fútbol argentino (Boca campeón de la Sudamericana) y política argentina; poco contenido español."
+      "desc": "Fábrica de memes (~40K seguidores). Muy activa 28-30 nov, pero casi todo política argentina y fútbol (Boca, Insfrán, La Matanza); solo algún RT suelto sobre las elecciones españolas."
     }
   ],
   "virals": [
     {
-      "author": "@CLH2023",
-      "date": "21 nov 2026",
-      "text": "«El perfil del votante de Vox: troleando a un Facha». Vídeo de campaña que se convirtió en el contenido más compartido del ciclo sobre el insulto político.",
-      "engagement": "+19K likes · 1M views",
-      "topic": "Facha",
-      "link": "https://x.com/CLH2023/status/2124462831747682774"
-    },
-    {
-      "author": "@Anujbost",
-      "date": "22 nov 2026",
-      "text": "Crítica a Pablo Iglesias e Irene Montero por las acusaciones de abuso laboral en Canal Red México (jornadas de 12h), contrastando con las propuestas laborales de Montero.",
-      "engagement": "+3,8K likes · 118K views",
+      "author": "@elxokas",
+      "date": "29 nov 2026",
+      "text": "«Hola Irene @IreneMontero. Sólo quería reírme de ti públicamente. Tras haber intentado resquebrajar España... A MAMAR. Viva España. Y tú calladita 🤫.»",
+      "engagement": "118,9K likes · 17,9K RTs · 1,9M views",
       "topic": "Feminismo",
-      "link": "https://x.com/Anujbost/status/2124558907276218398"
+      "link": "https://x.com/elxokas/status/2127176396317639089"
     },
     {
-      "author": "@eutimius",
-      "date": "22 nov 2026",
-      "text": "Vídeo contra la corrección política: ¿por qué se impone «migrante» en vez de «inmigrante ilegal»? Pregunta que reavivó el debate anti-woke y sobre inmigración.",
-      "engagement": "+1.400 likes",
-      "topic": "Wokismo",
-      "link": "https://x.com/eutimius/status/2124421232602853847"
+      "author": "@rupertroupert",
+      "date": "29 nov 2026",
+      "text": "«Gritos de “Viva Franco” en la celebración de VOX. El fascismo fusiló a gente y os habéis olvidado.»",
+      "engagement": "+20K likes",
+      "topic": "Facha",
+      "link": "https://x.com/rupertroupert/status/2127165656705470836"
+    },
+    {
+      "author": "@Tagelca",
+      "date": "29 nov 2026",
+      "text": "Quote a Bertrand Ndongo: «Leyenda. Será deportado de España en business.»",
+      "engagement": "6,3K likes · 271 RTs · 93K views",
+      "topic": "Inmigración",
+      "link": "https://x.com/Tagelca/status/2127188478119285222"
     },
     {
       "author": "@profsecundario",
-      "date": "22 nov 2026",
-      "text": "«Mantengo la cuenta.» El profesor anuncia que, tras hablarlo con su mujer, seguirá como altavoz contra las injusticias, centrado en educación y cultura.",
-      "engagement": "+7K likes",
-      "topic": "Cultura de la Cancelación",
-      "link": "https://x.com/profsecundario/status/2124421968120234162"
+      "date": "29 nov 2026",
+      "text": "«Hemos esquivado una bala.»",
+      "engagement": "1,5K likes · 154 RTs",
+      "topic": "Elecciones",
+      "link": "https://x.com/profsecundario/status/2127150676354769148"
     },
     {
-      "author": "@geoestratego",
-      "date": "18 nov 2026",
-      "text": "Quote a El País sobre la investigación de Núcleo Nacional y Rusia: «Una investigación 'independiente'...».",
-      "engagement": "+834 likes · 107 RTs · 29K views",
-      "topic": "Wokismo",
-      "link": "https://x.com/geoestratego/status/2123133741287817562"
+      "author": "@armesillaconde",
+      "date": "29 nov 2026",
+      "text": "«Adiós Podemos. El daño que habéis hecho a España jamás lo olvidaremos.»",
+      "engagement": "5,7K likes · 770 RTs · 72K views",
+      "topic": "Feminismo",
+      "link": "https://x.com/armesillaconde/status/2127172382645276836"
     },
     {
-      "author": "@elEconomistaes",
-      "date": "20 nov 2026",
-      "text": "«Los okupas pierden el 'as' legal que tenían para evitar desahucios.» Vídeo sobre la resolución judicial que facilita los desalojos.",
-      "engagement": "+578 likes",
-      "topic": "Okupación",
-      "link": "https://x.com/elEconomistaes/status/2123763541106638930"
+      "author": "@Anujbost",
+      "date": "29 nov 2026",
+      "text": "«Un absoluto sueño»: agradecimiento tras la noche electoral con 24.000 concurrentes (media de 18.000 entre YouTube y Twitch).",
+      "engagement": "1,7K likes · 27,8K views",
+      "topic": "Elecciones",
+      "link": "https://x.com/Anujbost/status/2127187183953940765"
     }
   ]
 }
