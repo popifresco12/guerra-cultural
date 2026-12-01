@@ -1,35 +1,36 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T08:15:00+01:00",
+    "generated_at": "2026-12-01T08:05:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños España (desde 2026-11-27)",
-      "debate en X esta semana sanchismo UCO Cerdán Zapatero corrupción PSOE España (desde 2026-11-27)",
-      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-11-27)",
-      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-11-27)",
-      "debate en X esta semana Desokupa okupación desalojo vecinos propietarios España (desde 2026-11-27)",
-      "debate en X esta semana independentismo Cataluña procés Puigdemont presupuestos autodeterminación (desde 2026-11-27)",
-      "debate en X esta semana memoria histórica ley nietos exhumación Franco concordia (desde 2026-11-27)",
-      "debate en X esta semana feminismo abolicionista prostitución Irene Montero ley solo sí es sí (desde 2026-11-27)",
-      "debate en X esta semana ideología woke corrección política cultura polémica España (desde 2026-11-27)",
-      "polémica en X esta semana cultura de la cancelación linchamiento digital censura Rosalía Lorca Valladolid (desde 2026-11-27)",
-      "debate en X esta semana ley trans autodeterminación menores bloqueadores protocolo Madrid (desde 2026-11-27)",
-      "debate en X esta semana despoblación España vaciada Teruel Existe incendios mundo rural (desde 2026-11-27)",
-      "tuiteros llamando fachas a PP Vox esta semana insulto político España post elecciones 29N (1er intento: respuesta truncada)",
-      "debate en X esta semana acusaciones de fascismo facha entre tuiteros españoles tras las elecciones del 29N PP Vox (desde 2026-11-27)",
-      "actividad 4 tandas de 4 handles: @profsecundario @dianitanoticias @Tagelca @elxokas / @TemplarExtre @geoestratego @13mescribano @VictorLapuente / @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost / @billkilgore_ @elmundotoday @littleragergirl @LaBugsBunnyIA (desde 2026-11-27)",
-      "tweets virales de @elxokas @Tagelca @profsecundario @billkilgore_ @armesillaconde con enlaces y engagement (desde 2026-11-27)"
+      "debate en X esta semana reacciones al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños España (desde 2026-11-28) -> OK",
+      "debate en X esta semana sanchismo UCO Cerdán Zapatero corrupción PSOE España (desde 2026-11-28) -> respuesta truncada, sin medición",
+      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-11-28) -> OK",
+      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-11-28) -> spending-limit",
+      "debate en X esta semana Desokupa okupación desalojo vecinos propietarios España (desde 2026-11-28) -> spending-limit (sonda de confirmación)"
     ],
-    "stale_topics": [],
+    "stale_topics": [
+      "acampada-sol",
+      "sanchismo",
+      "okupacion",
+      "independentismo",
+      "memoria",
+      "feminismo",
+      "woke",
+      "cultura-cancelacion",
+      "ley-trans",
+      "espana-vaciada",
+      "facha"
+    ],
     "inactive_accounts": [
       "@dianitanoticias",
       "@VictorLapuente",
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-11-29T08:00:00+01:00",
+    "previous_generated_at": "2026-11-30T08:15:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
-    "notes": "Recuperacion tras 6 dias de bloqueo por credito xAI (24-29 nov congelados). 13/13 topicos medidos en fresco hoy. El primer intento de 'facha' devolvio una respuesta truncada (titulo + citas, sin analisis) y se rehizo con otro enfoque: NO se marca stale. @elxokas vuelve a estar activo (post viral del 29-N) y sale de inactive_accounts; siguen inactivas @dianitanoticias, @VictorLapuente, @elmundotoday y @littleragergirl (ventana 27-30 nov sin posts detectables). La tanda de actividad de @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost se trunco en el primer intento y se repitio con 3 handles, con datos completos. @TemplarExtre se sigue resolviendo como @TemplarExtrem. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
+    "notes": "Run parcial: el crédito xAI se agotó en la 4ª llamada (personal-team-blocked:spending-limit) y una sonda posterior lo confirmó; el recargo del 29-11 compró solo el run del 30-11. Medidos en fresco: elecciones e inmigración (2/13). Sanchismo devolvió solo el párrafo de entrada con una cita y no se pudo reformular: cuenta como stale, NO como dato. Los otros 10 tópicos repiten los valores del 30-11. Antes de agotarse el crédito no se llegó a las tandas de actividad ni a la de virales: accounts[], virals[] y meta.inactive_accounts se arrastran íntegros del commit anterior (sin verificación nueva, la ausencia de chequeo no es prueba de inactividad). trends: los tópicos no medidos van a stable 0% con nota explícita. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
   },
   "topics": [
     {
@@ -90,23 +91,23 @@
       "icon": "🚧",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 97,
-      "momentum": 95,
+      "intensity": 98,
+      "momentum": 96,
       "momentumDir": "right",
-      "summary": "El Hierro desbordado: más de 2.000 personas en un solo día y cifras mensuales que superan la población de la isla. La inmigración se lee ya como causa directa del castigo al PSOE, con exigencias de expulsiones, militarización de Ceuta y fin de las regularizaciones.",
-      "quote": "«Más de 2.100 personas en un día en El Hierro, una isla de 11.000 habitantes» — dato que arrasa en los hilos del 29-30-N.",
+      "summary": "El Hierro cierra noviembre con más de 14.000 llegadas —por encima de los 11.000 habitantes de la isla—, cuarto centro de acogida en Echedo y hospital de campaña en Valverde con urgencias colapsadas. En X domina el marco de saturación e «invasión», con Vox sacando rédito en Canarias y presión para que el nuevo Gobierno actúe ya contra los cayucos.",
+      "quote": "«Es tan fácil no dejarles paso» — la frase que resume los hilos sobre El Hierro, con más de 14.000 llegadas en noviembre en una isla de 11.000 habitantes.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto, pico el 27-28-N"
+          "Muy alto, pico por El Hierro"
         ],
         [
           "Sentimiento",
-          "Indignación y exigencia de control"
+          "Crítica al Gobierno y alarma por saturación"
         ],
         [
           "Impulsado por",
-          "Récord de cayucos en El Hierro y Ceuta"
+          "Cayucos diarios en La Restinga, cuarto centro y Vox"
         ]
       ]
     },
@@ -299,10 +300,10 @@
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
       "intensity": 99,
-      "momentum": 92,
+      "momentum": 94,
       "momentumDir": "right",
-      "summary": "El 29-N rompe ocho años de sanchismo: PP ronda los 132 escaños y Vox los 52, con mayoría absoluta y participación récord (~79,5%). X vive una resaca triunfal de la derecha mezclada con el duelo de la izquierda, que busca culpables entre Montero, el Sindicato de Inquilinas y su propia campaña.",
-      "quote": "«Hemos esquivado una bala» — @profsecundario, 29-N, uno de los posts más compartidos de la noche (1,5K likes).",
+      "summary": "El 29-N deja al PP en 132-133 escaños, al PSOE en 116 y a Vox en 52: PP+Vox+UPN superan los 176 y abren la negociación de investidura, que X da por hecha para enero. El foco pasa del escrutinio a cómo se reparte el poder: si Abascal entra en el Gobierno o Feijóo gobierna en minoría, y qué hace un PSOE en manos de una gestora.",
+      "quote": "«Hemos conseguido derribar el muro» — Feijóo la noche del 29-N; Abascal respondió «misión cumplida: le hemos echado todos juntos».",
       "details": [
         [
           "Volumen en X",
@@ -314,7 +315,7 @@
         ],
         [
           "Impulsado por",
-          "Escrutinio 29-N, discursos de Montero y Abascal"
+          "Escrutinio final, dimisión de Sánchez e investidura"
         ]
       ]
     },
@@ -373,34 +374,43 @@
   ],
   "news": [
     {
-      "title": "PP y Vox suman mayoría absoluta en el 29-N con una participación récord del 79,5%",
-      "date": "29 nov 2026",
-      "summary": "El PP de Feijóo ronda los 132 escaños y Vox los 52, suficiente para gobernar sin socios. Sánchez reconoce la derrota tras ocho años y Podemos se hunde, dejando a Irene Montero fuera de la política institucional. Es la primera vez que Vox entra con peso real en el Gobierno de España.",
-      "source": "Escrutinio 29-N / X",
-      "tags": [
-        "Elecciones",
-        "PP",
-        "Vox"
-      ]
-    },
-    {
-      "title": "El PP anuncia la derogación de la Ley de Memoria Democrática y una «Ley de Concordia»",
+      "title": "Sánchez dimite como secretario general, renuncia al escaño y deja al PSOE en manos de una gestora",
       "date": "30 nov 2026",
-      "summary": "La medida programática del PP sustituiría la ley de 2022 por un marco que «proteja la investigación histórica y el legado de la Transición», sin «adoctrinamiento». Vox va más allá y habla de «superar» las leyes de memoria. En paralelo crece la exigencia de auditar la Ley de Nietos y reaparece la idea de devolver los restos de Franco a Cuelgamuros.",
-      "source": "PP / X",
+      "summary": "Abandona la secretaría general del PSOE, su acta de diputado y la presidencia de la Internacional Socialista tras el 29-N. El partido queda dirigido por una gestora mientras en X se impone la lectura de que fueron los casos de corrupción —UCO, Santos Cerdán, Zapatero— los que «pulverizaron» al sanchismo, con el PSOE «a las puertas de la imputación».",
+      "source": "X / @KettyGarat",
       "tags": [
-        "Memoria Histórica",
-        "Ley de Concordia"
+        "Sanchismo",
+        "PSOE"
       ]
     },
     {
-      "title": "El Hierro cierra noviembre con récord de cayucos: más de 2.000 personas en un solo día",
-      "date": "29 nov 2026",
-      "summary": "Una quincena de embarcaciones llegó en una sola jornada a La Restinga y el mes supera las 13.000-16.000 llegadas a Canarias, por encima de la población de la propia isla. El récord se produce justo antes del 29-N y se convierte en el argumento central del castigo electoral al PSOE en materia migratoria.",
-      "source": "El Español / X",
+      "title": "El Hierro cierra noviembre con más de 14.000 llegadas: cuarto centro de acogida y hospital de campaña en Valverde",
+      "date": "1 dic 2026",
+      "summary": "La isla, de unos 11.000 habitantes, supera en llegadas a su propia población en un solo mes. Se habilitan 250 plazas para familias en Echedo y urge la derivación a otras islas y a la península, con el 30-N y el 1-D marcados por nuevos cayucos de 80-100 personas a La Restinga.",
+      "source": "RTVE Canarias / @ocr_canarias / X",
       "tags": [
         "Inmigración",
         "Canarias"
+      ]
+    },
+    {
+      "title": "Investidura en enero: PP y Vox negocian Gobierno mientras el PSOE rechaza abstenerse",
+      "date": "1 dic 2026",
+      "summary": "Feijóo busca un reparto con Abascal que evite la imagen de socio subalterno y Vox reclama un papel relevante, con la vicepresidencia en el aire. La propuesta de una abstención socialista para un Gobierno del PP en minoría queda descartada por los socialistas y alimenta el debate sobre qué hacer con la gestora.",
+      "source": "X / @EnOndaonline",
+      "tags": [
+        "Elecciones",
+        "Investidura"
+      ]
+    },
+    {
+      "title": "El CIS de Tezanos, en el centro de la polémica por su ventaja al PSOE frente al escrutinio",
+      "date": "1 dic 2026",
+      "summary": "Los sondeos a pie de urna (Sigma Dos para RTVE) daban 129-136 al PP y 119-124 al PSOE, mientras el CIS llegó a otorgar hasta ocho puntos de ventaja a los socialistas. En X se repiten las críticas a la fiabilidad del organismo y las peticiones de depurarlo, ya con PP y Vox en disposición de reformarlo.",
+      "source": "X / La Vanguardia / ABC",
+      "tags": [
+        "Elecciones",
+        "CIS"
       ]
     },
     {
@@ -412,66 +422,56 @@
         "Independentismo",
         "Puigdemont"
       ]
-    },
-    {
-      "title": "Irene Montero deja la política y su legado del «solo sí es sí» centra el ajuste de cuentas",
-      "date": "29 nov 2026",
-      "summary": "La exministra de Igualdad abandona la política institucional tras el batacazo de Podemos. En X se mezclan las burlas de alto engagement (el «calladita» de Xokas supera los 118.000 likes) con el balance de las reducciones de penas y la autocrítica de las feministas abolicionistas, que reprochan a la izquierda no haber llevado una agenda real contra la prostitución.",
-      "source": "X / esDiario",
-      "tags": [
-        "Feminismo",
-        "Podemos"
-      ]
     }
   ],
   "trends": [
     {
-      "name": "Elecciones 29-N / mayoría PP-Vox",
+      "name": "Elecciones 29-N / investidura PP-Vox",
       "change": "up",
-      "pct": "+6%",
-      "detail": "Escrutinio, investidura y reparto de escaños dominan el timeline."
-    },
-    {
-      "name": "Sanchismo / UCO-Cerdán",
-      "change": "up",
-      "pct": "+9%",
-      "detail": "«Día 1 después del sanchismo» y calendario judicial (joyas de Zapatero, Cerdán)."
+      "pct": "+7%",
+      "detail": "El foco pasa del escrutinio a la negociación de Gobierno y al papel de Abascal."
     },
     {
       "name": "Inmigración / El Hierro y Ceuta",
       "change": "up",
-      "pct": "+5%",
-      "detail": "Récord de cayucos y lectura electoral del castigo al PSOE."
+      "pct": "+6%",
+      "detail": "Más de 14.000 llegadas en noviembre, cuarto centro de acogida y hospital de campaña."
+    },
+    {
+      "name": "Sanchismo / UCO-Cerdán",
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy (crédito xAI agotado): se mantiene la lectura del 30-N."
     },
     {
       "name": "Memoria histórica / Ley de Concordia",
-      "change": "up",
-      "pct": "+8%",
-      "detail": "Derogación anunciada y auditoría de la Ley de Nietos."
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy: se conserva el valor del run anterior."
     },
     {
       "name": "Ley trans / reforma",
-      "change": "up",
-      "pct": "+7%",
-      "detail": "Mayoría absoluta abre la puerta a reformar la autodeterminación."
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy: se conserva el valor del run anterior."
     },
     {
       "name": "Okupación / Desokupa-Moncloa",
-      "change": "up",
-      "pct": "+4%",
-      "detail": "Plazos de desalojo de PP y Vox más el meme de desalojar La Moncloa."
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy: se conserva el valor del run anterior."
     },
     {
       "name": "Acampada de Sol / Inquilinas",
-      "change": "down",
-      "pct": "-6%",
-      "detail": "De hito social a chivo expiatorio de la derrota de la izquierda."
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy: se conserva el valor del run anterior."
     },
     {
       "name": "España vaciada / Teruel Existe",
-      "change": "down",
-      "pct": "-4%",
-      "detail": "Teruel Existe se queda fuera y el foco pasa a los pactos de investidura."
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy: se conserva el valor del run anterior."
     }
   ],
   "accounts": [
