@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T08:05:00+01:00",
+    "generated_at": "2026-12-02T08:02:16+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños España (desde 2026-11-28) -> OK",
-      "debate en X esta semana sanchismo UCO Cerdán Zapatero corrupción PSOE España (desde 2026-11-28) -> respuesta truncada, sin medición",
-      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-11-28) -> OK",
-      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-11-28) -> spending-limit",
-      "debate en X esta semana Desokupa okupación desalojo vecinos propietarios España (desde 2026-11-28) -> spending-limit (sonda de confirmación)"
+      "debate en X esta semana reacciones al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños España (desde 2026-11-29) -> spending-limit",
+      "polémica en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE España (desde 2026-11-29) -> spending-limit",
+      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-11-29) -> spending-limit",
+      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-11-29) -> spending-limit"
     ],
     "stale_topics": [
       "acampada-sol",
       "sanchismo",
+      "inmigracion",
       "okupacion",
       "independentismo",
       "memoria",
@@ -19,6 +19,7 @@
       "woke",
       "cultura-cancelacion",
       "ley-trans",
+      "elecciones",
       "espana-vaciada",
       "facha"
     ],
@@ -28,9 +29,10 @@
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-11-30T08:15:00+01:00",
+    "previous_generated_at": "2026-12-01T08:05:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
-    "notes": "Run parcial: el crédito xAI se agotó en la 4ª llamada (personal-team-blocked:spending-limit) y una sonda posterior lo confirmó; el recargo del 29-11 compró solo el run del 30-11. Medidos en fresco: elecciones e inmigración (2/13). Sanchismo devolvió solo el párrafo de entrada con una cita y no se pudo reformular: cuenta como stale, NO como dato. Los otros 10 tópicos repiten los valores del 30-11. Antes de agotarse el crédito no se llegó a las tandas de actividad ni a la de virales: accounts[], virals[] y meta.inactive_accounts se arrastran íntegros del commit anterior (sin verificación nueva, la ausencia de chequeo no es prueba de inactividad). trends: los tópicos no medidos van a stable 0% con nota explícita. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
+    "fallback": "full",
+    "notes": "Fallback total: las 4 llamadas de la primera tanda devolvieron personal-team-blocked:spending-limit de forma identica, lo que confirma agotamiento de credito de la cuenta xAI (no hace falta sonda adicional: el lote de 4 actua como diagnostico). La recarga del 29-11 compro el run completo del 30-11 y solo 3 llamadas del 01-12 (run parcial 2/13): 1 dia operativo y pico. Dia 1 del nuevo bloqueo. topics/news/trends/accounts/virals se arrastran integros del commit anterior (01-12, que a su vez heredaba 11 topicos del 30-11); meta.stale_topics marca los 13 ids canonicos. meta.inactive_accounts se conserva EXACTO: sin chequeo de actividad no hay evidencia ni de actividad ni de inactividad. Sin snapshot nuevo en history.json: con cero medicion fresca un punto de hoy falsearia el grafico de evolucion. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows. Recarga en https://grok.com/?_s=usage"
   },
   "topics": [
     {
