@@ -1,29 +1,43 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T08:46:12+01:00",
-    "fuente_x": "2026-12-02T08:02:16+01:00",
+    "generated_at": "2026-12-03T08:46:09+01:00",
+    "fuente_x": "2026-12-03T08:02:02+01:00",
     "aviso": "X y Bluesky son poblaciones distintas: los volumenes NO son comparables. Se comparan posiciones relativas normalizadas 0-100 dentro de cada plataforma.",
     "temas_comparados": 12
   },
   "solo_x": [
-    "woke",
     "independentismo",
     "feminismo",
-    "facha",
+    "woke",
     "memoria",
+    "facha",
+    "elecciones",
     "sanchismo",
-    "inmigracion",
-    "elecciones"
+    "inmigracion"
   ],
   "solo_bluesky": [
-    "ley-trans",
     "espana-vaciada",
-    "cultura-cancelacion"
+    "ley-trans"
   ],
   "alineados": [
+    "cultura-cancelacion",
     "okupacion"
   ],
   "temas": [
+    {
+      "id": "espana-vaciada",
+      "nombre": "España Vaciada",
+      "icono": "🏘️",
+      "x_intensidad": 62.0,
+      "x_momentum": 60.0,
+      "bs_posts": 99,
+      "bs_engagement": 1697,
+      "bs_engagement_medio": 17.1,
+      "bs_consulta": "España vaciada",
+      "x_rel": 0.0,
+      "bs_rel": 52.0,
+      "brecha": -52.0
+    },
     {
       "id": "ley-trans",
       "nombre": "Ley Trans",
@@ -31,26 +45,12 @@
       "x_intensidad": 80.0,
       "x_momentum": 80.0,
       "bs_posts": 100,
-      "bs_engagement": 3815,
-      "bs_engagement_medio": 38.1,
+      "bs_engagement": 2981,
+      "bs_engagement_medio": 29.8,
       "bs_consulta": "ley trans",
       "x_rel": 48.6,
       "bs_rel": 100.0,
       "brecha": -51.4
-    },
-    {
-      "id": "espana-vaciada",
-      "nombre": "España Vaciada",
-      "icono": "🏘️",
-      "x_intensidad": 62.0,
-      "x_momentum": 60.0,
-      "bs_posts": 100,
-      "bs_engagement": 1658,
-      "bs_engagement_medio": 16.6,
-      "bs_consulta": "España vaciada",
-      "x_rel": 0.0,
-      "bs_rel": 40.7,
-      "brecha": -40.7
     },
     {
       "id": "cultura-cancelacion",
@@ -59,12 +59,12 @@
       "x_intensidad": 74.0,
       "x_momentum": 40.0,
       "bs_posts": 100,
-      "bs_engagement": 2149,
-      "bs_engagement_medio": 21.5,
+      "bs_engagement": 1609,
+      "bs_engagement_medio": 16.1,
       "bs_consulta": "cultura de la cancelación",
       "x_rel": 32.4,
-      "bs_rel": 54.2,
-      "brecha": -21.8
+      "bs_rel": 48.7,
+      "brecha": -16.3
     },
     {
       "id": "okupacion",
@@ -73,26 +73,12 @@
       "x_intensidad": 88.0,
       "x_momentum": 85.0,
       "bs_posts": 99,
-      "bs_engagement": 2413,
-      "bs_engagement_medio": 24.4,
+      "bs_engagement": 2465,
+      "bs_engagement_medio": 24.9,
       "bs_consulta": "okupación",
       "x_rel": 70.3,
-      "bs_rel": 61.4,
-      "brecha": 8.9
-    },
-    {
-      "id": "woke",
-      "nombre": "Wokismo / Ideología Woke",
-      "icono": "🌿",
-      "x_intensidad": 84.0,
-      "x_momentum": 84.0,
-      "bs_posts": 98,
-      "bs_engagement": 1036,
-      "bs_engagement_medio": 10.6,
-      "bs_consulta": "woke",
-      "x_rel": 59.5,
-      "bs_rel": 23.5,
-      "brecha": 36.0
+      "bs_rel": 80.7,
+      "brecha": -10.4
     },
     {
       "id": "independentismo",
@@ -101,12 +87,12 @@
       "x_intensidad": 85.0,
       "x_momentum": 78.0,
       "bs_posts": 98,
-      "bs_engagement": 1119,
-      "bs_engagement_medio": 11.4,
+      "bs_engagement": 1307,
+      "bs_engagement_medio": 13.3,
       "bs_consulta": "independentismo",
       "x_rel": 62.2,
-      "bs_rel": 25.8,
-      "brecha": 36.4
+      "bs_rel": 37.5,
+      "brecha": 24.7
     },
     {
       "id": "feminismo",
@@ -119,22 +105,22 @@
       "bs_engagement_medio": 6.2,
       "bs_consulta": "feminismo radical",
       "x_rel": 54.1,
-      "bs_rel": 12.0,
-      "brecha": 42.1
+      "bs_rel": 11.6,
+      "brecha": 42.5
     },
     {
-      "id": "facha",
-      "nombre": "Facha / Insulto Político",
-      "icono": "🗣️",
-      "x_intensidad": 85.0,
-      "x_momentum": 45.0,
-      "bs_posts": 96,
-      "bs_engagement": 700,
-      "bs_engagement_medio": 7.3,
-      "bs_consulta": "facha",
-      "x_rel": 62.2,
-      "bs_rel": 14.3,
-      "brecha": 47.9
+      "id": "woke",
+      "nombre": "Wokismo / Ideología Woke",
+      "icono": "🌿",
+      "x_intensidad": 84.0,
+      "x_momentum": 84.0,
+      "bs_posts": 98,
+      "bs_engagement": 439,
+      "bs_engagement_medio": 4.5,
+      "bs_consulta": "woke",
+      "x_rel": 59.5,
+      "bs_rel": 5.0,
+      "brecha": 54.5
     },
     {
       "id": "memoria",
@@ -142,13 +128,41 @@
       "icono": "📜",
       "x_intensidad": 88.0,
       "x_momentum": 82.0,
-      "bs_posts": 98,
-      "bs_engagement": 733,
-      "bs_engagement_medio": 7.5,
+      "bs_posts": 99,
+      "bs_engagement": 721,
+      "bs_engagement_medio": 7.3,
       "bs_consulta": "memoria histórica",
       "x_rel": 70.3,
-      "bs_rel": 15.2,
-      "brecha": 55.1
+      "bs_rel": 15.6,
+      "brecha": 54.7
+    },
+    {
+      "id": "facha",
+      "nombre": "Facha / Insulto Político",
+      "icono": "🗣️",
+      "x_intensidad": 85.0,
+      "x_momentum": 45.0,
+      "bs_posts": 90,
+      "bs_engagement": 394,
+      "bs_engagement_medio": 4.4,
+      "bs_consulta": "facha",
+      "x_rel": 62.2,
+      "bs_rel": 3.4,
+      "brecha": 58.8
+    },
+    {
+      "id": "elecciones",
+      "nombre": "Elecciones",
+      "icono": "🗳️",
+      "x_intensidad": 99.0,
+      "x_momentum": 94.0,
+      "bs_posts": 100,
+      "bs_engagement": 633,
+      "bs_engagement_medio": 6.3,
+      "bs_consulta": "29N",
+      "x_rel": 100.0,
+      "bs_rel": 12.3,
+      "brecha": 87.7
     },
     {
       "id": "sanchismo",
@@ -157,12 +171,12 @@
       "x_intensidad": 96.0,
       "x_momentum": 93.0,
       "bs_posts": 99,
-      "bs_engagement": 744,
-      "bs_engagement_medio": 7.5,
+      "bs_engagement": 304,
+      "bs_engagement_medio": 3.1,
       "bs_consulta": "sanchismo",
       "x_rel": 91.9,
-      "bs_rel": 15.5,
-      "brecha": 76.4
+      "bs_rel": 0.0,
+      "brecha": 91.9
     },
     {
       "id": "inmigracion",
@@ -171,26 +185,12 @@
       "x_intensidad": 98.0,
       "x_momentum": 96.0,
       "bs_posts": 99,
-      "bs_engagement": 645,
-      "bs_engagement_medio": 6.5,
+      "bs_engagement": 430,
+      "bs_engagement_medio": 4.3,
       "bs_consulta": "inmigración España",
       "x_rel": 97.3,
-      "bs_rel": 12.8,
-      "brecha": 84.5
-    },
-    {
-      "id": "elecciones",
-      "nombre": "Elecciones",
-      "icono": "🗳️",
-      "x_intensidad": 99.0,
-      "x_momentum": 94.0,
-      "bs_posts": 99,
-      "bs_engagement": 180,
-      "bs_engagement_medio": 1.8,
-      "bs_consulta": "29N",
-      "x_rel": 100.0,
-      "bs_rel": 0.0,
-      "brecha": 100.0
+      "bs_rel": 4.7,
+      "brecha": 92.6
     }
   ]
 }
