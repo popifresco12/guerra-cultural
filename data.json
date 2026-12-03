@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T08:02:16+01:00",
+    "generated_at": "2026-12-03T08:02:02+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños España (desde 2026-11-29) -> spending-limit",
-      "polémica en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE España (desde 2026-11-29) -> spending-limit",
-      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-11-29) -> spending-limit",
-      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-11-29) -> spending-limit"
+      "debate en X esta semana reacciones al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños España (desde 2026-11-30) -> spending-limit",
+      "polémica en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE España (desde 2026-11-30) -> spending-limit",
+      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-11-30) -> spending-limit",
+      "polémica en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-11-30) -> spending-limit"
     ],
     "stale_topics": [
       "acampada-sol",
@@ -29,10 +29,10 @@
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-01T08:05:00+01:00",
+    "previous_generated_at": "2026-12-02T08:02:16+01:00",
     "previous_source": "cron 09f22b3f6f78",
     "fallback": "full",
-    "notes": "Fallback total: las 4 llamadas de la primera tanda devolvieron personal-team-blocked:spending-limit de forma identica, lo que confirma agotamiento de credito de la cuenta xAI (no hace falta sonda adicional: el lote de 4 actua como diagnostico). La recarga del 29-11 compro el run completo del 30-11 y solo 3 llamadas del 01-12 (run parcial 2/13): 1 dia operativo y pico. Dia 1 del nuevo bloqueo. topics/news/trends/accounts/virals se arrastran integros del commit anterior (01-12, que a su vez heredaba 11 topicos del 30-11); meta.stale_topics marca los 13 ids canonicos. meta.inactive_accounts se conserva EXACTO: sin chequeo de actividad no hay evidencia ni de actividad ni de inactividad. Sin snapshot nuevo en history.json: con cero medicion fresca un punto de hoy falsearia el grafico de evolucion. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows. Recarga en https://grok.com/?_s=usage"
+    "notes": "Fallback total: las 4 llamadas de la primera tanda (elecciones, sanchismo, inmigracion, acampada-sol) devolvieron personal-team-blocked:spending-limit de forma identica, lo que confirma agotamiento de credito de la cuenta xAI (el lote de 4 actua como diagnostico, no se gasto sonda adicional). Dia 2 consecutivo del bloqueo: la recarga del 29-11 compro el run completo del 30-11 y solo 3 llamadas del 01-12 (run parcial 2/13); 02-12 dia 1, 03-12 dia 2. topics/news/trends/accounts/virals se arrastran integros del commit anterior (02-12, que heredaba de 01-12). meta.stale_topics marca los 13 ids canonicos. meta.inactive_accounts se conserva EXACTO: sin chequeo de actividad no hay evidencia ni de actividad ni de inactividad. Sin snapshot nuevo en history.json: con cero medicion fresca un punto de hoy falsearia el grafico de evolucion. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows. Recarga en https://grok.com/?_s=usage"
   },
   "topics": [
     {
