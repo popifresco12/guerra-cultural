@@ -3,287 +3,92 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Elecciones 29-N — Termómetro de la Guerra Cultural</title>
-<meta name="description" content="Cuenta atrás, calendario electoral y cómo cuenta cada medio las elecciones generales del 29 de noviembre de 2026. El mismo día según cabeceras de distinto signo.">
+<title>Resultado de las elecciones generales del 29-N — Termómetro de la Guerra Cultural</title>
+<meta name="description" content="Resultado de las elecciones generales del 29 de noviembre de 2026: escaños, votos y participación en el Congreso.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://guerracultural.es/elecciones.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Elecciones 29-N — Termómetro de la Guerra Cultural">
-<meta property="og:description" content="Cuenta atrás y el mismo día contado por cabeceras que no coinciden en nada.">
+<meta property="og:title" content="Resultado de las elecciones generales del 29-N">
+<meta property="og:description" content="Escaños, votos y participación en el Congreso de los Diputados.">
 <meta property="og:url" content="https://guerracultural.es/elecciones.html">
 <meta name="twitter:card" content="summary">
-<style>
-  :root {
-    --bg: #0f0f13;
-    --card: #1a1a24;
-    --border: #2a2a3a;
-    --text: #e0e0e0;
-    --muted: #8888a0;
-    --accent-red: #ff4560;
-    --accent-blue: #4590ff;
-    --accent-green: #45d480;
-    --accent-orange: #ff9500;
-    --accent-purple: #a855f7;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    background: var(--bg); color: var(--text);
-    font-family: system-ui, -apple-system, sans-serif;
-    padding: 2rem; overflow-x: hidden;
-  }
-  a { color: inherit; }
-  .nav { display: flex; gap: 1.25rem; flex-wrap: wrap; justify-content: center;
-    margin-bottom: 2rem; font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; }
-  .nav a { color: var(--muted); text-decoration: none; padding: .35rem 0;
-    border-bottom: 2px solid transparent; }
-  .nav a:hover { color: var(--text); }
-  .nav a.on { color: var(--accent-red); border-bottom-color: var(--accent-red); }
-  .header { text-align: center; margin-bottom: 2.5rem; padding-bottom: 2rem;
-    border-bottom: 1px solid var(--border); }
-  .header h1 { font-size: clamp(1.5rem, 4vw, 2.4rem); font-weight: 700;
-    letter-spacing: -.02em; margin-bottom: .6rem; }
-  .header p { color: var(--muted); font-size: .92rem; max-width: 640px; margin: 0 auto; line-height: 1.6; }
-  .cuenta { display: flex; justify-content: center; gap: 1rem; margin: 2rem 0 1rem; flex-wrap: wrap; }
-  .cuenta .bloque { background: var(--card); border: 1px solid var(--border);
-    border-radius: 10px; padding: 1rem 1.5rem; min-width: 96px; }
-  .cuenta .num { font-size: 2.4rem; font-weight: 700; line-height: 1;
-    font-variant-numeric: tabular-nums; color: var(--accent-red); }
-  .cuenta .lbl { font-size: .68rem; text-transform: uppercase; letter-spacing: .12em;
-    color: var(--muted); margin-top: .45rem; }
-  h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .12em;
-    color: var(--muted); font-weight: 600; margin: 3rem 0 1.25rem; }
-  h2 span { color: var(--text); }
-  .hitos { position: relative; padding-left: 1.4rem; }
-  .hitos::before { content: ""; position: absolute; left: 5px; top: .5rem; bottom: .5rem;
-    width: 2px; background: var(--border); }
-  .hito { position: relative; margin-bottom: 1.4rem; }
-  .hito::before { content: ""; position: absolute; left: -1.4rem; top: .42rem;
-    width: 12px; height: 12px; border-radius: 50%; background: var(--bg);
-    border: 2px solid var(--border); }
-  .hito.pasado::before { border-color: var(--accent-green); background: var(--accent-green); }
-  .hito.futuro::before { border-color: var(--accent-orange); }
-  .hito.dia::before { border-color: var(--accent-red); background: var(--accent-red);
-    box-shadow: 0 0 0 4px rgba(255,69,96,.18); }
-  .hito .f { font-size: .74rem; color: var(--muted); letter-spacing: .08em;
-    text-transform: uppercase; }
-  .hito .t { font-weight: 600; margin: .18rem 0 .12rem; font-size: .98rem; }
-  .hito .d { font-size: .84rem; color: var(--muted); line-height: 1.5; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; }
-  .medio { background: var(--card); border: 1px solid var(--border); border-radius: 10px;
-    padding: 1.25rem; }
-  .medio h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em;
-    color: var(--accent-blue); margin-bottom: .9rem; padding-bottom: .6rem;
-    border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; }
-  .medio h3 b { color: var(--muted); font-weight: 400; }
-  .nota { display: block; text-decoration: none; padding: .6rem 0;
-    border-bottom: 1px solid rgba(42,42,58,.6); font-size: .88rem; line-height: 1.45; }
-  .nota:last-child { border-bottom: none; }
-  .nota:hover { color: var(--accent-blue); }
-  .nota .fe { display: block; font-size: .68rem; color: var(--muted); margin-top: .28rem;
-    text-transform: uppercase; letter-spacing: .06em; }
-  .tweets { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
-  .tw { background: var(--card); border: 1px solid var(--border); border-radius: 10px;
-    padding: 1.25rem; }
-  .tw .top { display: flex; justify-content: space-between; align-items: baseline;
-    margin-bottom: .7rem; gap: .5rem; }
-  .tw .au { font-weight: 600; font-size: .9rem; }
-  .tw .us { color: var(--muted); font-size: .78rem; }
-  .tw .tx { font-size: .88rem; line-height: 1.55; white-space: pre-wrap; word-break: break-word; }
-  .tw .mt { margin-top: .8rem; font-size: .72rem; color: var(--muted);
-    display: flex; gap: 1rem; } 
-  .tw a { color: var(--accent-blue); text-decoration: none; }
-  .tw.bs { border-left: 3px solid #0085ff; }
-  .tw.bs .us { color: #0085ff; }
-  .aviso { background: var(--card); border: 1px solid var(--border);
-    border-left: 3px solid var(--accent-purple); border-radius: 8px;
-    padding: 1rem 1.25rem; font-size: .84rem; color: var(--muted);
-    line-height: 1.6; margin-top: 1.25rem; }
-  .footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border);
-    text-align: center; color: var(--muted); font-size: .78rem; line-height: 1.8; }
-  .cargando { color: var(--muted); font-size: .9rem; padding: 1rem 0; }
-</style>
+<link rel="stylesheet" href="assets/gc.css">
 </head>
 <body>
-
-<nav class="nav">
-  <a href="index.html">Termómetro X</a>
-  <a href="elecciones.html" class="on">Elecciones 29-N</a>
-  <a href="bluesky.html">Bluesky</a>
-  <a href="comparativa.html">Comparativa</a>
-</nav>
-
-<header class="header">
-  <h1>Elecciones Generales · 29 de noviembre</h1>
-  <p>Cuenta atrás, calendario electoral y <strong>el mismo día contado por cabeceras que no coinciden en nada</strong>. Los titulares se leen directamente de los canales públicos de cada medio.</p>
-  <div class="cuenta" id="cuenta">
-    <div class="bloque"><div class="num" id="dias">—</div><div class="lbl">días</div></div>
-    <div class="bloque"><div class="num" id="horas">—</div><div class="lbl">horas</div></div>
-    <div class="bloque"><div class="num" id="min">—</div><div class="lbl">minutos</div></div>
+<header class="gc-bar">
+  <div class="gc-wrap">
+    <a class="gc-brand" href="index.html" aria-label="Termómetro de la Guerra Cultural, inicio">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3.5a2 2 0 0 1 4 0v10.1a4.5 4.5 0 1 1-4 0z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="17.5" r="2.4" fill="#c43b35"/><path d="M12 15V8" stroke="#c43b35" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Termómetro de la Guerra Cultural</span>
+    </a>
+    <nav class="gc-nav" aria-label="Secciones">
+      <a href="index.html" data-p="x">En X</a>
+      <a href="bluesky.html" data-p="bluesky">En Bluesky</a>
+      <a href="comparativa.html" data-p="comparativa">X frente a Bluesky</a>
+      <a href="elecciones.html" data-p="elecciones" class="aqui" aria-current="page">Elecciones 29-N</a>
+    </nav>
   </div>
-  <p id="actualizado" style="font-size:.76rem"></p>
 </header>
 
-<h2>Calendario <span>electoral</span></h2>
-<div class="hitos" id="hitos"><div class="cargando">Cargando…</div></div>
+<main>
+  <section class="gc-hero">
+    <div class="gc-wrap">
+      <h1>Resultado de las elecciones del 29 de noviembre</h1>
+      <p class="gc-lead">Congreso de los Diputados, 350 escaños. El PP es la fuerza más votada; la suma de PP y Vox (184) supera la mayoría absoluta de 176.</p>
+    </div>
+  </section>
 
-<h2>El mismo día según <span>cada medio</span></h2>
-<div class="grid" id="medios"><div class="cargando">Cargando titulares…</div></div>
-<div class="aviso">
-  Los titulares son exactamente los que publica cada cabecera en su canal, sin editar. Verlos juntos es el punto: el mismo hecho, cuatro enfoques. Este panel no clasifica ni etiqueta a ningún medio.
-</div>
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <div class="gc-result-head">
+        <div class="gc-big"><b>132</b><span>escaños del PP, primera fuerza</span></div>
+        <div class="gc-big"><b>79,5&nbsp;%</b><span>participación, 12,9 puntos más que en 2023</span></div>
+        <div class="gc-big"><b>176</b><span>escaños para la mayoría absoluta</span></div>
+      </div>
+      <div class="gc-seatbar" role="img" aria-label="Reparto de los 350 escaños por partido"><i style="width:37.714%;background:#1d6fb8" title="PP: 132 escaños"></i><i style="width:33.143%;background:#d7262f" title="PSOE: 116 escaños"></i><i style="width:14.857%;background:#5aa02c" title="Vox: 52 escaños"></i><i style="width:3.143%;background:#e8a33d" title="ERC: 11 escaños"></i><i style="width:2.857%;background:#8a4fb3" title="Frente Amplio: 10 escaños"></i><i style="width:2.000%;background:#1a9a8e" title="EH Bildu: 7 escaños"></i><i style="width:1.429%;background:#2bb0b8" title="Junts: 5 escaños"></i><i style="width:1.143%;background:#3f8f5a" title="Adelante Andalucía: 4 escaños"></i><i style="width:0.857%;background:#e07b39" title="Compromís: 3 escaños"></i><i style="width:0.857%;background:#7ab8e0" title="BNG: 3 escaños"></i><i style="width:0.857%;background:#3c8a3a" title="EAJ-PNV: 3 escaños"></i><i style="width:0.571%;background:#e6c229" title="Coalición Canaria: 2 escaños"></i><i style="width:0.571%;background:#4a5d9e" title="UPN-PP: 2 escaños"></i></div>
+      <p class="gc-caption">Cada tramo es proporcional a los escaños de cada partido, de más a menos.</p>
+    </div>
+  </section>
 
-<h2>Tweets <span>destacados</span></h2>
-<div class="tweets" id="tweets"><div class="cargando">Cargando…</div></div>
-<div class="aviso">
-  Lista curada a mano en <code>monitor_elecciones.py</code>: se añaden ids concretos y el texto se trae de la API pública de X. No hay recolección automática de la conversación.
-</div>
-
-<h2>Lo que se dice en <span>Bluesky</span></h2>
-<div class="tweets" id="bluesky"><div class="cargando">Cargando…</div></div>
-<div class="aviso">
-  Solo posts publicados <strong>desde el mismo día de la convocatoria</strong> (5 de octubre): cualquier cosa anterior al anuncio habla de otras elecciones. Se recogen por búsqueda pública y se ordenan por difusión — un repost pesa el doble que un like. <strong>Bluesky tiene una demografía muy concreta</strong>: aquí se ve lo que se dice <em>ahí</em>, que no es una muestra del electorado. Arriba tienes los titulares de los medios, que son otra cosa distinta.
-</div>
-
-<footer class="footer">
-  Termómetro de la Guerra Cultural — <a href="https://guerracultural.es/">guerracultural.es</a><br>
-  Titulares vía RSS público de cada medio · Tweets vía API pública de syndication de X<br>
-  <span id="pie"></span>
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <header>
+        <h2>Escaños y votos</h2>
+        <p>Partidos con representación. La diferencia se calcula frente a las generales de julio de 2023.</p>
+      </header>
+      <div class="gc-panel" style="overflow-x:auto">
+        <table class="gc-table">
+          <thead><tr><th>Partido</th><th class="n">Escaños</th><th class="n">vs 2023</th><th class="n">Votos</th><th class="n">%</th></tr></thead>
+          <tbody>
+<tr><td><span class="sw" style="background:#1d6fb8"></span>PP</td><td class="n"><b>132</b></td><td class="n"><span class="gc-down">-5</span></td><td class="n">9.203.551</td><td class="n">32,53&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#d7262f"></span>PSOE</td><td class="n"><b>116</b></td><td class="n"><span class="gc-down">-5</span></td><td class="n">8.168.941</td><td class="n">28,87&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#5aa02c"></span>Vox</td><td class="n"><b>52</b></td><td class="n"><span class="gc-up">+19</span></td><td class="n">4.555.225</td><td class="n">16,10&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#e8a33d"></span>ERC</td><td class="n"><b>11</b></td><td class="n"><span class="gc-up">+4</span></td><td class="n">849.520</td><td class="n">3,00&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#8a4fb3"></span>Frente Amplio</td><td class="n"><b>10</b></td><td class="n"><span class="gc-meta">nuevo</span></td><td class="n">1.434.767</td><td class="n">5,07&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#1a9a8e"></span>EH Bildu</td><td class="n"><b>7</b></td><td class="n"><span class="gc-up">+1</span></td><td class="n">514.281</td><td class="n">1,81&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#2bb0b8"></span>Junts</td><td class="n"><b>5</b></td><td class="n"><span class="gc-down">-2</span></td><td class="n">428.895</td><td class="n">1,51&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#3f8f5a"></span>Adelante Andalucía</td><td class="n"><b>4</b></td><td class="n"><span class="gc-up">+4</span></td><td class="n">541.427</td><td class="n">1,91&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#e07b39"></span>Compromís</td><td class="n"><b>3</b></td><td class="n"><span class="gc-meta">nuevo</span></td><td class="n">395.727</td><td class="n">1,39&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#7ab8e0"></span>BNG</td><td class="n"><b>3</b></td><td class="n"><span class="gc-up">+2</span></td><td class="n">287.072</td><td class="n">1,01&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#3c8a3a"></span>EAJ-PNV</td><td class="n"><b>3</b></td><td class="n"><span class="gc-down">-2</span></td><td class="n">257.067</td><td class="n">0,90&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#e6c229"></span>Coalición Canaria</td><td class="n"><b>2</b></td><td class="n"><span class="gc-up">+1</span></td><td class="n">129.066</td><td class="n">0,45&nbsp;%</td></tr>
+<tr><td><span class="sw" style="background:#4a5d9e"></span>UPN-PP</td><td class="n"><b>2</b></td><td class="n"><span class="gc-up">+1</span></td><td class="n">118.540</td><td class="n">0,41&nbsp;%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="gc-blocks" style="margin-top:1.5rem">
+        <div class="gc-block"><b>28.593.848</b><span>votos emitidos</span></div>
+        <div class="gc-block"><b>1,26&nbsp;%</b><span>voto en blanco</span></div>
+        <div class="gc-block"><b>1,06&nbsp;%</b><span>voto nulo</span></div>
+      </div>
+      <p class="gc-pie">Escrutinio provisional del Ministerio del Interior al 99,99&nbsp;%. Los resultados oficiales los proclama la Junta Electoral Central. «Nuevo» marca candidaturas que no se presentaron con ese nombre en 2023 (Sumar obtuvo 31 escaños entonces, así que la comparación con sus herederos es aproximada).</p>
+    </div>
+  </section>
+</main>
+<footer class="gc-footer">
+  <div class="gc-wrap">
+    <p>Termómetro de la Guerra Cultural · <a href="index.html">volver al termómetro de X</a></p>
+  </div>
 </footer>
-
-<script>
-const MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-
-function esc(s){
-  return String(s == null ? '' : s)
-    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
-    .replace(/"/g,'&quot;');
-}
-
-function fechaCorta(iso){
-  if(!iso) return '';
-  const d = new Date(iso);
-  if(isNaN(d)) return iso;
-  return d.getDate() + ' ' + MESES[d.getMonth()].slice(0,3) + ' · ' +
-         String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0');
-}
-
-function fechaLarga(iso){
-  const d = new Date(iso + 'T00:00:00');
-  if(isNaN(d)) return iso;
-  return d.getDate() + ' de ' + MESES[d.getMonth()];
-}
-
-let FECHA_ELECCION = '2026-11-29T00:00:00';
-
-function tick(){
-  const ahora = new Date();
-  const fin = new Date(FECHA_ELECCION);
-  let ms = fin - ahora;
-  const hecho = ms <= 0;
-  if(hecho) ms = 0;
-  const min = Math.floor(ms / 60000);
-  document.getElementById('dias').textContent  = Math.floor(min / 1440);
-  document.getElementById('horas').textContent = Math.floor((min % 1440) / 60);
-  document.getElementById('min').textContent   = min % 60;
-  if(hecho){
-    document.querySelector('.cuenta').innerHTML =
-      '<div class="bloque"><div class="num" style="font-size:1.3rem">Jornada electoral</div></div>';
-  }
-}
-
-function pintaHitos(hitos){
-  const hoy = new Date().toISOString().slice(0,10);
-  const diaEleccion = FECHA_ELECCION.slice(0,10);
-  document.getElementById('hitos').innerHTML = hitos.map(function(h){
-    let cls = 'futuro';
-    if(h.fecha < hoy) cls = 'pasado';
-    else if(h.fecha === hoy) cls = 'dia';
-    if(h.fecha === diaEleccion) cls = 'dia';
-    return '<div class="hito ' + cls + '">' +
-      '<div class="f">' + esc(fechaLarga(h.fecha)) + '</div>' +
-      '<div class="t">' + esc(h.titulo) + '</div>' +
-      '<div class="d">' + esc(h.detalle) + '</div></div>';
-  }).join('');
-}
-
-function pintaMedios(fuentes){
-  const vivas = fuentes.filter(function(f){ return f.noticias && f.noticias.length; });
-  if(!vivas.length){
-    document.getElementById('medios').innerHTML =
-      '<div class="cargando">No hay titulares disponibles ahora mismo.</div>';
-    return;
-  }
-  document.getElementById('medios').innerHTML = vivas.map(function(f){
-    return '<div class="medio"><h3><span>' + esc(f.medio) + '</span><b>' +
-      f.noticias.length + '</b></h3>' +
-      f.noticias.map(function(n){
-        return '<a class="nota" href="' + esc(n.url) + '" target="_blank" rel="noopener">' +
-          esc(n.titular) + '<span class="fe">' + esc(fechaCorta(n.fecha)) + '</span></a>';
-      }).join('') + '</div>';
-  }).join('');
-}
-
-function pintaTweets(tweets){
-  const ok = tweets.filter(function(t){ return t && t.texto; });
-  if(!ok.length){
-    document.getElementById('tweets').innerHTML =
-      '<div class="cargando">Todavía no hay tweets en la lista.</div>';
-    return;
-  }
-  document.getElementById('tweets').innerHTML = ok.map(function(t){
-    return '<div class="tw"><div class="top"><span class="au">' + esc(t.autor) + '</span>' +
-      '<span class="us">' + esc(t.usuario) + '</span></div>' +
-      '<div class="tx">' + esc(t.texto) + '</div>' +
-      '<div class="mt"><span>' + esc(fechaCorta(t.fecha)) + '</span>' +
-      '<span>♥ ' + (t.likes == null ? '—' : t.likes) + '</span>' +
-      '<a href="' + esc(t.url) + '" target="_blank" rel="noopener">ver en X</a></div></div>';
-  }).join('');
-}
-
-function pintaBluesky(posts){
-  const ok = (posts || []).filter(function(t){ return t && t.texto; });
-  if(!ok.length){
-    document.getElementById('bluesky').innerHTML =
-      '<div class="cargando">Todavía no hay posts recogidos.</div>';
-    return;
-  }
-  document.getElementById('bluesky').innerHTML = ok.map(function(t){
-    return '<div class="tw bs"><div class="top"><span class="au">' + esc(t.autor || t.usuario) + '</span>' +
-      '<span class="us">' + esc(t.usuario) + '</span></div>' +
-      '<div class="tx">' + esc(t.texto) + '</div>' +
-      '<div class="mt"><span>' + esc(fechaCorta(t.fecha)) + '</span>' +
-      '<span>♥ ' + (t.likes == null ? '—' : t.likes) + '</span>' +
-      '<span>🔁 ' + (t.rts == null ? '—' : t.rts) + '</span>' +
-      '<a href="' + esc(t.url) + '" target="_blank" rel="noopener">ver en Bluesky</a></div></div>';
-  }).join('');
-}
-
-fetch('elecciones.json', {cache:'no-store'})
-  .then(function(r){ return r.json(); })
-  .then(function(d){
-    if(d.eleccion && d.eleccion.fecha){
-      FECHA_ELECCION = d.eleccion.fecha + 'T00:00:00';
-    }
-    if(Array.isArray(d.hitos)) pintaHitos(d.hitos);
-    pintaMedios(d.fuentes || []);
-    pintaTweets(d.tweets || []);
-    pintaBluesky(d.bluesky || []);
-    const gen = d.generado ? new Date(d.generado) : null;
-    if(gen && !isNaN(gen)){
-      const txt = 'Datos actualizados: ' + gen.toLocaleString('es-ES');
-      document.getElementById('actualizado').textContent = txt;
-      document.getElementById('pie').textContent = txt;
-    }
-  })
-  .catch(function(e){
-    document.getElementById('medios').innerHTML =
-      '<div class="cargando">No se pudo cargar elecciones.json (' + esc(e.message) + ').</div>';
-    document.getElementById('hitos').innerHTML = '';
-    document.getElementById('tweets').innerHTML = '';
-  });
-
-tick();
-setInterval(tick, 30000);
-</script>
 </body>
 </html>

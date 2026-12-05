@@ -3,75 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>X vs Bluesky — Termómetro de la Guerra Cultural</title>
+<title>X frente a Bluesky — Termómetro de la Guerra Cultural</title>
 <meta name="description" content="El mismo tema medido en X y en Bluesky. Posiciones relativas, no volúmenes.">
-<style>
-  :root { color-scheme: dark; }
-  body { margin:0; padding:2rem 1rem 4rem; background:#0e0e14; color:#e8e8f0;
-         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.5; }
-  .wrap { max-width:860px; margin:0 auto; }
-  nav { display:flex; gap:0.6rem; flex-wrap:wrap; margin-bottom:2rem; }
-  nav a { text-decoration:none; color:#e8e8f0; border:1px solid rgba(255,255,255,0.18);
-          padding:0.4rem 0.8rem; border-radius:999px; font-size:0.82rem; }
-  nav a:hover { border-color:rgba(255,255,255,0.45); }
-  nav a.aqui { background:rgba(29,155,240,0.18); border-color:#1d9bf0; }
-  h1 { font-size:1.6rem; margin:0 0 0.3rem; }
-  .lead { opacity:0.7; font-size:0.9rem; margin-bottom:2rem; }
-  h2 { font-size:1.35rem; margin:0 0 0.2rem; }
-  .gc-sub { opacity:0.65; font-size:0.82rem; margin-bottom:1rem; line-height:1.5; }
-  .gc-leyenda { display:flex; gap:1.2rem; font-size:0.8rem; margin-bottom:1.25rem; flex-wrap:wrap; }
-  .gc-leyenda span { display:flex; align-items:center; gap:0.4rem; }
-  .gc-punto { width:11px; height:11px; border-radius:3px; display:inline-block; }
-  .gc-grupo { margin:1.6rem 0 0.7rem; font-size:0.95rem; font-weight:600; }
-  .gc-grupo .gc-cuenta { font-weight:400; opacity:0.6; font-size:0.82rem; }
-  .gc-tema { margin-bottom:0.85rem; }
-  .gc-cab { display:flex; justify-content:space-between; align-items:baseline; font-size:0.83rem; margin-bottom:3px; gap:0.5rem; }
-  .gc-nombre { font-weight:500; }
-  .gc-lectura { opacity:0.6; font-size:0.75rem; white-space:nowrap; }
-  .gc-fila { display:grid; grid-template-columns:34px 1fr 34px; align-items:center; gap:6px; margin-bottom:2px; }
-  .gc-etq { font-size:0.7rem; opacity:0.55; text-align:right; }
-  .gc-barra { height:8px; border-radius:4px; background:rgba(128,128,128,0.16); overflow:hidden; }
-  .gc-relleno { height:100%; border-radius:4px; transition:width 0.4s ease; }
-  .gc-x { background:#1d9bf0; }
-  .gc-bs { background:#f59e0b; }
-  .gc-estado { opacity:0.6; font-size:0.85rem; }
-  .gc-pie { opacity:0.5; font-size:0.72rem; margin-top:1.5rem; line-height:1.5; }
-  footer { margin-top:3rem; opacity:0.45; font-size:0.75rem; }
-<style>
-  .gc-nav { max-width:1200px; margin:1.25rem auto 0; padding:0 1rem; display:flex; gap:0.6rem; flex-wrap:wrap; }
-  .gc-nav a { text-decoration:none; color:inherit; border:1px solid rgba(128,128,128,0.35);
-              padding:0.4rem 0.85rem; border-radius:999px; font-size:0.82rem; }
-  .gc-nav a:hover { border-color:rgba(128,128,128,0.75); }
-  .gc-nav a.aqui { background:rgba(29,155,240,0.16); border-color:#1d9bf0; }
-  @media (max-width: 700px) {
-    body { padding: 0 0.7rem; }
-    .gc-card, .gc-tema, .gc-top { min-width: 0; }
-    .gc-top p, .gc-autor-ej { overflow-wrap: anywhere; }
-  }
-  html, body { max-width: 100%; overflow-x: hidden; }
-</style>
-</style>
+<link rel="canonical" href="https://guerracultural.es/comparativa.html">
+<link rel="stylesheet" href="assets/gc.css">
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <a href="index.html">📊 Dashboard X</a>
-    <a href="bluesky.html">🦋 Dashboard Bluesky</a>
-    <a class="aqui" href="comparativa.html">⚖️ Comparativa</a>
-  </nav>
+<header class="gc-bar">
+  <div class="gc-wrap">
+    <a class="gc-brand" href="index.html" aria-label="Termómetro de la Guerra Cultural, inicio">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3.5a2 2 0 0 1 4 0v10.1a4.5 4.5 0 1 1-4 0z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="17.5" r="2.4" fill="#c43b35"/><path d="M12 15V8" stroke="#c43b35" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Termómetro de la Guerra Cultural</span>
+    </a>
+    <nav class="gc-nav" aria-label="Secciones">
+      <a href="index.html" data-p="x">En X</a>
+      <a href="bluesky.html" data-p="bluesky">En Bluesky</a>
+      <a href="comparativa.html" data-p="comparativa" class="aqui" aria-current="page">X frente a Bluesky</a>
+      <a href="elecciones.html" data-p="elecciones">Elecciones 29-N</a>
+    </nav>
+  </div>
+</header>
 
-  <h1>⚖️ X vs Bluesky</h1>
-  <p class="lead">El mismo tema medido en dos plataformas, para ver qué amplifica cada una.</p>
-
-  <section id="gcCross">
-    <p class="gc-estado">Cargando comparativa…</p>
+<main>
+  <section class="gc-hero">
+    <div class="gc-wrap">
+      <h1>Qué amplifica cada red</h1>
+      <p class="gc-lead">Los mismos temas medidos en X y en Bluesky. Si un tema arde en una y no en la otra, aquí se ve.</p>
+    </div>
   </section>
-
-  <footer>
-    Termómetro de la Guerra Cultural · comparativa generada por el cron «Guerra Cultural - capa Bluesky».
-  </footer>
-</div>
-
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <div class="gc-panel gc-comp" id="gcCross"><p class="gc-estado">Cargando comparativa…</p></div>
+    </div>
+  </section>
+</main>
+<footer class="gc-footer"><div class="gc-wrap"><p>Termómetro de la Guerra Cultural · comparativa generada por el cron «capa Bluesky».</p></div></footer>
 <script>
   (async function () {
     const cont = document.getElementById('gcCross');
@@ -124,7 +90,7 @@
       const soloX = (d.solo_x || []).slice().sort(function (a, b) { return porId[b].brecha - porId[a].brecha; });
       const soloBs = (d.solo_bluesky || []).slice().sort(function (a, b) { return porId[a].brecha - porId[b].brecha; });
 
-      let html = '<p class="gc-sub">Las barras son <strong>posición relativa dentro de cada plataforma</strong> (0-100), ' +
+      let html = '<p class="gc-aviso">Las barras son <strong>posición relativa dentro de cada plataforma</strong> (0-100), ' +
         'no volúmenes: X y Bluesky son poblaciones distintas y sus totales no se pueden comparar ni sumar.</p>' +
         '<div class="gc-leyenda">' +
           '<span><i class="gc-punto gc-x"></i> X (intensidad del debate)</span>' +
@@ -134,9 +100,9 @@
       if (!temas.length) {
         html += '<p class="gc-estado">Aún no hay datos de Bluesky publicados.</p>';
       } else {
-        html += grupo('🔵 Solo se dispara en X', soloX, 'lo que amplifica X');
-        html += grupo('🟠 Solo se dispara en Bluesky', soloBs, 'lo que amplifica Bluesky');
-        html += grupo('🤝 Presente en ambas', (d.alineados || []).slice(), 'tema transversal');
+        html += grupo('Solo se dispara en X', soloX, 'lo que amplifica X');
+        html += grupo('Solo se dispara en Bluesky', soloBs, 'lo que amplifica Bluesky');
+        html += grupo('Presente en las dos', (d.alineados || []).slice(), 'tema transversal');
         html += '<p class="gc-pie">Fuente: <code>comparativa.json</code> · Bluesky vía API pública (app.bsky.feed.searchPosts, sin clave). ' +
                 'Última actualización: ' + esc((d.meta || {}).generated_at || 'n/d') + '. ' +
                 'Una brecha grande significa que el tema vive en una plataforma y no en la otra, no que sea más importante.</p>';

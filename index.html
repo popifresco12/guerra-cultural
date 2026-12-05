@@ -31,627 +31,326 @@
   "url": "https://guerracultural.es/"
 }
 </script>
-<script src="vendor/chart.umd.min.js"></script>
-<style>
-  :root {
-    --bg: #0f0f13;
-    --card: #1a1a24;
-    --border: #2a2a3a;
-    --text: #e0e0e0;
-    --muted: #8888a0;
-    --accent-red: #ff4560;
-    --accent-blue: #4590ff;
-    --accent-green: #45d480;
-    --accent-orange: #ff9500;
-    --accent-purple: #a855f7;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: system-ui, -apple-system, sans-serif;
-    padding: 2rem;
-    overflow-x: hidden;
-  }
-  .header {
-    text-align: center;
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .header h1 {
-    font-size: 2.2rem;
-    font-weight: 700;
-    background: linear-gradient(135deg, #ff4560, #ff9500);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    margin-bottom: 0.5rem;
-  }
-  .header .subtitle {
-    color: var(--muted);
-    font-size: 0.9rem;
-  }
-  .header .date {
-    color: var(--accent-green);
-    font-size: 0.85rem;
-    margin-top: 0.5rem;
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(360px, 100%), 1fr));
-    gap: 1rem;
-    max-width: 1400px;
-    margin: 0 auto;
-  }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.25rem;
-    transition: border-color 0.2s;
-  }
-  .card:hover { border-color: #444; }
-  .card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 0.75rem;
-  }
-  .card-title {
-    font-size: 1rem;
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .card-tag {
-    font-size: 0.65rem;
-    padding: 2px 8px;
-    border-radius: 4px;
-    font-weight: 500;
-    white-space: nowrap;
-  }
-  .tag-hot { background: rgba(255,69,96,0.2); color: #ff4560; }
-  .tag-moderate { background: rgba(255,149,0,0.2); color: #ff9500; }
-  .tag-cooling { background: rgba(69,212,128,0.2); color: #45d480; }
-  .tag-stable { background: rgba(168,133,247,0.2); color: #a855f7; }
-  .card-body { font-size: 0.82rem; line-height: 1.6; color: var(--muted); }
-  .card-body strong { color: var(--text); }
-  .card-body .quote {
-    border-left: 2px solid var(--border);
-    padding-left: 0.75rem;
-    margin: 0.5rem 0;
-    font-style: italic;
-    color: var(--muted);
-    font-size: 0.78rem;
-  }
-  .momentum {
-    margin-top: 0.75rem;
-    padding-top: 0.75rem;
-    border-top: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 0.78rem;
-  }
-  .momentum-label { color: var(--muted); }
-  .momentum-bar {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .bar-track {
-    width: 100px;
-    height: 4px;
-    background: var(--border);
-    border-radius: 2px;
-    position: relative;
-  }
-  .bar-fill {
-    height: 100%;
-    border-radius: 2px;
-    transition: width 0.5s;
-  }
-  .bar-left { background: var(--accent-red); }
-  .bar-right { background: var(--accent-blue); }
-  .momentum-text { font-weight: 600; }
-  .momentum-text.m-right { color: var(--accent-blue); }
-  .momentum-text.m-left { color: var(--accent-red); }
-  .momentum-text.m-center { color: var(--accent-orange); }
-  .stats-row {
-    display: flex;
-    gap: 1rem;
-    margin-top: 0.75rem;
-    padding-top: 0.75rem;
-    border-top: 1px solid var(--border);
-    font-size: 0.78rem;
-  }
-  .stat-item { color: var(--muted); }
-  .stat-item span { color: var(--text); font-weight: 500; }
-  .chart-section {
-    max-width: 1400px;
-    margin: 2rem auto;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.5rem;
-  }
-  .chart-section h3 {
-    font-size: 1rem;
-    margin-bottom: 1rem;
-    color: var(--text);
-  }
-  .charts-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-    height: 300px;
-  }
-  .chart-pair {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-  }
-  .history-pair {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-  }
-  .chart-box {
-    position: relative;
-    height: 300px;
-  }
-  .chart-box canvas {
-    width: 100% !important;
-    height: 100% !important;
-  }
-  .trending-section {
-    max-width: 1400px;
-    margin: 2rem auto;
-  }
-  .trending-section h3 {
-    font-size: 1rem;
-    margin-bottom: 1rem;
-    color: var(--text);
-  }
-  .trending-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 0.75rem;
-  }
-  .trending-item {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0.75rem 1rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .trending-item .topic { font-size: 0.85rem; }
-  .trending-item .change { font-size: 0.8rem; font-weight: 600; }
-  .change.up { color: var(--accent-red); }
-  .change.down { color: var(--accent-blue); }
-  .change.stable { color: var(--accent-green); }
-  .footer {
-    text-align: center;
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 0.75rem;
-  }
-  .footer a { color: var(--accent-blue); text-decoration: none; }
-  @media (max-width: 768px) {
-    body { padding: 1rem; }
-    .grid { grid-template-columns: 1fr; }
-    .charts-grid { grid-template-columns: 1fr; height: auto; }
-    .header h1 { font-size: 1.5rem; }
-    /* Fix desborde horizontal en móvil: apilar a 1 columna */
-    .chart-pair, .history-pair {
-      grid-template-columns: 1fr !important;
-    }
-    .chart-box { height: 280px; }
-    .chart-section div[style*="repeat(auto-fill"] {
-      grid-template-columns: 1fr !important;
-    }
-    .trending-list { grid-template-columns: 1fr; }
-  }
-</style>
+<meta name="theme-color" content="#eef1f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12161b" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="assets/gc.css">
+<script src="vendor/chart.umd.min.js" defer></script>
 </head>
 <body>
-<!-- Navegacion entre las tres vistas -->
-<style>
-  .gc-nav { max-width:1200px; margin:1.25rem auto 0; padding:0 1rem; display:flex; gap:0.6rem; flex-wrap:wrap; }
-  .gc-nav a { text-decoration:none; color:inherit; border:1px solid rgba(128,128,128,0.35);
-              padding:0.4rem 0.85rem; border-radius:999px; font-size:0.82rem; }
-  .gc-nav a:hover { border-color:rgba(128,128,128,0.75); }
-  .gc-nav a.aqui { background:rgba(29,155,240,0.16); border-color:#1d9bf0; }
-</style>
-<nav class="gc-nav">
-  <a class="aqui" href="index.html">📊 Dashboard X</a>
-  <a href="elecciones.html">🗳️ Elecciones 29-N</a>
-  <a href="bluesky.html">🦋 Dashboard Bluesky</a>
-  <a href="comparativa.html">⚖️ Comparativa X vs Bluesky</a>
-</nav>
-<div id="metaBanner" style="display:none;max-width:1400px;margin:0 auto 1rem;background:rgba(255,149,0,0.12);border:1px solid #ff9500;border-radius:8px;padding:0.6rem 1rem;font-size:0.8rem;color:#ff9500"></div>
-<div class="header">
-  <h1>⚔️ Termómetro de la Guerra Cultural</h1>
-  <div class="subtitle">Análisis de la conversación en X · Enfoque: España</div>
-  <div class="date" id="currentDate"></div>
-</div>
-
-<!-- CHARTS TOP -->
-<div class="chart-section">
-  <h3>📊 Intensidad del debate por tema</h3>
-  <div class="legend" style="display:flex;flex-wrap:wrap;gap:0.9rem;align-items:center;font-size:0.72rem;color:var(--muted);margin:0.3rem 0 0.1rem;">
-    <span style="display:inline-flex;align-items:center;gap:0.35rem;"><span style="width:0.7rem;height:0.7rem;border-radius:3px;background:#ff4560;display:inline-block;"></span>Muy alta (≥ 80)</span>
-    <span style="display:inline-flex;align-items:center;gap:0.35rem;"><span style="width:0.7rem;height:0.7rem;border-radius:3px;background:#ff9500;display:inline-block;"></span>Alta (65–79)</span>
-    <span style="display:inline-flex;align-items:center;gap:0.35rem;"><span style="width:0.7rem;height:0.7rem;border-radius:3px;background:#a855f7;display:inline-block;"></span>Media (50–64)</span>
-    <span style="display:inline-flex;align-items:center;gap:0.35rem;"><span style="width:0.7rem;height:0.7rem;border-radius:3px;background:#45d480;display:inline-block;"></span>Baja (&lt; 50)</span>
+<header class="gc-bar">
+  <div class="gc-wrap">
+    <a class="gc-brand" href="index.html" aria-label="Termómetro de la Guerra Cultural, inicio">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3.5a2 2 0 0 1 4 0v10.1a4.5 4.5 0 1 1-4 0z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="17.5" r="2.4" fill="#c43b35"/><path d="M12 15V8" stroke="#c43b35" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Termómetro de la Guerra Cultural</span>
+    </a>
+    <nav class="gc-nav" aria-label="Secciones">
+      <a href="index.html" data-p="x" class="aqui" aria-current="page">En X</a>
+      <a href="bluesky.html" data-p="bluesky">En Bluesky</a>
+      <a href="comparativa.html" data-p="comparativa">X frente a Bluesky</a>
+      <a href="elecciones.html" data-p="elecciones">Elecciones 29-N</a>
+    </nav>
   </div>
-  <div class="chart-pair">
-    <div class="chart-box"><canvas id="intensityChart"></canvas></div>
-    <div class="chart-box"><canvas id="momentumChart"></canvas></div>
+</header>
+
+<main>
+  <section class="gc-hero">
+    <div class="gc-wrap">
+      <h1>Cómo de caliente está el debate en X</h1>
+      <p class="gc-lead">Trece temas de la guerra cultural española, medidos cada mañana: cuánto se habla de cada uno y qué lado lleva la conversación.</p>
+      <p class="gc-stamp" id="stamp">Cargando datos…</p>
+      <div id="staleNote"></div>
+    </div>
+  </section>
+
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <header>
+        <h2>Temperatura por tema</h2>
+        <p>Intensidad del debate de 0 a 100, de mayor a menor.</p>
+      </header>
+      <div class="gc-panel">
+        <div class="gc-thermo" id="thermo"><p class="gc-loading">Cargando…</p></div>
+        <div class="gc-scale" aria-hidden="true">
+          <span><i style="background:var(--heat-0)"></i>Baja (&lt; 50)</span>
+          <span><i style="background:var(--heat-1)"></i>Media (50–64)</span>
+          <span><i style="background:var(--heat-2)"></i>Alta (65–79)</span>
+          <span><i style="background:var(--heat-3)"></i>Muy alta (80+)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <header>
+        <h2>Hacia dónde se inclina</h2>
+        <p>Cada punto es un tema: a la derecha, más intensidad; arriba, el debate lo lleva la derecha; abajo, la izquierda.</p>
+      </header>
+      <div class="gc-two">
+        <div class="gc-panel"><div class="gc-chart"><canvas id="leanChart" aria-label="Intensidad frente a inclinación por tema" role="img"></canvas></div></div>
+        <div class="gc-panel" id="historyPanel">
+          <div class="gc-alerts">
+            <h3>Evolución reciente</h3>
+            <div class="gc-chart" style="height:200px"><canvas id="historyChart" aria-label="Evolución de la intensidad" role="img"></canvas></div>
+            <div id="historyAlerts" style="margin-top:1rem"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <header>
+        <h2>Tema a tema</h2>
+        <p>Qué se discute, una frase que lo resume y quién lidera la conversación.</p>
+      </header>
+      <div class="gc-topics" id="topics"></div>
+    </div>
+  </section>
+
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <header>
+        <h2>Qué sube y qué baja</h2>
+        <p>Cambios respecto a la medición anterior.</p>
+      </header>
+      <div class="gc-trends" id="trends"></div>
+    </div>
+  </section>
+
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <header><h2>Polémicas recientes</h2></header>
+      <div class="gc-cards" id="news"></div>
+    </div>
+  </section>
+
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <header><h2>Tuits virales</h2><p>Los mensajes con más difusión de los últimos días, tal como se publicaron.</p></header>
+      <div class="gc-cards" id="virals"></div>
+    </div>
+  </section>
+
+  <section class="gc-section">
+    <div class="gc-wrap">
+      <header><h2>Directorio de cuentas</h2><p>Perfiles que marcan el debate, agrupados por orientación.</p></header>
+      <div class="gc-accounts" id="accounts"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="gc-footer">
+  <div class="gc-wrap">
+    <p>Datos de búsquedas en X con Grok (xAI) y análisis generado por IA, que puede contener sesgos. Miden el volumen e intensidad del debate en X, no la opinión de la población.</p>
+    <p>Hecho por popifresco12 · datos abiertos en <a href="https://github.com/popifresco12/guerra-cultural" rel="noopener">GitHub</a> · <a href="https://x.com/search?q=guerra%20cultural%20Espa%C3%B1a&amp;f=live" target="_blank" rel="noopener noreferrer">ver la conversación en directo</a></p>
+    <p class="gc-trace" id="trace"></p>
   </div>
-  <div style="font-size:0.72rem;color:var(--muted);margin-top:0.5rem">Cada punto cruza intensidad (eje X) con inclinación del debate (eje Y: abajo izquierda, arriba derecha).</div>
-</div>
-
-<!-- HISTORY OVERVIEW -->
-<div class="chart-section" id="historySection" style="display:none">
-  <h3>📈 Evolución semanal</h3>
-  <div class="history-pair">
-    <div class="chart-box"><canvas id="historyChart"></canvas></div>
-    <div id="historyAlerts"></div>
-  </div>
-</div>
-
-<!-- TOPIC CARDS -->
-<div class="grid" id="topicGrid"></div>
-
-<!-- TRENDING -->
-<div class="trending-section">
-  <h3>🔥 Temas en auge vs. en declive</h3>
-  <div class="trending-list" id="trendingList"></div>
-</div>
-
-<!-- NEWS / POLÉMICAS RECIENTES -->
-<div class="chart-section">
-  <h3>📰 Polémicas recientes</h3>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem" id="newsGrid"></div>
-</div>
-
-<!-- ACCOUNTS DIRECTORY -->
-<div class="chart-section">
-  <h3>👥 Directorio de cuentas por espectro político</h3>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem" id="accountsGrid"></div>
-</div>
-
-<!-- VIRAL TWEETS -->
-<div class="chart-section">
-  <h3>🔥 Hilos y tuits virales del momento</h3>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem" id="viralGrid"></div>
-</div>
-
-<div class="footer">
-  <p>Datos obtenidos mediante búsqueda en X con Grok (xAI) · Análisis generado por IA · <a href="https://x.com/search?q=guerra+cultural+Espa%C3%B1a&f=live" target="_blank">Ver conversación en directo</a></p>
-  <p id="metaFooter" style="margin-top:0.5rem;color:var(--accent-purple)"></p>
-  <p style="margin-top:0.5rem;">Las tendencias reflejan el volumen e intensidad del debate en X, no encuestas representativas de la población.</p>
-  <p style="margin-top:0.75rem;font-size:0.78rem;color:var(--muted)"><strong>Autor:</strong> popifresco12 — Desarrollador de aplicaciones web que ha tomado un camino diferente en 2026, monitoriza la intensidad del debate cultural y político en España y publica datos.</p>
-</div>
+</footer>
 
 <script>
-// Dynamic date — se pinta en renderMeta() con meta.generated_at real (no la hora local del visitante)
-const dayNames = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const num = (v, d = 0) => { const n = Number(v); return Number.isFinite(n) ? Math.max(0, Math.min(100, n)) : d; };
+  const xHandle = (h) => String(h || '').replace(/^@/, '').replace(/[^A-Za-z0-9_]/g, '');
+  const safeX = (u) => /^https:\/\/(x|twitter)\.com\//.test(String(u || '')) ? String(u) : '';
+  const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const lean = (t) => t.momentumDir === 'left' ? { k: 'l', txt: 'Lleva el debate la izquierda' } : t.momentumDir === 'right' ? { k: 'r', txt: 'Lleva el debate la derecha' } : { k: 'c', txt: 'Debate empatado' };
+  const heatLabel = (i) => i >= 80 ? 'muy alta' : i >= 65 ? 'alta' : i >= 50 ? 'media' : 'baja';
 
-function fmtRelTime(isoStr) {
-  // devuelve "hace X horas" / "hace X minutos" desde generated_at hasta ahora
-  const gen = new Date(isoStr);
-  if (isNaN(gen.getTime())) return isoStr || '—';
-  const diffMs = Date.now() - gen.getTime();
-  const mins = Math.floor(diffMs / 60000);
-  if (mins < 1) return 'hace menos de 1 minuto';
-  if (mins < 60) return 'hace ' + mins + ' minuto' + (mins !== 1 ? 's' : '');
-  const hours = Math.floor(mins / 60);
-  if (hours < 24) return 'hace ' + hours + ' hora' + (hours !== 1 ? 's' : '');
-  const days = Math.floor(hours / 24);
-  return 'hace ' + days + ' día' + (days !== 1 ? 's' : '');
-}
+  function relTime(iso) {
+    const d = new Date(iso); if (isNaN(d)) return '';
+    const m = Math.floor((Date.now() - d) / 60000);
+    if (m < 60) return 'hace ' + Math.max(1, m) + ' min';
+    const h = Math.floor(m / 60); if (h < 24) return 'hace ' + h + ' h';
+    const dd = Math.floor(h / 24); return 'hace ' + dd + (dd === 1 ? ' día' : ' días');
+  }
 
-// --- DATA (loaded from data.json; render happens in renderAll()) ---
-let topics = [], news = [], accounts = [], trends = [], virals = [];
-
-// --- HISTORY (server-side history.json first, localStorage fallback) ---
-let historyData = [];
-async function loadHistory() {
-  try {
-    const res = await fetch('history.json', { cache: 'no-store' });
-    if (res.ok) {
-      const h = await res.json();
-      if (Array.isArray(h) && h.length > 0) { historyData = h; return; }
+  function renderMeta(meta) {
+    const st = $('stamp');
+    const gen = meta && meta.generated_at ? new Date(meta.generated_at) : null;
+    if (gen && !isNaN(gen)) {
+      st.textContent = 'Actualizado ' + relTime(meta.generated_at) + ' · ' + gen.toLocaleDateString('es-ES', { day: 'numeric', month: 'long' }) + ', ' + gen.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
+    } else st.textContent = 'Sin fecha de actualización';
+    const stale = (meta && meta.stale_topics) || [];
+    const streak = Number(meta && meta.blocked_streak_days) || 0;
+    if (stale.length) {
+      st.classList.add('viejo');
+      const desde = meta.previous_generated_at ? new Date(meta.previous_generated_at) : null;
+      $('staleNote').innerHTML = '<p class="gc-note" role="status"><span>⏸</span><span><b>Datos sin refrescar' +
+        (streak > 1 ? ' desde hace ' + streak + ' días' : '') + '.</b> La búsqueda en X no ha devuelto datos nuevos para ' +
+        (stale.length >= 13 ? 'ningún tema' : stale.length + ' temas') + ', así que se muestran los valores de la última medición buena.</span></p>';
     }
-  } catch(e) {}
-  try {
-    const stored = localStorage.getItem('gc_history');
-    if (stored) historyData = JSON.parse(stored);
-  } catch(e) {}
-}
-
-function renderMeta(meta) {
-  if (!meta) return;
-  const banner = document.getElementById('metaBanner');
-  const footer = document.getElementById('metaFooter');
-  // Banner superior: hora REAL de generación (no la hora local del visitante)
-  const dateEl = document.getElementById('currentDate');
-  if (dateEl && meta.generated_at) {
-    const gen = new Date(meta.generated_at);
-    if (!isNaN(gen.getTime())) {
-      dateEl.textContent = '📅 Datos actualizados ' + fmtRelTime(meta.generated_at) +
-        ' · ' + gen.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }) +
-        ' · ' + gen.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
-    }
+    const q = (meta && meta.queries) ? meta.queries.length : 0;
+    $('trace').textContent = 'Generado ' + (meta && meta.generated_at || '—') + (q ? ' · ' + q + ' búsquedas' : '') + (meta && meta.source ? ' · ' + meta.source : '');
   }
-  if (footer) {
-    footer.textContent = '🔎 Trazabilidad: datos generados ' + (meta.generated_at || '—') +
-      (meta.queries ? ' · ' + meta.queries.length + ' búsquedas en X' : '') +
-      (meta.stale_topics && meta.stale_topics.length ? ' · ⚠️ tópicos con datos previos: ' + meta.stale_topics.join(', ') : '');
+
+  function renderThermo(topics) {
+    const sorted = topics.slice().sort((a, b) => num(b.intensity) - num(a.intensity));
+    $('thermo').innerHTML = sorted.map((t) => {
+      const i = num(t.intensity), l = lean(t);
+      return '<div class="gc-thermo-row">' +
+        '<div class="gc-thermo-name"><em aria-hidden="true">' + esc(t.icon) + '</em><span>' + esc(t.name) + '</span></div>' +
+        '<div class="gc-tube" role="img" aria-label="Intensidad ' + i + ' de 100, ' + heatLabel(i) + '"><i style="width:' + i + '%;--full:' + (i ? (10000 / i).toFixed(1) : 100) + '%"></i></div>' +
+        '<div class="gc-thermo-val">' + i + '</div>' +
+        '<div class="gc-lean-chip"><b class="' + l.k + '">' + (l.k === 'l' ? '◀ izquierda' : l.k === 'r' ? 'derecha ▶' : '◆ empate') + '</b></div>' +
+        '</div>';
+    }).join('');
   }
-  if (banner && meta.stale_topics && meta.stale_topics.length) {
-    banner.style.display = 'block';
-    banner.textContent = '⚠️ ' + meta.stale_topics.length + ' tópico(s) sin datos frescos en esta actualización — se muestra el valor anterior: ' + meta.stale_topics.join(', ');
+
+  function renderTopics(topics) {
+    const sorted = topics.slice().sort((a, b) => num(b.intensity) - num(a.intensity));
+    $('topics').innerHTML = sorted.map((t) => {
+      const i = num(t.intensity), pos = num(t.momentum, 50), l = lean(t);
+      const pill = i >= 80 ? 'hot' : i >= 65 ? 'mid' : '';
+      const facts = Array.isArray(t.details) ? t.details.filter((d) => Array.isArray(d) && d.length >= 2) : [];
+      return '<article class="gc-topic">' +
+        '<div class="gc-topic-head"><div><h3>' + esc(t.icon) + ' ' + esc(t.name) + '</h3>' +
+        '<span class="gc-pill ' + pill + '" style="margin-top:.45rem">' + esc(String(t.tag || '').replace(/^[^\p{L}]+/u, '')) + '</span></div>' +
+        '<div class="gc-temp"><b>' + i + '</b><span>intensidad</span></div></div>' +
+        (t.summary ? '<p>' + esc(t.summary) + '</p>' : '') +
+        (t.quote ? '<div class="gc-quote">' + esc(t.quote) + '</div>' : '') +
+        (facts.length ? '<dl class="gc-facts">' + facts.map((d) => '<div><dt>' + esc(d[0]) + '</dt><dd>' + esc(d[1]) + '</dd></div>').join('') + '</dl>' : '') +
+        '<div class="gc-lean"><div class="gc-lean-labels"><span>Izquierda</span><span>Derecha</span></div>' +
+        '<div class="gc-lean-track" role="img" aria-label="Inclinación ' + pos + ' sobre 100"><span class="gc-lean-dot" style="left:' + pos + '%"></span></div>' +
+        '<p class="gc-lean-text">' + l.txt + '</p></div>' +
+        '</article>';
+    }).join('');
   }
-}
 
-(async function init() {
-  try {
-    await loadHistory();
-    const res = await fetch('data.json', { cache: 'no-store' });
-    const d = await res.json();
-    topics = d.topics; news = d.news; accounts = d.accounts; trends = d.trends; virals = d.virals;
-    renderMeta(d.meta);
-    renderAll();
-  } catch(e) {
-    document.getElementById('currentDate').textContent = '⚠️ Error cargando data.json: ' + e.message;
+  function renderTrends(trends) {
+    $('trends').innerHTML = trends.map((t) => {
+      const c = ['up', 'down', 'stable'].includes(t.change) ? t.change : 'stable';
+      return '<div class="gc-trend"><b>' + esc(t.name) + '</b><strong class="' + c + '">' + esc(t.pct) + '</strong><span>' + esc(t.detail) + '</span></div>';
+    }).join('');
   }
-})();
 
-function renderAll() {
-  // Render news
-  const newsGrid = document.getElementById('newsGrid');
-  news.forEach(n => {
-    newsGrid.innerHTML += `
-      <div class="card">
-        <div style="font-size:0.75rem;color:var(--accent-orange);margin-bottom:0.5rem;font-weight:600">${n.date}</div>
-        <div style="font-size:0.9rem;font-weight:600;margin-bottom:0.5rem">${n.title}</div>
-        <div class="card-body"><p>${n.summary}</p></div>
-        <div style="margin-top:0.5rem;display:flex;gap:0.4rem;flex-wrap:wrap">
-          ${n.tags.map(t => `<span style="font-size:0.65rem;padding:2px 8px;border-radius:4px;background:rgba(168,133,247,0.15);color:#a855f7">${t}</span>`).join('')}
-        </div>
-        <div style="margin-top:0.5rem;font-size:0.7rem;color:var(--muted)">Fuente: ${n.source}</div>
-      </div>
-    `;
-  });
+  function renderNews(news) {
+    $('news').innerHTML = news.map((n) => '<article class="gc-item">' +
+      '<time>' + esc(n.date) + '</time><h3>' + esc(n.title) + '</h3><p>' + esc(n.summary) + '</p>' +
+      '<div class="gc-tags">' + (n.tags || []).map((t) => '<span class="gc-pill">' + esc(t) + '</span>').join('') + '</div>' +
+      '<div class="gc-foot"><span>Fuente: ' + esc(n.source) + '</span></div></article>').join('');
+  }
 
-  // Render accounts
-  const accountsGrid = document.getElementById('accountsGrid');
-  accounts.forEach(a => {
-    accountsGrid.innerHTML += `
-      <div class="card" style="padding:0.75rem 1rem">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.25rem">
-          <span style="font-weight:600;font-size:0.9rem"><a href="https://x.com/${a.handle.replace('@','')}" target="_blank" style="color:var(--accent-blue);text-decoration:none">${a.handle}</a></span>
-          <span style="font-size:0.65rem;padding:2px 8px;border-radius:4px;background:${a.color}22;color:${a.color};font-weight:500">${a.category}</span>
-        </div>
-        <div style="font-size:0.75rem;color:var(--text)">${a.name}</div>
-        <div style="font-size:0.72rem;color:var(--muted);margin-top:0.25rem">${a.desc}</div>
-      </div>
-    `;
-  });
+  function renderVirals(virals) {
+    $('virals').innerHTML = virals.map((v) => {
+      const link = safeX(v.link);
+      return '<article class="gc-item gc-tweet">' +
+        '<div class="gc-foot" style="margin:0;padding:0"><a class="gc-handle" href="https://x.com/' + xHandle(v.author) + '" target="_blank" rel="noopener noreferrer">' + esc(v.author) + '</a><time>' + esc(v.date) + '</time></div>' +
+        '<blockquote>' + esc(v.text) + '</blockquote>' +
+        '<div class="gc-foot"><span>' + esc(v.engagement) + '</span><span>' + esc(v.topic) +
+        (link ? ' · <a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">ver en X</a>' : '') + '</span></div></article>';
+    }).join('');
+  }
 
-  // Render cards
-  const grid = document.getElementById('topicGrid');
-  topics.forEach(t => {
-    const barWidth = t.momentum;
-    const barColor = t.momentumDir === 'right' ? 'var(--accent-blue)' : t.momentumDir === 'left' ? 'var(--accent-red)' : 'var(--accent-orange)';
-    const momentumText = t.momentumDir === 'right' ? 'Gana la derecha/crítica' : t.momentumDir === 'left' ? 'Gana la izquierda/defensa' : 'Empate técnico';
-    const momentumClass = t.momentumDir === 'right' ? 'm-right' : t.momentumDir === 'left' ? 'm-left' : 'm-center';
+  function catClass(c) {
+    c = String(c || '').toLowerCase();
+    if (c.includes('muy derecha')) return 'mder';
+    if (c.includes('derecha')) return 'der';
+    if (c.includes('izquierda')) return 'izq';
+    if (c.includes('joker')) return 'jok';
+    return 'neu';
+  }
+  function renderAccounts(accounts) {
+    const order = { izq: 0, neu: 1, jok: 2, der: 3, mder: 4 };
+    const list = accounts.slice().sort((a, b) => order[catClass(a.category)] - order[catClass(b.category)]);
+    $('accounts').innerHTML = list.map((a) => '<div class="gc-account">' +
+      '<div class="gc-account-head"><a class="gc-handle" href="https://x.com/' + xHandle(a.handle) + '" target="_blank" rel="noopener noreferrer">' + esc(a.handle) + '</a>' +
+      '<span class="gc-cat ' + catClass(a.category) + '">' + esc(a.category) + '</span></div>' +
+      '<small>' + esc(a.name) + '</small><p>' + esc(a.desc) + '</p></div>').join('');
+  }
 
-    grid.innerHTML += `
-      <div class="card">
-        <div class="card-header">
-          <div class="card-title">${t.icon} ${t.name}</div>
-          <span class="card-tag ${t.tagClass}">${t.tag}</span>
-        </div>
-        <div class="card-body">
-          <p>${t.summary}</p>
-          <div class="quote">${t.quote}</div>
-          <div class="stats-row">
-            ${t.details.map(d => `<div class="stat-item">${d[0]}: <span>${d[1]}</span></div>`).join('')}
-          </div>
-        </div>
-        <div class="momentum">
-          <span class="momentum-label">Quién lidera el debate</span>
-          <div class="momentum-bar">
-            <span style="font-size:0.7rem;color:var(--accent-red)">← Izda</span>
-            <div class="bar-track">
-              <div class="bar-fill" style="width:${barWidth}%;background:${barColor};margin-left:${t.momentumDir === 'right' ? '0' : t.momentumDir === 'left' ? '0' : 'auto'};${t.momentumDir === 'center' ? 'margin:0 auto;' : ''}"></div>
-            </div>
-            <span style="font-size:0.7rem;color:var(--accent-blue)">Dcha →</span>
-          </div>
-          <span class="momentum-text ${momentumClass}">${momentumText}</span>
-        </div>
-      </div>
-    `;
-  });
+  function chartBase() {
+    return {
+      grid: css('--rule'), tick: css('--muted'), ink: css('--ink'),
+      left: css('--left'), right: css('--right'), center: css('--center')
+    };
+  }
 
-  // Trending list
-  const trendingList = document.getElementById('trendingList');
-  trends.forEach(t => {
-    trendingList.innerHTML += `
-      <div class="trending-item">
-        <div>
-          <div class="topic">${t.name}</div>
-          <div style="font-size:0.7rem;color:var(--muted)">${t.detail}</div>
-        </div>
-        <div class="change ${t.change}">${t.pct}</div>
-      </div>
-    `;
-  });
-
-  // Charts
-  new Chart(document.getElementById('intensityChart'), {
-    type: 'bar',
-    data: {
-      labels: topics.map(t => t.name),
-      datasets: [{
-        label: 'Intensidad del debate (0-100)',
-        data: topics.map(t => t.intensity),
-        backgroundColor: topics.map(t =>
-          t.intensity >= 80 ? '#ff4560' : t.intensity >= 65 ? '#ff9500' : t.intensity >= 50 ? '#a855f7' : '#45d480'
-        ),
-        borderRadius: 4,
-      }]
-    },
-    options: {
-      responsive: true,
-      maintainAspectRatio: false,
-      indexAxis: 'y',
-      plugins: { legend: { display: false } },
-      scales: {
-        x: { grid: { color: '#2a2a3a' }, ticks: { color: '#8888a0' } },
-        y: { grid: { display: false }, ticks: { color: '#e0e0e0', font: { size: 10 } } }
-      }
-    }
-  });
-
-  new Chart(document.getElementById('momentumChart'), {
-    type: 'scatter',
-    data: {
-      datasets: [
-        {
-          label: 'Gana la derecha/crítica',
-          data: topics.filter(t => t.momentumDir === 'right').map(t => ({ x: t.intensity, y: t.momentum })),
-          backgroundColor: '#4590ffaa',
-          borderColor: '#4590ff',
-          pointRadius: 6,
+  function renderLean(topics) {
+    if (typeof Chart === 'undefined') return;
+    const c = chartBase();
+    const set = (dir, label, color) => ({
+      label, data: topics.filter((t) => t.momentumDir === dir).map((t) => ({ x: num(t.intensity), y: num(t.momentum, 50), n: t.name })),
+      backgroundColor: color, borderColor: color, pointRadius: 6, pointHoverRadius: 8
+    });
+    new Chart($('leanChart'), {
+      type: 'scatter',
+      data: { datasets: [set('right', 'Lleva la derecha', c.right), set('left', 'Lleva la izquierda', c.left), set('center', 'Empate', c.center)] },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom', labels: { color: c.tick, boxWidth: 10, usePointStyle: true } },
+          tooltip: { callbacks: { label: (ctx) => ctx.raw.n + ': intensidad ' + ctx.raw.x + ', inclinación ' + ctx.raw.y } }
         },
-        {
-          label: 'Gana la izquierda/defensa',
-          data: topics.filter(t => t.momentumDir === 'left').map(t => ({ x: t.intensity, y: t.momentum })),
-          backgroundColor: '#ff4560aa',
-          borderColor: '#ff4560',
-          pointRadius: 6,
-        },
-        {
-          label: 'Empate técnico',
-          data: topics.filter(t => t.momentumDir === 'center').map(t => ({ x: t.intensity, y: t.momentum })),
-          backgroundColor: '#ff9500aa',
-          borderColor: '#ff9500',
-          pointRadius: 6,
-        },
-      ]
-    },
-    options: {
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: {
-        legend: { labels: { color: '#8888a0', boxWidth: 10, font: { size: 10 } } },
-      },
-      scales: {
-        x: {
-          title: { display: true, text: 'Intensidad (0-100)', color: '#8888a0', font: { size: 10 } },
-          grid: { color: '#2a2a3a' }, ticks: { color: '#8888a0' }, min: 0, max: 100,
-        },
-        y: {
-          title: { display: true, text: 'Inclinación (0=Izda · 100=Dcha)', color: '#8888a0', font: { size: 10 } },
-          grid: { color: '#2a2a3a' }, ticks: { color: '#8888a0' }, min: 0, max: 100,
+        scales: {
+          x: { min: 0, max: 100, title: { display: true, text: 'Intensidad', color: c.tick }, grid: { color: c.grid }, ticks: { color: c.tick } },
+          y: { min: 0, max: 100, title: { display: true, text: 'Izquierda ← → Derecha', color: c.tick }, grid: { color: (ctx) => ctx.tick.value === 50 ? c.tick : c.grid }, ticks: { color: c.tick } }
         }
       }
-    }
-  });
-
-  // Viral tweets
-  const viralGrid = document.getElementById('viralGrid');
-  if (viralGrid) {
-    virals.forEach(v => {
-      viralGrid.innerHTML += `
-        <div class="card">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem">
-            <span style="font-size:0.8rem;color:var(--accent-blue)">${v.author}</span>
-            <span style="font-size:0.7rem;color:var(--muted)">${v.date}</span>
-          </div>
-          <div class="card-body" style="font-size:0.8rem">${v.text}</div>
-          <div style="margin-top:0.5rem;display:flex;justify-content:space-between;font-size:0.7rem">
-            <span style="color:var(--accent-green)">🔥 ${v.engagement}</span>
-            <span style="color:var(--accent-purple)">${v.topic}</span>
-          </div>
-        </div>
-      `;
     });
   }
 
-  renderHistory();
-}
-
-// --- HISTORY RENDERING (server history.json + localStorage fallback) ---
-function renderHistory() {
-  const section = document.getElementById('historySection');
-  if (historyData.length < 2) { section.style.display = 'none'; return; }
-  section.style.display = 'block';
-
-  const last = historyData[historyData.length - 1];
-  const prev = historyData[historyData.length - 2];
-  const alerts = [];
-  if (last && prev) {
-    last.topics.forEach((t, i) => {
-      const p = prev.topics.find(pt => pt.id === t.id);
-      if (p) {
-        const diff = t.intensity - p.intensity;
-        if (diff >= 15) alerts.push({ name: t.name, diff, dir: t.momentumDir });
+  function renderHistory(history, topics) {
+    const panel = $('historyPanel');
+    if (!Array.isArray(history) || history.length < 2) { panel.querySelector('.gc-chart').remove(); $('historyAlerts').innerHTML = '<p class="gc-ok">Aún no hay suficientes mediciones para dibujar la evolución.</p>'; return; }
+    const last = history[history.length - 1], prev = history[history.length - 2];
+    const alerts = [];
+    (last.topics || []).forEach((t) => { const p = (prev.topics || []).find((x) => x.id === t.id); if (p && t.intensity - p.intensity >= 15) alerts.push([t.name, t.intensity - p.intensity]); });
+    $('historyAlerts').innerHTML = alerts.length
+      ? alerts.map((a) => '<div class="gc-alert"><span>' + esc(a[0]) + '</span><b>+' + a[1] + '</b></div>').join('')
+      : '<p class="gc-ok">Sin subidas bruscas respecto a la medición anterior.</p>';
+    if (typeof Chart === 'undefined') return;
+    const c = chartBase();
+    const last6 = history.slice(-8);
+    const top = topics.slice().sort((a, b) => num(b.intensity) - num(a.intensity)).slice(0, 4).map((t) => t.id);
+    const palette = [css('--heat-3'), css('--right'), css('--heat-2'), css('--left')];
+    new Chart($('historyChart'), {
+      type: 'line',
+      data: {
+        labels: last6.map((s) => new Date(s.date).toLocaleDateString('es-ES', { day: 'numeric', month: 'short' })),
+        datasets: topics.map((t) => {
+          const k = top.indexOf(t.id);
+          const col = k >= 0 ? palette[k] : c.grid;
+          return { label: t.name, data: last6.map((s) => { const f = (s.topics || []).find((x) => x.id === t.id); return f ? f.intensity : null; }),
+            borderColor: col, backgroundColor: col, borderWidth: k >= 0 ? 2.2 : 1, pointRadius: 0, tension: .35, order: k >= 0 ? 0 : 1 };
+        })
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false, interaction: { mode: 'nearest', intersect: false },
+        plugins: { legend: { display: false } },
+        scales: { x: { grid: { display: false }, ticks: { color: c.tick, font: { size: 10 } } }, y: { min: 20, max: 100, grid: { color: c.grid }, ticks: { color: c.tick, font: { size: 10 } } } }
       }
     });
   }
-  const alertsDiv = document.getElementById('historyAlerts');
-  if (alerts.length) {
-    alertsDiv.innerHTML = '<div style="font-size:0.85rem;font-weight:600;color:var(--accent-red);margin-bottom:0.5rem">🚨 ALERTAS - Subidas fuertes</div>' +
-      alerts.map(a => `<div style="display:flex;justify-content:space-between;padding:0.4rem 0;border-bottom:1px solid var(--border);font-size:0.8rem">
-        <span>${a.name}</span>
-        <span style="color:var(--accent-red)">+${a.diff} pts</span>
-      </div>`).join('');
-  } else {
-    alertsDiv.innerHTML = '<div style="color:var(--muted);font-size:0.8rem">✅ Sin cambios bruscos respecto al último periodo.</div>';
+
+  async function getJSON(url) {
+    const r = await fetch(url, { cache: 'no-store' });
+    if (!r.ok) throw new Error(url + ' HTTP ' + r.status);
+    return r.json();
   }
 
-  const labels = historyData.slice(-6).map(s => new Date(s.date).toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit' }));
-  const datasets = topics.map(t => {
-    const color = t.intensity >= 80 ? '#ff4560' : t.intensity >= 65 ? '#ff9500' : '#a855f7';
-    return {
-      label: t.name,
-      data: historyData.slice(-6).map(s => {
-        const found = s.topics.find(st => st.id === t.id);
-        return found ? found.intensity : null;
-      }),
-      borderColor: color,
-      backgroundColor: color + '33',
-      borderWidth: 2,
-      pointRadius: 2,
-      tension: 0.3
-    };
-  });
-  new Chart(document.getElementById('historyChart'), {
-    type: 'line',
-    data: { labels, datasets },
-    options: {
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: { legend: { display: false } },
-      scales: {
-        x: { grid: { color: '#2a2a3a' }, ticks: { color: '#8888a0', font: { size: 9 } } },
-        y: { grid: { color: '#2a2a3a' }, ticks: { color: '#8888a0' }, min: 20, max: 100 }
-      }
-    }
-  });
-}
+  (async function init() {
+    let d;
+    try { d = await getJSON('data.json'); }
+    catch (e) { $('stamp').textContent = 'No se pudieron cargar los datos (' + e.message + ')'; return; }
+    const topics = Array.isArray(d.topics) ? d.topics : [];
+    renderMeta(d.meta || {});
+    renderThermo(topics);
+    renderTopics(topics);
+    renderTrends(d.trends || []);
+    renderNews(d.news || []);
+    renderVirals(d.virals || []);
+    renderAccounts(d.accounts || []);
+    let hist = [];
+    try { hist = await getJSON('history.json'); } catch (e) { /* sin historial */ }
+    const draw = () => { renderLean(topics); renderHistory(hist, topics); };
+    if (typeof Chart !== 'undefined') draw(); else window.addEventListener('load', draw, { once: true });
+  })();
+})();
 </script>
-
 </body>
 </html>

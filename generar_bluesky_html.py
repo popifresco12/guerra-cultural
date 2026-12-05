@@ -45,6 +45,13 @@ def esc(t):
     )
 
 
+def mil(n):
+    try:
+        return f"{int(n):,}".replace(",", ".")
+    except (TypeError, ValueError):
+        return "0"
+
+
 def leer_json(ruta, defecto):
     try:
         with io.open(ruta, encoding="utf-8") as f:
@@ -63,8 +70,10 @@ def main():
     datos = leer_json(DATOS, {})
     hist = leer_json(HIST, {})
 
-    estilos = "\n".join(re.findall(r"<style>.*?</style>", html_index, re.S))
-    nav = extraer(r"<nav class=\"gc-nav\">.*?</nav>", html_index)
+    # Cabecera compartida (marca + menu) copiada de index.html, marcando Bluesky
+    nav = extraer(r'<header class="gc-bar">.*?</header>', html_index)
+    nav = re.sub(r'\s*class="aqui"(\s*aria-current="page")?', "", nav)
+    nav = nav.replace('data-p="bluesky">', 'data-p="bluesky" class="aqui" aria-current="page">')
     temas = datos.get("temas", {})
     meta = datos.get("meta", {})
     ranking = datos.get("ranking", [])
@@ -144,11 +153,16 @@ def main():
             + f'<div class="gc-cuenta-temas">{esc(temas_txt)}</div></div>'
         )
 
-    aviso_hist = (
-        f'<p class="gc-aviso">La serie temporal empieza hoy: llevamos <b>{dias}</b> '
-        f'{"día" if dias == 1 else "días"}</b> de datos. Cada día a las 08:45 se añade un punto, '
-        f'así que en una semana ya se podrá dibujar la evolución como en el dashboard de X.</p>'
-    )
+    if dias >= 2:
+        aviso_hist = (
+            f'<p class="gc-aviso">Llevamos <b>{dias}</b> días de datos de Bluesky. '
+            'Cada mañana se añade una medición; la comparación diaria con X está en «X frente a Bluesky».</p>'
+        )
+    else:
+        aviso_hist = (
+            '<p class="gc-aviso">La serie de Bluesky acaba de empezar: cada mañana se añade una medición '
+            'y en una semana se podrá ver la evolución.</p>'
+        )
 
     etiquetas = json.dumps([TEMAS_UI.get(r.get("id"), (r.get("id"), ""))[0].split(" /")[0] for r in ranking], ensure_ascii=False)
     valores = json.dumps([r.get("engagement", 0) for r in ranking])
@@ -158,109 +172,83 @@ def main():
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dashboard Bluesky — Termómetro de la Guerra Cultural</title>
-{estilos}
-<style>
-  .gc-wrap {{ max-width: 1200px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }}
-  .gc-kpis {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr)); gap: .6rem; margin: 1rem 0 1.5rem; }}
-  .gc-kpis > div {{ border: 1px solid rgba(148,163,184,.28); border-radius: 12px; padding: .7rem .8rem; }}
-  .gc-kpis b {{ display: block; font-size: 1.3rem; }}
-  .gc-kpis span {{ font-size: .74rem; opacity: .75; }}
-  .gc-tema {{ margin-bottom: .75rem; }}
-  .gc-fila {{ display: flex; justify-content: space-between; font-size: .85rem; }}
-  .gc-valor {{ font-variant-numeric: tabular-nums; opacity: .85; }}
-  .gc-pista {{ background: rgba(148,163,184,.18); border-radius: 99px; height: 9px; overflow: hidden; margin: .25rem 0 .15rem; }}
-  .gc-relleno {{ background: #3b82f6; height: 100%; border-radius: 99px; }}
-  .gc-naranja, .gc-relleno.gc-naranja {{ background: #f59e0b; }}
-  .gc-sub {{ font-size: .72rem; opacity: .6; }}
-  .gc-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem; }}
-  .gc-card {{ border: 1px solid rgba(148,163,184,.28); border-radius: 14px; padding: 1rem; min-width: 0; overflow-wrap: anywhere; }}
-  .gc-card h4 {{ margin: 0 0 .5rem; font-size: 1rem; }}
-  .gc-card h5 {{ margin: 1rem 0 .5rem; font-size: .8rem; opacity: .8; text-transform: uppercase; letter-spacing: .04em; }}
-  .gc-card .gc-kpis {{ display: flex; flex-wrap: wrap; gap: .5rem .9rem; margin: 0 0 .5rem; font-size: .76rem; }}
-  .gc-card .gc-kpis b {{ display: inline; font-size: .95rem; }}
-  .gc-card .gc-kpis > span {{ border: 0; padding: 0; }}
-  .gc-consulta {{ font-size: .72rem; opacity: .6; margin: .2rem 0 .6rem; }}
-  .gc-top {{ border-left: 3px solid #3b82f6; padding: .5rem .7rem; background: rgba(59,130,246,.07); border-radius: 0 10px 10px 0; margin-bottom: .5rem; }}
-  .gc-top-cab {{ display: flex; justify-content: space-between; font-size: .74rem; gap: .6rem; }}
-  .gc-top p {{ margin: .35rem 0 0; font-size: .82rem; line-height: 1.5; overflow-wrap: anywhere; }}
-  .gc-autor {{ margin-bottom: .55rem; }}
-  .gc-autor-cab {{ display: flex; justify-content: space-between; font-size: .78rem; gap: .5rem; }}
-  .gc-autor-eng {{ opacity: .7; font-size: .72rem; }}
-  .gc-autor-ej {{ font-size: .74rem; opacity: .65; margin-top: .2rem; font-style: italic; overflow-wrap: anywhere; }}
-  .gc-cuentas {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: .7rem; }}
-  .gc-cuenta {{ border: 1px solid rgba(148,163,184,.25); border-radius: 12px; padding: .7rem .8rem; }}
-  .gc-cuenta-cab {{ display: flex; justify-content: space-between; font-size: .82rem; gap: .5rem; }}
-  .gc-cuenta-nombre {{ font-size: .76rem; opacity: .75; }}
-  .gc-cuenta-meta {{ font-size: .72rem; opacity: .6; }}
-  .gc-cuenta-temas {{ font-size: .72rem; opacity: .7; margin-top: .25rem; color: #f59e0b; }}
-  .gc-aviso {{ font-size: .8rem; opacity: .75; border: 1px dashed rgba(148,163,184,.4); border-radius: 12px; padding: .7rem .9rem; }}
-  h3.gc-h {{ margin: 2rem 0 .8rem; }}
-  @media (max-width: 700px) {{
-    .gc-wrap {{ padding: 1rem .7rem 3rem; }}
-    .gc-grid, .gc-cuentas, .gc-kpis {{ grid-template-columns: 1fr; }}
-    .gc-tema .gc-nombre {{ font-size: .8rem; }}
-    .gc-valor {{ font-size: .78rem; }}
-    .gc-card {{ padding: .8rem; }}
-    .gc-top-cab, .gc-autor-cab, .gc-cuenta-cab {{ flex-wrap: wrap; }}
-  }}
-  html, body {{ max-width: 100%; overflow-x: hidden; }}
-  .gc-wrap, .gc-card, .gc-tema, .gc-cuenta {{ min-width: 0; }}
-</style>
+<title>Bluesky — Termómetro de la Guerra Cultural</title>
+<meta name="description" content="Los mismos temas de la guerra cultural española medidos en Bluesky: engagement, posts más fuertes y cuentas que más hablan.">
+<link rel="canonical" href="https://guerracultural.es/bluesky.html">
+<link rel="stylesheet" href="assets/gc.css">
+<script src="vendor/chart.umd.min.js" defer></script>
 </head>
 <body>
 {nav}
-<div class="gc-wrap">
-  <h1 style="margin:.2rem 0 .1rem">\U0001F98B Termómetro de la Guerra Cultural</h1>
-  <p style="opacity:.7;font-size:.9rem;margin:0 0 1rem">Análisis de la conversación en Bluesky · Enfoque: España · Mismos 12 temas que el dashboard de X</p>
-  <p class="gc-aviso" style="margin-bottom:1rem">\u26A0\uFE0F Los volúmenes de Bluesky y de X <b>no se suman</b>: son poblaciones distintas. Lo que se compara son las posiciones relativas de cada tema dentro de cada plataforma.</p>
+<main>
+  <section class="gc-hero">
+    <div class="gc-wrap">
+      <h1>Cómo se vive el debate en Bluesky</h1>
+      <p class="gc-lead">Los mismos 12 temas que en X, medidos por engagement en Bluesky.</p>
+      <p class="gc-stamp">Actualizado {esc(meta.get('generated_at',''))}</p>
+      <p class="gc-note" style="margin-top:1rem">Los volúmenes de Bluesky y de X no se suman: son poblaciones distintas. Lo comparable son las posiciones relativas de cada tema dentro de cada red.</p>
+    </div>
+  </section>
 
-  <div class="gc-kpis">
-    <div><b>{meta.get('total_engagement',0):,}</b><span>engagement total</span></div>
-    <div><b>{meta.get('total_posts',0):,}</b><span>posts analizados</span></div>
-    <div><b>{meta.get('total_likes',0):,}</b><span>me gusta</span></div>
-    <div><b>{meta.get('total_reposts',0):,}</b><span>reposts</span></div>
-    <div><b>{meta.get('cuentas_unicas',0)}</b><span>cuentas únicas</span></div>
-    <div><b>{meta.get('temas_ok',0)}</b><span>temas medidos</span></div>
-  </div>
+  <section class="gc-section"><div class="gc-wrap">
+    <div class="gc-kpis">
+      <div><b>{mil(meta.get('total_engagement',0))}</b><span>engagement total</span></div>
+      <div><b>{mil(meta.get('total_posts',0))}</b><span>posts analizados</span></div>
+      <div><b>{mil(meta.get('total_likes',0))}</b><span>me gusta</span></div>
+      <div><b>{mil(meta.get('total_reposts',0))}</b><span>reposts</span></div>
+      <div><b>{meta.get('cuentas_unicas',0)}</b><span>cuentas únicas</span></div>
+      <div><b>{meta.get('temas_ok',0)}</b><span>temas medidos</span></div>
+    </div>
+  </div></section>
 
-  <h3 class="gc-h">\U0001F4CA Intensidad del debate por tema</h3>
-  <div style="height:300px"><canvas id="gcChart"></canvas></div>
+  <section class="gc-section"><div class="gc-wrap">
+    <header><h2>Ranking por engagement</h2><p>Suma de me gusta y reposts (un repost pesa el doble).</p></header>
+    <div class="gc-two">
+      <div class="gc-panel">{''.join(filas)}</div>
+      <div class="gc-panel"><div class="gc-chart"><canvas id="gcChart" role="img" aria-label="Engagement por tema en Bluesky"></canvas></div></div>
+    </div>
+  </div></section>
 
-  <h3 class="gc-h">\U0001F525 Ranking por engagement</h3>
-  {''.join(filas)}
+  <section class="gc-section"><div class="gc-wrap">
+    <header><h2>Evolución</h2></header>
+    {aviso_hist}
+  </div></section>
 
-  <h3 class="gc-h">\U0001F4C8 Evolución</h3>
-  {aviso_hist}
+  <section class="gc-section"><div class="gc-wrap">
+    <header><h2>Tema a tema</h2><p>El post más fuerte de cada tema y quién habla más de él.</p></header>
+    <div class="gc-grid">{''.join(tarjetas)}</div>
+  </div></section>
 
-  <h3 class="gc-h">\U0001F4F0 Temas, posts más fuertes y quiénes hablan de ellos</h3>
-  <div class="gc-grid">{''.join(tarjetas)}</div>
-
-  <h3 class="gc-h">\U0001F465 Directorio de cuentas que más hablan de estos temas</h3>
-  <div class="gc-cuentas">{''.join(filas_dir)}</div>
-
-  <hr style="margin:2rem 0 1rem;opacity:.2">
-  <p style="font-size:.74rem;opacity:.6">Datos: {esc(meta.get('fuente',''))} · Actualizado: {esc(meta.get('generated_at',''))} · {esc(meta.get('nota',''))}</p>
-</div>
-<script src="chart.js"></script>
+  <section class="gc-section"><div class="gc-wrap">
+    <header><h2>Cuentas que más hablan de estos temas</h2></header>
+    <div class="gc-cuentas">{''.join(filas_dir)}</div>
+  </div></section>
+</main>
+<footer class="gc-footer"><div class="gc-wrap">
+  <p class="gc-trace">Datos: {esc(meta.get('fuente',''))} · Actualizado: {esc(meta.get('generated_at',''))} · {esc(meta.get('nota',''))}</p>
+</div></footer>
 <script>
-  (function () {{
+  window.addEventListener('load', function () {{
     const ctx = document.getElementById('gcChart');
     if (!ctx || typeof Chart === 'undefined') return;
+    const css = function (n) {{ return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }};
     new Chart(ctx, {{
       type: 'bar',
       data: {{
         labels: {etiquetas},
-        datasets: [{{ label: 'Engagement', data: {valores}, backgroundColor: '#3b82f6' }}]
+        datasets: [{{ label: 'Engagement', data: {valores}, backgroundColor: css('--bsky'), borderRadius: 4 }}]
       }},
       options: {{
         indexAxis: 'y',
         responsive: true, maintainAspectRatio: false,
         plugins: {{ legend: {{ display: false }} }},
-        scales: {{ x: {{ beginAtZero: true }}, y: {{ ticks: {{ autoSkip: false }} }} }}
+        scales: {{
+          x: {{ beginAtZero: true, grid: {{ color: css('--rule') }}, ticks: {{ color: css('--muted') }} }},
+          y: {{ grid: {{ display: false }}, ticks: {{ autoSkip: false, color: css('--ink-2') }} }}
+        }}
       }}
     }});
-  }})();
+  }});
 </script>
 </body>
 </html>

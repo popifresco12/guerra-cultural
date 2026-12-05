@@ -29,7 +29,7 @@ Los datos se actualizan **automáticamente cada día a las 08:00** mediante un c
 
 ## Stack
 
-- **Frontend:** HTML/CSS/JS vanilla + Chart.js (sin frameworks, ~75KB total)
+- **Frontend:** HTML/CSS/JS vanilla + Chart.js, una hoja de estilos compartida (`assets/gc.css`) con modo claro y oscuro automáticos
 - **Datos:** JSON estáticos (`data.json`, `history.json`)
 - **Hosting:** Cloudflare Pages (`guerracultural.es`) + GitHub Pages
 - **Generación de datos:** Hermes agent + cron + Grok (xAI) + DeepSeek
@@ -37,7 +37,12 @@ Los datos se actualizan **automáticamente cada día a las 08:00** mediante un c
 ## Estructura
 
 ```
-├── index.html      # Dashboard completo
+├── index.html      # Termómetro de X
+├── bluesky.html    # Generado por generar_bluesky_html.py
+├── comparativa.html# X frente a Bluesky
+├── elecciones.html # Resultado del 29-N (estático)
+├── assets/gc.css   # Sistema visual compartido (claro/oscuro)
+├── _headers        # Cabeceras de seguridad (Cloudflare Pages / Netlify)
 ├── data.json       # Datos actuales (13 temas, noticias, cuentas, virales)
 ├── history.json    # Historial para la evolución semanal
 ```
