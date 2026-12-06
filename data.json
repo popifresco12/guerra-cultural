@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T08:01:00+01:00",
+    "generated_at": "2026-12-06T08:01:38+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "reacciones en X al mitin de Sánchez Feijóo Abascal esta semana campaña elecciones generales 29N sondeos escaños España (desde 2026-12-02) -> spending-limit",
-      "debate en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE España (desde 2026-12-02) -> spending-limit",
-      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-12-02) -> spending-limit",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-12-02) -> spending-limit"
+      "reacciones en X al mitin de Sánchez Feijóo Abascal esta semana campaña elecciones generales 29N sondeos escaños España (desde 2026-12-03) -> spending-limit",
+      "debate en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE España (desde 2026-12-03) -> spending-limit",
+      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-12-03) -> spending-limit",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-12-03) -> spending-limit"
     ],
     "stale_topics": [
       "acampada-sol",
@@ -29,11 +29,11 @@
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-04T08:01:54+01:00",
+    "previous_generated_at": "2026-12-05T08:01:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
     "fallback": "full",
-    "blocked_streak_days": 4,
-    "notes": "Fallback total dia 4 de bloqueo (02-12 dia 1, 03-12 dia 2, 04-12 dia 3, 05-12 dia 4): las 4 llamadas de la primera tanda (elecciones, sanchismo, inmigracion, acampada-sol) devolvieron personal-team-blocked:spending-limit de forma identica; el lote de 4 actua como diagnostico de credito, no se gasto sonda adicional. La recarga del 29-11 compro el run completo del 30-11 y solo 3 llamadas del 01-12 (run parcial 2/13). topics/news/trends/accounts/virals se arrastran integros del commit anterior; meta.stale_topics marca los 13 ids canonicos. meta.inactive_accounts se conserva EXACTO: sin chequeo de actividad no hay evidencia ni de actividad ni de inactividad. Sin snapshot nuevo en history.json: con cero medicion fresca un punto de hoy falsearia el grafico de evolucion. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows. Recarga en https://grok.com/?_s=usage"
+    "blocked_streak_days": 5,
+    "notes": "Fallback total dia 5 de bloqueo (02-12 dia 1, 03-12 dia 2, 04-12 dia 3, 05-12 dia 4, 06-12 dia 5): las 4 llamadas de la primera tanda (elecciones, sanchismo, inmigracion, acampada-sol) devolvieron personal-team-blocked:spending-limit de forma identica; el lote de 4 actua como diagnostico de credito, no se gasto sonda adicional. topics/news/trends/accounts/virals se arrastran integros del commit anterior; meta.stale_topics marca los 13 ids canonicos. meta.inactive_accounts se conserva EXACTO: sin chequeo de actividad no hay evidencia ni de actividad ni de inactividad. Sin snapshot nuevo en history.json: con cero medicion fresca un punto de hoy falsearia el grafico de evolucion. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows. Recarga en https://grok.com/?_s=usage"
   },
   "topics": [
     {
