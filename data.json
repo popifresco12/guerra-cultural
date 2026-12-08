@@ -1,39 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T08:22:12+01:00",
+    "generated_at": "2026-12-08T08:05:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "reacciones en X al mitin de Sánchez Feijóo Abascal esta semana campaña elecciones generales 29N sondeos escaños España (desde 2026-12-04) -> ok",
-      "debate en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE España (desde 2026-12-04) -> ok",
-      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-12-04) -> ok",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-12-04) -> ok",
-      "debate en X esta semana Desokupa okupación desalojo vecinos propietarios España (desde 2026-12-04) -> ok",
-      "debate en X esta semana independentismo Cataluña procés Puigdemont presupuestos autodeterminación España (desde 2026-12-04) -> ok",
-      "debate en X esta semana memoria histórica ley nietos exhumación Franco concordia España (desde 2026-12-04) -> truncado; reintento: polémica derogación ley de memoria democrática ley de concordia PP Vox fosas Franco exhumaciones -> ok",
-      "debate en X esta semana feminismo abolicionista prostitución Irene Montero ley solo sí es sí España (desde 2026-12-04) -> ok",
-      "polémica en X esta semana ideología woke corrección política cultura España (desde 2026-12-04) -> ok",
-      "polémica en X esta semana cultura de la cancelación linchamiento digital censura Rosalía Lorca Valladolid España (desde 2026-12-04) -> sin citas; reintento: Rosalía flamenco apropiación cultural boicot críticas cancelación esta semana -> ok",
-      "debate en X esta semana ley trans autodeterminación menores bloqueadores protocolo Madrid España (desde 2026-12-04) -> ok",
-      "debate en X esta semana despoblación España vaciada Teruel Existe incendios mundo rural (desde 2026-12-04) -> ok",
-      "tuiteros llamando fachas a PP Vox esta semana insulto político España campaña (desde 2026-12-04) -> truncado; reintento: polémica llamar facha a votante PP Vox insultos izquierda derecha postelectoral -> ok",
-      "actividad de @profsecundario @dianitanoticias @Tagelca @elxokas -> truncado (intro solo)",
-      "actividad de @TemplarExtre @geoestratego @13mescribano @VictorLapuente -> ok",
-      "actividad de @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost -> ok",
-      "actividad de @billkilgore_ @elmundotoday @littleragergirl @LaBugsBunnyIA -> ok",
-      "retry actividad @profsecundario @Tagelca @elxokas -> truncado (intro solo)",
-      "virales @armesillaconde @geoestratego @EstefMolina_ @billkilgore_ -> ok"
+      "reacciones en X al mitin de Sánchez Feijóo Abascal esta semana campaña elecciones generales 29N sondeos escaños España (desde 2026-12-05) -> spending-limit",
+      "debate en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE España (desde 2026-12-05) -> spending-limit",
+      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-12-05) -> spending-limit",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-12-05) -> spending-limit"
     ],
-    "stale_topics": [],
+    "stale_topics": [
+      "acampada-sol",
+      "sanchismo",
+      "inmigracion",
+      "okupacion",
+      "independentismo",
+      "memoria",
+      "feminismo",
+      "woke",
+      "cultura-cancelacion",
+      "ley-trans",
+      "elecciones",
+      "espana-vaciada",
+      "facha"
+    ],
     "inactive_accounts": [
       "@dianitanoticias",
       "@VictorLapuente",
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-06T08:01:38+01:00",
+    "previous_generated_at": "2026-12-07T08:22:12+01:00",
     "previous_source": "cron 09f22b3f6f78",
-    "blocked_streak_ended": 5,
-    "notes": "Recuperacion tras 5 dias de bloqueo por credito xAI (02-06 dic): la primera tanda de 4 topics devolvio analisis completo, 13/13 medidos frescos y stale_topics vacio. Se eliminan fallback/blocked_streak_days/previous_* del fallback anterior. Dos topics necesitaron reintento por forma de query (memoria, facha) y cultura-cancelacion se reformulo con Rosalia; ninguno quedo stale. Cuentas: @profsecundario, @Tagelca y @elxokas no se pudieron verificar (respuesta truncada en dos intentos) y @TemplarExtre resuelve a otro handle sin posts: se mantienen sus descripciones con aviso, no se marcan inactivas. meta.inactive_accounts conserva las mismas 4 cuentas verificadas sin actividad esta semana. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
+    "fallback": "full",
+    "blocked_streak_days": 1,
+    "notes": "Fallback total 08-12-2026: la primera tanda de 4 busquedas de topicos (elecciones, sanchismo, inmigracion, acampada-sol) devolvio spending-limit en las 4 llamadas, confirmando credito xAI agotado en cuenta (el run del 07-12 fue operativo 13/13, asi que este es el dia 1 del bloqueo). Se reutilizan topics, news, trends, accounts y virals verbatim del commit anterior; stale_topics = los 13 ids canonicos. No se anade snapshot a history.json para no fabricar un punto en el grafico de evolucion. meta.inactive_accounts se mantiene EXACTAMENTE igual. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
   },
   "topics": [
     {
