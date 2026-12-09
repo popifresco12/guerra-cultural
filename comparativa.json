@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T08:46:06+01:00",
-    "fuente_x": "2026-12-08T08:05:00+01:00",
+    "generated_at": "2026-12-09T08:45:56+01:00",
+    "fuente_x": "2026-12-09T08:05:00+01:00",
     "aviso": "X y Bluesky son poblaciones distintas: los volumenes NO son comparables. Se comparan posiciones relativas normalizadas 0-100 dentro de cada plataforma.",
     "temas_comparados": 12
   },
   "solo_x": [
-    "facha",
     "independentismo",
     "ley-trans",
     "woke",
+    "facha",
     "memoria",
-    "inmigracion",
-    "elecciones"
+    "elecciones",
+    "inmigracion"
   ],
   "solo_bluesky": [
     "cultura-cancelacion",
@@ -31,12 +31,12 @@
       "x_intensidad": 54.0,
       "x_momentum": 50.0,
       "bs_posts": 100,
-      "bs_engagement": 1468,
+      "bs_engagement": 1467,
       "bs_engagement_medio": 14.7,
       "bs_consulta": "cultura de la cancelación",
       "x_rel": 0.0,
-      "bs_rel": 59.3,
-      "brecha": -59.3
+      "bs_rel": 59.9,
+      "brecha": -59.9
     },
     {
       "id": "espana-vaciada",
@@ -44,13 +44,13 @@
       "icono": "🏘️",
       "x_intensidad": 60.0,
       "x_momentum": 52.0,
-      "bs_posts": 100,
-      "bs_engagement": 1720,
-      "bs_engagement_medio": 17.2,
+      "bs_posts": 99,
+      "bs_engagement": 1715,
+      "bs_engagement_medio": 17.3,
       "bs_consulta": "España vaciada",
       "x_rel": 13.6,
-      "bs_rel": 71.9,
-      "brecha": -58.3
+      "bs_rel": 72.0,
+      "brecha": -58.4
     },
     {
       "id": "okupacion",
@@ -59,7 +59,7 @@
       "x_intensidad": 76.0,
       "x_momentum": 82.0,
       "bs_posts": 99,
-      "bs_engagement": 2285,
+      "bs_engagement": 2286,
       "bs_engagement_medio": 23.1,
       "bs_consulta": "okupación",
       "x_rel": 50.0,
@@ -72,13 +72,13 @@
       "icono": "⚡",
       "x_intensidad": 66.0,
       "x_momentum": 66.0,
-      "bs_posts": 98,
-      "bs_engagement": 611,
+      "bs_posts": 99,
+      "bs_engagement": 613,
       "bs_engagement_medio": 6.2,
       "bs_consulta": "feminismo radical",
       "x_rel": 27.3,
-      "bs_rel": 16.7,
-      "brecha": 10.6
+      "bs_rel": 18.1,
+      "brecha": 9.2
     },
     {
       "id": "sanchismo",
@@ -87,26 +87,12 @@
       "x_intensidad": 94.0,
       "x_momentum": 90.0,
       "bs_posts": 97,
-      "bs_engagement": 1843,
-      "bs_engagement_medio": 19.0,
+      "bs_engagement": 1907,
+      "bs_engagement_medio": 19.7,
       "bs_consulta": "sanchismo",
       "x_rel": 90.9,
-      "bs_rel": 78.0,
-      "brecha": 12.9
-    },
-    {
-      "id": "facha",
-      "nombre": "Facha / Insulto Político",
-      "icono": "🗣️",
-      "x_intensidad": 74.0,
-      "x_momentum": 58.0,
-      "bs_posts": 85,
-      "bs_engagement": 698,
-      "bs_engagement_medio": 8.2,
-      "bs_consulta": "facha",
-      "x_rel": 45.5,
-      "bs_rel": 21.0,
-      "brecha": 24.5
+      "bs_rel": 81.4,
+      "brecha": 9.5
     },
     {
       "id": "independentismo",
@@ -115,12 +101,12 @@
       "x_intensidad": 74.0,
       "x_momentum": 56.0,
       "bs_posts": 100,
-      "bs_engagement": 666,
-      "bs_engagement_medio": 6.7,
+      "bs_engagement": 655,
+      "bs_engagement_medio": 6.5,
       "bs_consulta": "independentismo",
       "x_rel": 45.5,
-      "bs_rel": 19.4,
-      "brecha": 26.1
+      "bs_rel": 20.1,
+      "brecha": 25.4
     },
     {
       "id": "ley-trans",
@@ -129,12 +115,12 @@
       "x_intensidad": 78.0,
       "x_momentum": 86.0,
       "bs_posts": 99,
-      "bs_engagement": 614,
-      "bs_engagement_medio": 6.2,
+      "bs_engagement": 634,
+      "bs_engagement_medio": 6.4,
       "bs_consulta": "ley trans",
       "x_rel": 54.5,
-      "bs_rel": 16.8,
-      "brecha": 37.7
+      "bs_rel": 19.1,
+      "brecha": 35.4
     },
     {
       "id": "woke",
@@ -142,13 +128,27 @@
       "icono": "🌿",
       "x_intensidad": 86.0,
       "x_momentum": 88.0,
-      "bs_posts": 98,
-      "bs_engagement": 945,
-      "bs_engagement_medio": 9.6,
+      "bs_posts": 97,
+      "bs_engagement": 985,
+      "bs_engagement_medio": 10.2,
       "bs_consulta": "woke",
       "x_rel": 72.7,
-      "bs_rel": 33.3,
-      "brecha": 39.4
+      "bs_rel": 36.3,
+      "brecha": 36.4
+    },
+    {
+      "id": "facha",
+      "nombre": "Facha / Insulto Político",
+      "icono": "🗣️",
+      "x_intensidad": 74.0,
+      "x_momentum": 58.0,
+      "bs_posts": 87,
+      "bs_engagement": 244,
+      "bs_engagement_medio": 2.8,
+      "bs_consulta": "facha",
+      "x_rel": 45.5,
+      "bs_rel": 0.0,
+      "brecha": 45.5
     },
     {
       "id": "memoria",
@@ -157,26 +157,12 @@
       "x_intensidad": 82.0,
       "x_momentum": 88.0,
       "bs_posts": 100,
-      "bs_engagement": 544,
-      "bs_engagement_medio": 5.4,
+      "bs_engagement": 529,
+      "bs_engagement_medio": 5.3,
       "bs_consulta": "memoria histórica",
       "x_rel": 63.6,
-      "bs_rel": 13.3,
-      "brecha": 50.3
-    },
-    {
-      "id": "inmigracion",
-      "nombre": "Inmigración",
-      "icono": "🚧",
-      "x_intensidad": 92.0,
-      "x_momentum": 88.0,
-      "bs_posts": 99,
-      "bs_engagement": 317,
-      "bs_engagement_medio": 3.2,
-      "bs_consulta": "inmigración España",
-      "x_rel": 86.4,
-      "bs_rel": 2.0,
-      "brecha": 84.4
+      "bs_rel": 14.0,
+      "brecha": 49.6
     },
     {
       "id": "elecciones",
@@ -184,13 +170,27 @@
       "icono": "🗳️",
       "x_intensidad": 98.0,
       "x_momentum": 76.0,
-      "bs_posts": 100,
-      "bs_engagement": 276,
-      "bs_engagement_medio": 2.8,
+      "bs_posts": 99,
+      "bs_engagement": 1125,
+      "bs_engagement_medio": 11.4,
       "bs_consulta": "29N",
       "x_rel": 100.0,
-      "bs_rel": 0.0,
-      "brecha": 100.0
+      "bs_rel": 43.1,
+      "brecha": 56.9
+    },
+    {
+      "id": "inmigracion",
+      "nombre": "Inmigración",
+      "icono": "🚧",
+      "x_intensidad": 92.0,
+      "x_momentum": 88.0,
+      "bs_posts": 100,
+      "bs_engagement": 326,
+      "bs_engagement_medio": 3.3,
+      "bs_consulta": "inmigración España",
+      "x_rel": 86.4,
+      "bs_rel": 4.0,
+      "brecha": 82.4
     }
   ]
 }
