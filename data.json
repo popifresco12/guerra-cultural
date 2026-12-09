@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T08:05:00+01:00",
+    "generated_at": "2026-12-09T08:05:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "reacciones en X al mitin de Sánchez Feijóo Abascal esta semana campaña elecciones generales 29N sondeos escaños España (desde 2026-12-05) -> spending-limit",
-      "debate en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE España (desde 2026-12-05) -> spending-limit",
-      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-12-05) -> spending-limit",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-12-05) -> spending-limit"
+      "debate en X esta semana negociacion investidura PP Vox Feijoo Abascal tras elecciones generales 29N reacciones España (desde 2026-12-06) -> spending-limit",
+      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE cloacas España (desde 2026-12-06) -> spending-limit",
+      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares España (desde 2026-12-06) -> spending-limit",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-12-06) -> spending-limit"
     ],
     "stale_topics": [
       "acampada-sol",
@@ -29,11 +29,11 @@
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-07T08:22:12+01:00",
+    "previous_generated_at": "2026-12-08T08:05:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
     "fallback": "full",
-    "blocked_streak_days": 1,
-    "notes": "Fallback total 08-12-2026: la primera tanda de 4 busquedas de topicos (elecciones, sanchismo, inmigracion, acampada-sol) devolvio spending-limit en las 4 llamadas, confirmando credito xAI agotado en cuenta (el run del 07-12 fue operativo 13/13, asi que este es el dia 1 del bloqueo). Se reutilizan topics, news, trends, accounts y virals verbatim del commit anterior; stale_topics = los 13 ids canonicos. No se anade snapshot a history.json para no fabricar un punto en el grafico de evolucion. meta.inactive_accounts se mantiene EXACTAMENTE igual. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
+    "blocked_streak_days": 2,
+    "notes": "Fallback total 09-12-2026: la primera tanda de 4 busquedas de topicos (elecciones, sanchismo, inmigracion, acampada-sol) devolvio spending-limit en las 4 llamadas, confirmando credito xAI agotado en cuenta (dia 2 del bloqueo; el ultimo run operativo fue el 07-12 con 13/13). Se reutilizan topics, news, trends, accounts y virals verbatim del commit anterior; stale_topics = los 13 ids canonicos. No se anade snapshot a history.json para no fabricar un punto en el grafico de evolucion. meta.inactive_accounts se mantiene EXACTAMENTE igual. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
   },
   "topics": [
     {
