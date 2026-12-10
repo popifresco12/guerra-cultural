@@ -1,35 +1,29 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T08:45:56+01:00",
+    "generated_at": "2026-12-10T08:45:23+01:00",
     "fuente": "Bluesky (app.bsky.feed.searchPosts, API publica, filtro idioma es)",
     "nota": "Volumenes NO comparables con X: son plataformas distintas. Se comparan ordenes relativos del mismo tema, no totales.",
     "temas_ok": 12,
     "temas_error": [],
-    "total_posts": 1176,
-    "total_engagement": 12486,
-    "total_likes": 8281,
-    "total_reposts": 3422,
-    "total_respuestas": 783,
-    "cuentas_unicas": 85
+    "total_posts": 1171,
+    "total_engagement": 10863,
+    "total_likes": 7127,
+    "total_reposts": 2874,
+    "total_respuestas": 862,
+    "cuentas_unicas": 80
   },
   "ranking": [
     {
-      "id": "okupacion",
-      "engagement": 2286,
-      "posts": 99,
-      "engagement_medio": 23.1
-    },
-    {
       "id": "sanchismo",
-      "engagement": 1907,
-      "posts": 97,
-      "engagement_medio": 19.7
+      "engagement": 2385,
+      "posts": 98,
+      "engagement_medio": 24.3
     },
     {
-      "id": "espana-vaciada",
-      "engagement": 1715,
+      "id": "okupacion",
+      "engagement": 2303,
       "posts": 99,
-      "engagement_medio": 17.3
+      "engagement_medio": 23.3
     },
     {
       "id": "cultura-cancelacion",
@@ -39,27 +33,15 @@
     },
     {
       "id": "elecciones",
-      "engagement": 1125,
-      "posts": 99,
-      "engagement_medio": 11.4
-    },
-    {
-      "id": "woke",
-      "engagement": 985,
-      "posts": 97,
-      "engagement_medio": 10.2
-    },
-    {
-      "id": "independentismo",
-      "engagement": 655,
-      "posts": 100,
-      "engagement_medio": 6.5
+      "engagement": 810,
+      "posts": 98,
+      "engagement_medio": 8.3
     },
     {
       "id": "ley-trans",
-      "engagement": 634,
+      "engagement": 756,
       "posts": 99,
-      "engagement_medio": 6.4
+      "engagement_medio": 7.6
     },
     {
       "id": "feminismo",
@@ -68,45 +50,64 @@
       "engagement_medio": 6.2
     },
     {
-      "id": "memoria",
-      "engagement": 529,
-      "posts": 100,
-      "engagement_medio": 5.3
+      "id": "independentismo",
+      "engagement": 498,
+      "posts": 99,
+      "engagement_medio": 5.0
     },
     {
-      "id": "inmigracion",
-      "engagement": 326,
+      "id": "memoria",
+      "engagement": 476,
       "posts": 100,
-      "engagement_medio": 3.3
+      "engagement_medio": 4.8
+    },
+    {
+      "id": "espana-vaciada",
+      "engagement": 456,
+      "posts": 99,
+      "engagement_medio": 4.6
     },
     {
       "id": "facha",
-      "engagement": 244,
-      "posts": 87,
-      "engagement_medio": 2.8
+      "engagement": 420,
+      "posts": 83,
+      "engagement_medio": 5.1
+    },
+    {
+      "id": "woke",
+      "engagement": 382,
+      "posts": 97,
+      "engagement_medio": 3.9
+    },
+    {
+      "id": "inmigracion",
+      "engagement": 297,
+      "posts": 100,
+      "engagement_medio": 3.0
     }
   ],
   "directorio": [
     {
       "handle": "pvallin.bsky.social",
       "nombre": "Pedro Vallín",
-      "posts": 3,
-      "likes": 1093,
-      "reposts": 507,
-      "engagement": 1637,
+      "posts": 2,
+      "likes": 895,
+      "reposts": 439,
+      "engagement": 1359,
       "temas": [
         "sanchismo"
       ]
     },
     {
-      "handle": "fonsiloaizap.bsky.social",
-      "nombre": "Fonsi Loaiza",
-      "posts": 1,
-      "likes": 759,
-      "reposts": 440,
-      "engagement": 1258,
+      "handle": "eldiario.es",
+      "nombre": "elDiario.es",
+      "posts": 5,
+      "likes": 553,
+      "reposts": 291,
+      "engagement": 871,
       "temas": [
-        "espana-vaciada"
+        "okupacion",
+        "elecciones"
       ]
     },
     {
@@ -123,26 +124,14 @@
       ]
     },
     {
-      "handle": "eldiario.es",
-      "nombre": "elDiario.es",
-      "posts": 5,
-      "likes": 512,
-      "reposts": 257,
-      "engagement": 796,
-      "temas": [
-        "okupacion",
-        "elecciones"
-      ]
-    },
-    {
-      "handle": "black-strobes.bsky.social",
-      "nombre": "Black",
+      "handle": "julianmacias.bsky.social",
+      "nombre": "Julián Macías",
       "posts": 1,
-      "likes": 501,
-      "reposts": 172,
-      "engagement": 679,
+      "likes": 375,
+      "reposts": 145,
+      "engagement": 657,
       "temas": [
-        "woke"
+        "sanchismo"
       ]
     },
     {
@@ -159,13 +148,14 @@
     {
       "handle": "publico.es",
       "nombre": "Diario Público",
-      "posts": 3,
-      "likes": 308,
-      "reposts": 169,
-      "engagement": 489,
+      "posts": 4,
+      "likes": 328,
+      "reposts": 177,
+      "engagement": 523,
       "temas": [
         "cultura-cancelacion",
-        "ley-trans"
+        "ley-trans",
+        "elecciones"
       ]
     },
     {
@@ -180,13 +170,15 @@
       ]
     },
     {
-      "handle": "ignacioregulez.bsky.social",
-      "nombre": "Ignacio Regulez Trenado",
-      "posts": 2,
-      "likes": 141,
-      "reposts": 72,
-      "engagement": 216,
+      "handle": "demetrioymedio.bsky.social",
+      "nombre": "Demetrioymedio",
+      "posts": 8,
+      "likes": 174,
+      "reposts": 79,
+      "engagement": 258,
       "temas": [
+        "inmigracion",
+        "woke",
         "elecciones"
       ]
     },
@@ -202,26 +194,28 @@
       ]
     },
     {
-      "handle": "jecharte.eurosky.social",
-      "nombre": "Jose María Echarte",
-      "posts": 1,
-      "likes": 134,
-      "reposts": 46,
-      "engagement": 182,
-      "temas": [
-        "elecciones"
-      ]
-    },
-    {
       "handle": "lqsomos.bsky.social",
       "nombre": "LQSomos",
       "posts": 7,
-      "likes": 110,
-      "reposts": 60,
-      "engagement": 171,
+      "likes": 115,
+      "reposts": 63,
+      "engagement": 179,
       "temas": [
         "memoria",
         "espana-vaciada"
+      ]
+    },
+    {
+      "handle": "slifante.bsky.social",
+      "nombre": "Quetzal",
+      "posts": 3,
+      "likes": 142,
+      "reposts": 21,
+      "engagement": 170,
+      "temas": [
+        "cultura-cancelacion",
+        "ley-trans",
+        "facha"
       ]
     },
     {
@@ -236,82 +230,61 @@
       ]
     },
     {
-      "handle": "juansintierra2666.bsky.social",
-      "nombre": "",
+      "handle": "protheantom.bsky.social",
+      "nombre": "ProtheanTom 🇪🇺⌛",
+      "posts": 1,
+      "likes": 84,
+      "reposts": 31,
+      "engagement": 120,
+      "temas": [
+        "sanchismo"
+      ]
+    },
+    {
+      "handle": "piolin.bsky.social",
+      "nombre": "Pollo Vigorexico",
       "posts": 2,
-      "likes": 93,
-      "reposts": 51,
-      "engagement": 144,
+      "likes": 88,
+      "reposts": 22,
+      "engagement": 115,
       "temas": [
-        "inmigracion",
-        "elecciones"
-      ]
-    },
-    {
-      "handle": "wilma78.bsky.social",
-      "nombre": "Wilma",
-      "posts": 1,
-      "likes": 87,
-      "reposts": 16,
-      "engagement": 117,
-      "temas": [
-        "elecciones"
-      ]
-    },
-    {
-      "handle": "mrshipderiparia.bsky.social",
-      "nombre": "Emilio Rodriguez-Diaz / Mr. Ship",
-      "posts": 1,
-      "likes": 91,
-      "reposts": 12,
-      "engagement": 109,
-      "temas": [
-        "independentismo"
+        "ley-trans",
+        "espana-vaciada"
       ]
     },
     {
       "handle": "spookyautista.eurosky.social",
       "nombre": "Vaga y maleante 🍉",
-      "posts": 1,
-      "likes": 54,
+      "posts": 2,
+      "likes": 55,
       "reposts": 53,
-      "engagement": 108,
+      "engagement": 110,
       "temas": [
         "ley-trans"
       ]
     },
     {
-      "handle": "masaenfurecida.bsky.social",
-      "nombre": "masaenfurecida",
-      "posts": 3,
-      "likes": 77,
-      "reposts": 22,
-      "engagement": 103,
+      "handle": "europapress.es",
+      "nombre": "Europa Press",
+      "posts": 4,
+      "likes": 48,
+      "reposts": 31,
+      "engagement": 109,
       "temas": [
-        "sanchismo",
-        "cultura-cancelacion"
+        "inmigracion",
+        "okupacion",
+        "elecciones"
       ]
     },
     {
       "handle": "anxolopez.bsky.social",
       "nombre": "ANXO LOPEZ🔻",
       "posts": 1,
-      "likes": 76,
+      "likes": 79,
       "reposts": 19,
-      "engagement": 98,
+      "engagement": 101,
       "temas": [
         "memoria"
-      ]
-    },
-    {
-      "handle": "demetrioymedio.bsky.social",
-      "nombre": "Demetrioymedio",
-      "posts": 5,
-      "likes": 59,
-      "reposts": 33,
-      "engagement": 95,
-      "temas": [
-        "inmigracion"
       ]
     },
     {
@@ -326,18 +299,6 @@
       ]
     },
     {
-      "handle": "europapress.es",
-      "nombre": "Europa Press",
-      "posts": 3,
-      "likes": 34,
-      "reposts": 20,
-      "engagement": 82,
-      "temas": [
-        "inmigracion",
-        "okupacion"
-      ]
-    },
-    {
       "handle": "paulaaa.bsky.social",
       "nombre": "Paula 🏳️‍⚧️🏳️‍🌈🇪🇺",
       "posts": 2,
@@ -349,65 +310,131 @@
       ]
     },
     {
-      "handle": "msumarsevilla.bsky.social",
-      "nombre": "Movimiento Sumar Sevilla",
+      "handle": "andrestrasado.bsky.social",
+      "nombre": "Andrés Trasado",
       "posts": 1,
-      "likes": 59,
-      "reposts": 21,
-      "engagement": 81,
+      "likes": 63,
+      "reposts": 4,
+      "engagement": 72,
       "temas": [
-        "memoria"
+        "feminismo"
+      ]
+    },
+    {
+      "handle": "mdcarmen.bsky.social",
+      "nombre": "Mari Carmen",
+      "posts": 1,
+      "likes": 45,
+      "reposts": 25,
+      "engagement": 71,
+      "temas": [
+        "okupacion"
+      ]
+    },
+    {
+      "handle": "mse09.bsky.social",
+      "nombre": "MSevilla✊🏻🌹",
+      "posts": 1,
+      "likes": 49,
+      "reposts": 17,
+      "engagement": 70,
+      "temas": [
+        "elecciones"
+      ]
+    },
+    {
+      "handle": "fran.pw",
+      "nombre": "Francisco J. Galdo",
+      "posts": 1,
+      "likes": 52,
+      "reposts": 15,
+      "engagement": 69,
+      "temas": [
+        "cultura-cancelacion"
+      ]
+    },
+    {
+      "handle": "elpais.com",
+      "nombre": "EL PAÍS",
+      "posts": 3,
+      "likes": 43,
+      "reposts": 10,
+      "engagement": 68,
+      "temas": [
+        "memoria",
+        "feminismo",
+        "ley-trans"
       ]
     }
   ],
   "temas": {
     "sanchismo": {
       "consulta": "sanchismo",
-      "posts": 97,
-      "likes": 1287,
-      "reposts": 561,
-      "respuestas": 59,
-      "engagement": 1907,
-      "engagement_medio": 19.7,
+      "posts": 98,
+      "likes": 1539,
+      "reposts": 657,
+      "respuestas": 189,
+      "engagement": 2385,
+      "engagement_medio": 24.3,
       "autores": [
         {
           "handle": "pvallin.bsky.social",
           "nombre": "Pedro Vallín",
-          "posts": 3,
-          "likes": 1093,
-          "reposts": 507,
-          "respuestas": 37,
-          "engagement": 1637,
+          "posts": 2,
+          "likes": 895,
+          "reposts": 439,
+          "respuestas": 25,
+          "engagement": 1359,
           "ejemplo": "La montaña de mentiras sobre El Sanchismo se parece muchísimo a lo que se puede leer por ahí de la II República.   Ningún periodo de modernización y esplendor complace a la PRENSA "
         },
         {
-          "handle": "masaenfurecida.bsky.social",
-          "nombre": "masaenfurecida",
-          "posts": 2,
-          "likes": 54,
-          "reposts": 11,
-          "respuestas": 4,
-          "engagement": 69,
-          "ejemplo": "ES MOMENTO DE PASAR PÁGINA CON EL SANCHISMO Y REIVINDICAR LA CONSTITUCIÓN QUE APROBAMOS TODOS LOS ESPAÑOLES MENOS NOSOTROS Y UNO DE LA ETA."
+          "handle": "julianmacias.bsky.social",
+          "nombre": "Julián Macías",
+          "posts": 1,
+          "likes": 375,
+          "reposts": 145,
+          "respuestas": 137,
+          "engagement": 657,
+          "ejemplo": "Ayuso dice que el sanchismo se recordará como la etapa más negra de la historia de España. Ni Abascal fue tan lejos cuando dijo que fue el peor gobierno de los últimos 80 años. Ayu"
+        },
+        {
+          "handle": "protheantom.bsky.social",
+          "nombre": "ProtheanTom 🇪🇺⌛",
+          "posts": 1,
+          "likes": 84,
+          "reposts": 31,
+          "respuestas": 5,
+          "engagement": 120,
+          "ejemplo": "Había cosas importantísimas que arreglar del terrible sanchismo pero la primera es limitar el voto fíjate tú"
         },
         {
           "handle": "nieblaluz.bsky.social",
           "nombre": "Nieblaluz",
           "posts": 2,
-          "likes": 37,
-          "reposts": 12,
+          "likes": 39,
+          "reposts": 13,
           "respuestas": 0,
-          "engagement": 49,
+          "engagement": 52,
           "ejemplo": "El Sanchismo es y seguirá siendo siempre recordado como la gran antorcha q sobrevuela este país desde siempre, \"ensanchada\" en su espectro titánico, disturbada por una sombra de ot"
+        },
+        {
+          "handle": "veganibalecter.bsky.social",
+          "nombre": "Veganibal Lecter",
+          "posts": 1,
+          "likes": 26,
+          "reposts": 3,
+          "respuestas": 1,
+          "engagement": 30,
+          "ejemplo": "Repitió para justificar constantes recortes. Pasará lo mismo. Y los votantes del PP y Vox solo echarán la culpa a Sánchez. El relato es que Feijóo no quería pero por culpa del sanc"
         },
         {
           "handle": "bluemagnetar.bsky.social",
           "nombre": "",
           "posts": 3,
-          "likes": 19,
-          "reposts": 7,
+          "likes": 21,
+          "reposts": 8,
           "respuestas": 1,
-          "engagement": 27,
+          "engagement": 30,
           "ejemplo": "Ya se empiezan a ver las costuras de este gran fiasco que es la mayor banda de criminales de Europa, una banda cuyo único proyecto fue \"acabar con el Sanchismo\"....y no tienen nadi"
         },
         {
@@ -421,42 +448,22 @@
           "ejemplo": "Muy de acuerdo. El sanchismo era una cosa tremenda causante de todos los males y ojalá que toque pronto a sus intereses para poder hacer algo porque esa gente es esencialmente egoí"
         },
         {
-          "handle": "jesslpezvillav1.bsky.social",
-          "nombre": "Jesús ↕️📶",
+          "handle": "lorzagirl.eurosky.social",
+          "nombre": "Lorzagirl",
           "posts": 1,
-          "likes": 6,
-          "reposts": 7,
+          "likes": 13,
+          "reposts": 0,
           "respuestas": 0,
           "engagement": 13,
-          "ejemplo": "La herencia recibida del sanchismo............., después, que no nos vengan los fachirulivagos con el cuento para no dormir de que se han encontrado los cajones vacíos...........⬇️"
-        },
-        {
-          "handle": "boriskarlos.bsky.social",
-          "nombre": "БOЯIS KДЯLOS",
-          "posts": 2,
-          "likes": 7,
-          "reposts": 3,
-          "respuestas": 0,
-          "engagement": 10,
-          "ejemplo": "El retraso solo fuera el de su avión...  Se están allanando el camino para el uso del Falcón. \"Me veo obligado a coger el Falcon debido a los retrasos en los vuelos fruto de la pol"
-        },
-        {
-          "handle": "nolo14.bsky.social",
-          "nombre": "Manuel Fernández Navas",
-          "posts": 1,
-          "likes": 8,
-          "reposts": 1,
-          "respuestas": 0,
-          "engagement": 9,
-          "ejemplo": "Terriblemente actual. 👇  Que acabar con el «sanchismo» haya desplazado a un segundo plano demandas como la defensa de los servicios públicos nos habla de cómo se construye el senti"
+          "ejemplo": "Cuando Ayuso dice que el sanchismo ha sido la peor etapa de la historia de España:"
         }
       ],
       "top": {
         "texto": "La montaña de mentiras sobre El Sanchismo se parece muchísimo a lo que se puede leer por ahí de la II República.   Ningún periodo de modernización y esplendor complace a la PRENSA DE MADRID. Luego el problema de España n",
-        "likes": 472,
-        "reposts": 246,
+        "likes": 475,
+        "reposts": 247,
         "respuestas": 14,
-        "engagement": 732,
+        "engagement": 736,
         "autor": "pvallin.bsky.social",
         "nombre": "Pedro Vallín",
         "fecha": "2026-12-06T21:17:26.843Z"
@@ -465,11 +472,11 @@
     "inmigracion": {
       "consulta": "inmigración España",
       "posts": 100,
-      "likes": 176,
-      "reposts": 90,
-      "respuestas": 60,
-      "engagement": 326,
-      "engagement_medio": 3.3,
+      "likes": 157,
+      "reposts": 81,
+      "respuestas": 59,
+      "engagement": 297,
+      "engagement_medio": 3.0,
       "autores": [
         {
           "handle": "demetrioymedio.bsky.social",
@@ -485,10 +492,10 @@
           "handle": "europapress.es",
           "nombre": "Europa Press",
           "posts": 2,
-          "likes": 25,
+          "likes": 27,
           "reposts": 11,
           "respuestas": 27,
-          "engagement": 63,
+          "engagement": 65,
           "ejemplo": "Garamendi (CEOE) afirma que \"toda la vida\" ha defendido la inmigración \"legal\" y pide \"dejar de ser populistas\" tras las críticas de Vox por sus opiniones de que España necesita in"
         },
         {
@@ -502,16 +509,6 @@
           "ejemplo": "\"Más de un centenar de muertos y 200 desaparecidos en aguas de Mauritania en el naufragio de un barco que iba a Canarias\" Europa necesita trabajadores inmigrantes, pero los quiere "
         },
         {
-          "handle": "elhombremalo.bsky.social",
-          "nombre": "El Hombre Malo",
-          "posts": 1,
-          "likes": 21,
-          "reposts": 7,
-          "respuestas": 1,
-          "engagement": 29,
-          "ejemplo": "HABER... a diferencia de los USA, estos no van a hacer una inspección de trabajo. Han gritado contra la inmigración ilegal pero han protestado cada vez que se ha dicho de inspeccio"
-        },
-        {
           "handle": "trovador.bsky.social",
           "nombre": "Trobriand",
           "posts": 1,
@@ -520,6 +517,16 @@
           "respuestas": 2,
           "engagement": 15,
           "ejemplo": "Esto apunta a que el gobierno en España lo sigue decidiendo esa masa gris de votantes inciertos, que fluctúa entre PSOE y PP. Pero además, parece que la inmigracíón pesó mucho más "
+        },
+        {
+          "handle": "neighinghorse.bsky.social",
+          "nombre": "🐎 El Relinchador",
+          "posts": 8,
+          "likes": 2,
+          "reposts": 0,
+          "respuestas": 6,
+          "engagement": 8,
+          "ejemplo": "no respetan la ley. Defiende la idea de que el estado nación moderno debe ser un «estado cívico» y no un «estado étnico». Añadió que en España tienen la suerte de contar con la inm"
         },
         {
           "handle": "juansintierra2666.bsky.social",
@@ -566,11 +573,11 @@
     "okupacion": {
       "consulta": "okupación",
       "posts": 99,
-      "likes": 1447,
-      "reposts": 750,
-      "respuestas": 89,
-      "engagement": 2286,
-      "engagement_medio": 23.1,
+      "likes": 1450,
+      "reposts": 762,
+      "respuestas": 91,
+      "engagement": 2303,
+      "engagement_medio": 23.3,
       "autores": [
         {
           "handle": "riverovictor.bsky.social",
@@ -666,12 +673,12 @@
     },
     "independentismo": {
       "consulta": "independentismo",
-      "posts": 100,
-      "likes": 461,
-      "reposts": 86,
-      "respuestas": 108,
-      "engagement": 655,
-      "engagement_medio": 6.5,
+      "posts": 99,
+      "likes": 326,
+      "reposts": 73,
+      "respuestas": 99,
+      "engagement": 498,
+      "engagement_medio": 5.0,
       "autores": [
         {
           "handle": "bulldog75.bsky.social",
@@ -682,16 +689,6 @@
           "respuestas": 35,
           "engagement": 145,
           "ejemplo": "La cosa va a ir así. Volverá el independentismo a Cataluña porque les interesa, tanto a JUNTS como a PP y V ✡️ X. Unos para recuperar lo que perdieron en Cataluña y otros para mant"
-        },
-        {
-          "handle": "mrshipderiparia.bsky.social",
-          "nombre": "Emilio Rodriguez-Diaz / Mr. Ship",
-          "posts": 1,
-          "likes": 91,
-          "reposts": 12,
-          "respuestas": 6,
-          "engagement": 109,
-          "ejemplo": "Arrancando el INDEPENDENTISMO EN CATALUÑA Y PAÍS VASCO  en: …3, 2, 1…"
         },
         {
           "handle": "springsteen81.bsky.social",
@@ -712,16 +709,6 @@
           "respuestas": 12,
           "engagement": 81,
           "ejemplo": "Esto ya lo sabíamos, Junts se plantó porque vieron que el independentismo había quedado desactivado con el Gobierno de coalición y es lo que les da de comer. Todo esto se lo debemo"
-        },
-        {
-          "handle": "gaypupmadrid.bsky.social",
-          "nombre": "Gay Pup Madrid🐾🐶",
-          "posts": 1,
-          "likes": 27,
-          "reposts": 0,
-          "respuestas": 2,
-          "engagement": 29,
-          "ejemplo": "Buenos días, que asco me da España. Con ganas de que resurja el independentismo catalán para unirme a el."
         },
         {
           "handle": "andergsj.bsky.social",
@@ -752,6 +739,26 @@
           "respuestas": 1,
           "engagement": 14,
           "ejemplo": "Esto lo llevo diciendo tiempo, que al independentismo le interesa un gobierno como el que ha salido de las urnas. No hay que ser ningún lince para saberlo."
+        },
+        {
+          "handle": "bonitamilana.bsky.social",
+          "nombre": "ᗰIᒪᗩᑎᗩ ᗷOᑎITᗩ 🍉🇵🇸🦋💙📚🔎",
+          "posts": 1,
+          "likes": 6,
+          "reposts": 1,
+          "respuestas": 3,
+          "engagement": 10,
+          "ejemplo": "Habéis revivido el independentismo en menos de 24 horas #catalunya"
+        },
+        {
+          "handle": "domenecmartinezg.bsky.social",
+          "nombre": "Domènec Martínez García",
+          "posts": 1,
+          "likes": 6,
+          "reposts": 3,
+          "respuestas": 0,
+          "engagement": 9,
+          "ejemplo": "El independentismo se multiplicó durante el Gobierno de Aznar, y también de Rajoy.  Ver hemeroteca."
         }
       ],
       "top": {
@@ -768,51 +775,31 @@
     "memoria": {
       "consulta": "memoria histórica",
       "posts": 100,
-      "likes": 367,
-      "reposts": 138,
-      "respuestas": 24,
-      "engagement": 529,
-      "engagement_medio": 5.3,
+      "likes": 332,
+      "reposts": 117,
+      "respuestas": 27,
+      "engagement": 476,
+      "engagement_medio": 4.8,
       "autores": [
         {
           "handle": "lqsomos.bsky.social",
           "nombre": "LQSomos",
           "posts": 6,
-          "likes": 100,
-          "reposts": 54,
+          "likes": 105,
+          "reposts": 57,
           "respuestas": 1,
-          "engagement": 155,
+          "engagement": 163,
           "ejemplo": "Badajoz saca del olvido a alcaldes y concejales de la II República represaliados loquesomos.es/badajoz-saca..."
         },
         {
           "handle": "anxolopez.bsky.social",
           "nombre": "ANXO LOPEZ🔻",
           "posts": 1,
-          "likes": 76,
+          "likes": 79,
           "reposts": 19,
           "respuestas": 3,
-          "engagement": 98,
+          "engagement": 101,
           "ejemplo": "Casi 50 años. Sin prisa. Aprovecharon las obras para cumplir la Ley de memoria Histórica que solo lleva vigente 19 años. Ley a la carta.  Menos mal que llegó un andamio hasta allí "
-        },
-        {
-          "handle": "msumarsevilla.bsky.social",
-          "nombre": "Movimiento Sumar Sevilla",
-          "posts": 1,
-          "likes": 59,
-          "reposts": 21,
-          "respuestas": 1,
-          "engagement": 81,
-          "ejemplo": "La memoria histórica no busca olvidar el pasado, sino conocerlo, dignificar a las víctimas y garantizar que ninguna dictadura tenga reconocimiento en nuestras calles. Memoria, just"
-        },
-        {
-          "handle": "desmontandomitos.bsky.social",
-          "nombre": "PARTISANO✊🔻🇵🇸🇨🇺",
-          "posts": 1,
-          "likes": 28,
-          "reposts": 16,
-          "respuestas": 2,
-          "engagement": 46,
-          "ejemplo": "BUENOS DÍAS  4 DE DICIEMBRE DE 1977: Manifestación histórica por la autonomía andaluza. Las calles llenas y las casa vacías. Aquel día de fiesta la policía armada o grises lo convi"
         },
         {
           "handle": "elpais.com",
@@ -823,6 +810,26 @@
           "respuestas": 2,
           "engagement": 25,
           "ejemplo": "Alcocero ya no es ‘de Mola’: este pueblo de Burgos se despide del apellido del general franquista y logra recuperar su nombre original para cumplir la Ley de Memoria Histórica"
+        },
+        {
+          "handle": "jedirepublicano.bsky.social",
+          "nombre": "𝕵𝖊𝖉í 𝕽𝖊𝖕𝖚𝖇𝖑𝖎𝖈𝖆𝖓𝖔🔻🔴🟡🟣",
+          "posts": 1,
+          "likes": 11,
+          "reposts": 8,
+          "respuestas": 0,
+          "engagement": 19,
+          "ejemplo": "Javier Fernández Quesada, otra de las víctimas que Martín Villa quiso olvidar nuevarevolucion.es/javier-ferna..."
+        },
+        {
+          "handle": "alramogar.bsky.social",
+          "nombre": "Alramogar",
+          "posts": 2,
+          "likes": 14,
+          "reposts": 1,
+          "respuestas": 3,
+          "engagement": 18,
+          "ejemplo": "Yo tengo la segunda equipación del Clapton CF londinense, un equipo aficionado de la Cuarta División, muy solidario y con Memoria Histórica española, de la que aquí carecemos. De v"
         },
         {
           "handle": "nena-27.bsky.social",
@@ -857,10 +864,10 @@
       ],
       "top": {
         "texto": "Casi 50 años. Sin prisa. Aprovecharon las obras para cumplir la Ley de memoria Histórica que solo lleva vigente 19 años. Ley a la carta.  Menos mal que llegó un andamio hasta allí arriba, porque si no.",
-        "likes": 76,
+        "likes": 79,
         "reposts": 19,
         "respuestas": 3,
-        "engagement": 98,
+        "engagement": 101,
         "autor": "anxolopez.bsky.social",
         "nombre": "ANXO LOPEZ🔻",
         "fecha": "2026-12-08T10:18:29.943Z"
@@ -970,21 +977,41 @@
     "woke": {
       "consulta": "woke",
       "posts": 97,
-      "likes": 741,
-      "reposts": 196,
-      "respuestas": 48,
-      "engagement": 985,
-      "engagement_medio": 10.2,
+      "likes": 294,
+      "reposts": 34,
+      "respuestas": 54,
+      "engagement": 382,
+      "engagement_medio": 3.9,
       "autores": [
         {
-          "handle": "black-strobes.bsky.social",
-          "nombre": "Black",
+          "handle": "vigalondo.bsky.social",
+          "nombre": "Nacho Vigalondo",
           "posts": 1,
-          "likes": 501,
-          "reposts": 172,
-          "respuestas": 6,
-          "engagement": 679,
-          "ejemplo": "Este woke está erosionado gravemente la esencia americana 😱"
+          "likes": 44,
+          "reposts": 3,
+          "respuestas": 1,
+          "engagement": 48,
+          "ejemplo": "MARTHA WASHINGTON ¡el comic woke de Frank Miller! Bueno, a ver, es su obra más seria y a la vez el mayor disparate de todos. Pasas de página y, pum, lucha de clases o robots gigant"
+        },
+        {
+          "handle": "rossyngon10.bsky.social",
+          "nombre": "Rossy Nolasco🇲🇽🏳️‍🌈💋",
+          "posts": 1,
+          "likes": 26,
+          "reposts": 1,
+          "respuestas": 5,
+          "engagement": 32,
+          "ejemplo": "Hello beautiful people, I just woke up 🩷💋🤗"
+        },
+        {
+          "handle": "austinestes.bsky.social",
+          "nombre": "",
+          "posts": 1,
+          "likes": 26,
+          "reposts": 5,
+          "respuestas": 0,
+          "engagement": 31,
+          "ejemplo": "I woke up so hard this morning😵‍💫  help me to get off🍕"
         },
         {
           "handle": "xladylazarus.bsky.social",
@@ -997,75 +1024,55 @@
           "ejemplo": "el otro día hablaba con alguien sobre lo mucho que duele que la gente se aleje de ti en las malas y sobre todo cuando lo hace gente supuestamente deconstruida y woke que incluso va"
         },
         {
-          "handle": "mozoyefimovich.bsky.social",
-          "nombre": "Mozo",
+          "handle": "demetrioymedio.bsky.social",
+          "nombre": "Demetrioymedio",
           "posts": 1,
-          "likes": 17,
-          "reposts": 2,
-          "respuestas": 0,
-          "engagement": 19,
-          "ejemplo": "Yyyyy nuevo (y último) vídeo de los clips del Especial 29N con Cómo y el mejor bonus track de todos. www.youtube.com/watch?v=R6kv..."
-        },
-        {
-          "handle": "ramirezmascaro.bsky.social",
-          "nombre": "Juanjo Ramírez Mascaró",
-          "posts": 1,
-          "likes": 14,
-          "reposts": 2,
+          "likes": 15,
+          "reposts": 9,
           "respuestas": 1,
-          "engagement": 17,
-          "ejemplo": "Llevo una semana siendo de derechas y lo sigo recomendando 100%. Ahora bebo y como lo que me da la gana. Y nada de mierdas woke. Todo grasas industriales riquísimas. Dicen que no e"
-        },
-        {
-          "handle": "pusetaantunes.bsky.social",
-          "nombre": "",
-          "posts": 1,
-          "likes": 14,
-          "reposts": 0,
-          "respuestas": 1,
-          "engagement": 15,
-          "ejemplo": "Va a acabar con la cultura local y con el bussiness de la ANR. Y encima de woke es extranjero y musulmán"
-        },
-        {
-          "handle": "chaosshrine.bsky.social",
-          "nombre": "STRANGER OF PARADISE.✨",
-          "posts": 2,
-          "likes": 8,
-          "reposts": 0,
-          "respuestas": 3,
-          "engagement": 11,
-          "ejemplo": "I woke up"
-        },
-        {
-          "handle": "martitazul.bsky.social",
-          "nombre": "Martitazul",
-          "posts": 1,
-          "likes": 9,
-          "reposts": 0,
-          "respuestas": 2,
-          "engagement": 11,
-          "ejemplo": "Me he puesto una cosa de esas que te dice si estas en listas, (más que nada porque estabn poniendo a todo el mundo en listas y quería saber de qué va todo el asunto) y en cosa de u"
+          "engagement": 25,
+          "ejemplo": "#educacion #educaciónpublica #escuelapublica #escuelalaica #escuelas #escuela #pp #fachas #nopasaran #niolvidoniperdon #noolvidamos #españa #antifascista #antifascistas #woke #zurd"
         },
         {
           "handle": "aspenwoods.bsky.social",
           "nombre": "Aspen!",
           "posts": 1,
-          "likes": 8,
-          "reposts": 1,
+          "likes": 10,
+          "reposts": 2,
           "respuestas": 1,
-          "engagement": 10,
+          "engagement": 13,
           "ejemplo": "“And then I woke up.”"
+        },
+        {
+          "handle": "namitomoon.bsky.social",
+          "nombre": "Autumnal Astrid🍂",
+          "posts": 2,
+          "likes": 10,
+          "reposts": 0,
+          "respuestas": 2,
+          "engagement": 12,
+          "ejemplo": "Tw: transphobia  How the fuck is this attempt at a transphobic cartoon way less offensive and more flattering that a lot of trans women representation made by trans men, enbies or "
+        },
+        {
+          "handle": "yumeirochaser.bsky.social",
+          "nombre": "💜❤ happa 🌟💚",
+          "posts": 3,
+          "likes": 8,
+          "reposts": 0,
+          "respuestas": 3,
+          "engagement": 11,
+          "ejemplo": "likeeee it's totally not caring about the work abuse and looking for an excuse to shit on your kiddy shows bc they are too Woke"
         }
       ],
       "top": {
-        "texto": "Este woke está erosionado gravemente la esencia americana 😱",
-        "likes": 501,
-        "reposts": 172,
-        "respuestas": 6,
-        "engagement": 679,
-        "autor": "black-strobes.bsky.social",
-        "nombre": "Black",
-        "fecha": "2026-12-06T20:00:05.450Z"
+        "texto": "MARTHA WASHINGTON ¡el comic woke de Frank Miller! Bueno, a ver, es su obra más seria y a la vez el mayor disparate de todos. Pasas de página y, pum, lucha de clases o robots gigantes. Empieza en el apartheid del futuro y",
+        "likes": 44,
+        "reposts": 3,
+        "respuestas": 1,
+        "engagement": 48,
+        "autor": "vigalondo.bsky.social",
+        "nombre": "Nacho Vigalondo",
+        "fecha": "2026-12-09T13:25:05.359Z"
       }
     },
     "cultura-cancelacion": {
@@ -1172,20 +1179,20 @@
     "ley-trans": {
       "consulta": "ley trans",
       "posts": 99,
-      "likes": 408,
-      "reposts": 133,
-      "respuestas": 93,
-      "engagement": 634,
-      "engagement_medio": 6.4,
+      "likes": 486,
+      "reposts": 171,
+      "respuestas": 99,
+      "engagement": 756,
+      "engagement_medio": 7.6,
       "autores": [
         {
           "handle": "spookyautista.eurosky.social",
           "nombre": "Vaga y maleante 🍉",
-          "posts": 1,
-          "likes": 54,
+          "posts": 2,
+          "likes": 55,
           "reposts": 53,
-          "respuestas": 1,
-          "engagement": 108,
+          "respuestas": 2,
+          "engagement": 110,
           "ejemplo": "Camaradas, os comparto por aquí una info que puede ser de utilidad para mujeres y/o peña LGBTIQ+.   El viernes 4, Vivi Coven, streamer trans, ofrece en Twitch un consultorio con Án"
         },
         {
@@ -1199,6 +1206,16 @@
           "ejemplo": "El nuevo gobierno PP-Vox moviliza a la Plataforma Trans para buscar apoyo dentro del colectivo ante las amenazas de derogar la ley de autodeterminación de género   diario.publico.e"
         },
         {
+          "handle": "piolin.bsky.social",
+          "nombre": "Pollo Vigorexico",
+          "posts": 1,
+          "likes": 50,
+          "reposts": 18,
+          "respuestas": 4,
+          "engagement": 72,
+          "ejemplo": "Agresiones a gays al grito de \"Viva Vox\" y retirar el derecho a voto selectivamente. Suprimir la ley trans y derogar la reforma laboral.  Menos mal que esto no iba de perder derech"
+        },
+        {
           "handle": "elenatejedor.bsky.social",
           "nombre": "Elena Tejedor",
           "posts": 1,
@@ -1207,6 +1224,16 @@
           "respuestas": 2,
           "engagement": 47,
           "ejemplo": "Normalmente los tránsfobos esperan a que les pregunten por la ley Trans para soltar sus mierdas, pero Page ni eso. Qué asco. #PageDimisiónTránsfoboCabrón"
+        },
+        {
+          "handle": "juliagal.bsky.social",
+          "nombre": "Julia G. 🏳️‍⚧️",
+          "posts": 3,
+          "likes": 24,
+          "reposts": 16,
+          "respuestas": 5,
+          "engagement": 45,
+          "ejemplo": "Joder. Siento no poder ayudarte mucho con esto. Pero es evidente que están poniendo trabas y también pasándose la ley trans por el forro, porque efectivamente no hace falta entrevi"
         },
         {
           "handle": "slifante.bsky.social",
@@ -1219,6 +1246,16 @@
           "ejemplo": "TW: terfismo, visto en la red social mala, retuiteado por Barbijaputa.  Es un mapa de todo el \"daño\" que ha hecho la ley trans en España. Es muy divertido porque aún no he encontra"
         },
         {
+          "handle": "lorelaigm.bsky.social",
+          "nombre": "Lorelai🇵🇸🏳️‍🌈🏳️‍⚧️",
+          "posts": 1,
+          "likes": 24,
+          "reposts": 1,
+          "respuestas": 1,
+          "engagement": 26,
+          "ejemplo": "Le dieron el correo electrónico de la encargada y ya en casa, miramos bien la Ley Trans y establece DOS comparecencias y nada dice de entrevistas. Solo especifica que la ratificaci"
+        },
+        {
           "handle": "elpais.com",
           "nombre": "EL PAÍS",
           "posts": 1,
@@ -1227,36 +1264,6 @@
           "respuestas": 12,
           "engagement": 17,
           "ejemplo": "Page pide disculpas por “bromear” con la ‘ley trans’ en una entrevista: “Nunca ha sido mi intención faltar al respeto a las personas trans. Fue un comentario desafortunado”"
-        },
-        {
-          "handle": "laquintacolumna.bsky.social",
-          "nombre": "Laquintacolumna",
-          "posts": 1,
-          "likes": 16,
-          "reposts": 0,
-          "respuestas": 1,
-          "engagement": 17,
-          "ejemplo": "Lo tengo clarísimo, derogación de la ley trans como condición de investidura, porque no tiene repercusión para los intereses de la patronal."
-        },
-        {
-          "handle": "lilithlilia.bsky.social",
-          "nombre": "🕸️⛧Lilith⛧🕸️",
-          "posts": 2,
-          "likes": 9,
-          "reposts": 4,
-          "respuestas": 3,
-          "engagement": 16,
-          "ejemplo": "Alberto Núñez Feijóo  Amiguito de Narcos  No es machista por que tiene Madre pero tu \"calladita\"  Quiere derrogar la ley trans  nos debe un millon de viviendas de las que no veremo"
-        },
-        {
-          "handle": "badwolf48f.bsky.social",
-          "nombre": "Wolf 🌟",
-          "posts": 1,
-          "likes": 11,
-          "reposts": 3,
-          "respuestas": 2,
-          "engagement": 16,
-          "ejemplo": "Pero vamos, que sin ser santa de mi devoción lately  Me toca la moral lo fácil que se le quita sus méritos, que ha sido una ministra que ha luchado muchísimo por la igualdad y la l"
         }
       ],
       "top": {
@@ -1272,124 +1279,114 @@
     },
     "elecciones": {
       "consulta": "29N",
-      "posts": 99,
-      "likes": 791,
-      "reposts": 296,
-      "respuestas": 38,
-      "engagement": 1125,
-      "engagement_medio": 11.4,
+      "posts": 98,
+      "likes": 563,
+      "reposts": 215,
+      "respuestas": 32,
+      "engagement": 810,
+      "engagement_medio": 8.3,
       "autores": [
         {
           "handle": "eldiario.es",
           "nombre": "elDiario.es",
           "posts": 2,
-          "likes": 222,
-          "reposts": 56,
+          "likes": 263,
+          "reposts": 90,
           "respuestas": 5,
-          "engagement": 283,
-          "ejemplo": "Pedro Pascal, sobre el resultado de las elecciones en España: “Me duele demasiado”"
+          "engagement": 358,
+          "ejemplo": "Borja Sanjuán: “Hay que levantar contrapesos democráticos; la izquierda no puede dar por perdido 2027”"
         },
         {
-          "handle": "ignacioregulez.bsky.social",
-          "nombre": "Ignacio Regulez Trenado",
+          "handle": "demetrioymedio.bsky.social",
+          "nombre": "Demetrioymedio",
           "posts": 2,
-          "likes": 141,
-          "reposts": 72,
-          "respuestas": 3,
-          "engagement": 216,
-          "ejemplo": "Silvia Intxaurrondo cuestiona en RTVE las 93 reclamaciones de Feijóo a Sánchez: \"Podría exigir la misma transparencia a Vox\" www.eldiario.es/vertele/1_d1..."
+          "likes": 100,
+          "reposts": 37,
+          "respuestas": 1,
+          "engagement": 138,
+          "ejemplo": "#navidad #navidades #noel #nadal #loterianacional #reyesmagos #elecciones #eleccionesgenerales #29n #ultraderechas #telebasura #democracia #muerte #alcohol #apunt #añonuevo  #dep #"
         },
         {
-          "handle": "jecharte.eurosky.social",
-          "nombre": "Jose María Echarte",
+          "handle": "mse09.bsky.social",
+          "nombre": "MSevilla✊🏻🌹",
           "posts": 1,
-          "likes": 134,
-          "reposts": 46,
-          "respuestas": 2,
-          "engagement": 182,
-          "ejemplo": "Las mujeres algún día se van a hartar de salvarnos y de que, a cambio, EL OSO, siga siendo la respuesta correcta."
-        },
-        {
-          "handle": "juansintierra2666.bsky.social",
-          "nombre": "",
-          "posts": 1,
-          "likes": 88,
-          "reposts": 48,
-          "respuestas": 0,
-          "engagement": 136,
-          "ejemplo": "Silvia Intxaurrondo cuestiona en RTVE las 93 reclamaciones de Feijóo a Sánchez: “Podría exigir la misma transparencia a Vox”. Peticiones absurdas, como negar la posibilidad de que "
-        },
-        {
-          "handle": "wilma78.bsky.social",
-          "nombre": "Wilma",
-          "posts": 1,
-          "likes": 87,
-          "reposts": 16,
-          "respuestas": 14,
-          "engagement": 117,
-          "ejemplo": "Comparando golpes de Estado, me gustó más el 23F que el 29N."
+          "likes": 49,
+          "reposts": 17,
+          "respuestas": 4,
+          "engagement": 70,
+          "ejemplo": "Borja Sanjuán: \"Hay que levantar contrapesos democráticos; la izquierda no puede dar por perdido 2027\" www.eldiario.es/128_d15dd2?u... vía @eldiariocv"
         },
         {
           "handle": "ferna1diez.bsky.social",
           "nombre": "ferna1diez",
           "posts": 1,
-          "likes": 30,
+          "likes": 31,
           "reposts": 24,
           "respuestas": 0,
-          "engagement": 54,
-          "ejemplo": "www.eldiario.es/politica/ata..."
+          "engagement": 55,
+          "ejemplo": "www.eldiario.es/contracorrie..."
         },
         {
-          "handle": "calata68.bsky.social",
-          "nombre": "Armand Calatayud",
-          "posts": 2,
-          "likes": 13,
+          "handle": "publico.es",
+          "nombre": "Diario Público",
+          "posts": 1,
+          "likes": 20,
           "reposts": 8,
-          "respuestas": 2,
-          "engagement": 23,
-          "ejemplo": "Feijóo está descubriendo que no ha ganado las elecciones Son los 19 escaños que Vox ha ganado respecto a 2023 los que proporcionan al PP la mayoría absoluta para la investidura. Es"
+          "respuestas": 6,
+          "engagement": 34,
+          "ejemplo": "❗Urtasun renuncia a su acta de diputado en el Congreso: \"Hay que saber dejar paso\""
         },
         {
-          "handle": "seti1.bsky.social",
-          "nombre": "Seti I.bsky.social",
-          "posts": 5,
-          "likes": 17,
-          "reposts": 4,
+          "handle": "florvioleta.bsky.social",
+          "nombre": "",
+          "posts": 1,
+          "likes": 19,
+          "reposts": 7,
+          "respuestas": 5,
+          "engagement": 31,
+          "ejemplo": "Ahora viene con que \"hay que saber dejar paso\" 😂😂😂😂  Pues te ha costado llegar a esa conclusión 🤔🤔🤔🤔  www.publico.es/politica/urt..."
+        },
+        {
+          "handle": "europapress.es",
+          "nombre": "Europa Press",
+          "posts": 1,
+          "likes": 12,
+          "reposts": 11,
+          "respuestas": 2,
+          "engagement": 25,
+          "ejemplo": "#ÚLTIMAHORA | Urtasun no recogerá su acta de diputado tras el 29N y renuncia al escaño para \"dejar paso\" a otros"
+        },
+        {
+          "handle": "ctxt.es",
+          "nombre": "CTXT.es",
+          "posts": 1,
+          "likes": 5,
+          "reposts": 6,
           "respuestas": 0,
-          "engagement": 21,
-          "ejemplo": "Borja Sanjuán: \"Hay que levantar contrapesos democráticos; la izquierda no puede dar por perdido 2027\" www.eldiario.es/128_d15dd2?u..."
+          "engagement": 11,
+          "ejemplo": "Las jóvenes votaron mucho más que los hombres de la misma edad el 29N  \"La abstención en el voto masculino de 18 a 29 años ascendió hasta el 37 %, mientras que en el caso femenino "
         }
       ],
       "top": {
-        "texto": "Pedro Pascal, sobre el resultado de las elecciones en España: “Me duele demasiado”",
-        "likes": 197,
-        "reposts": 47,
-        "respuestas": 1,
-        "engagement": 245,
+        "texto": "Borja Sanjuán: “Hay que levantar contrapesos democráticos; la izquierda no puede dar por perdido 2027”",
+        "likes": 249,
+        "reposts": 84,
+        "respuestas": 5,
+        "engagement": 338,
         "autor": "eldiario.es",
         "nombre": "elDiario.es",
-        "fecha": "2026-12-08T15:38:02.450Z"
+        "fecha": "2026-12-09T19:59:18.649Z"
       }
     },
     "espana-vaciada": {
       "consulta": "España vaciada",
       "posts": 99,
-      "likes": 1079,
-      "reposts": 521,
-      "respuestas": 115,
-      "engagement": 1715,
-      "engagement_medio": 17.3,
+      "likes": 323,
+      "reposts": 76,
+      "respuestas": 57,
+      "engagement": 456,
+      "engagement_medio": 4.6,
       "autores": [
-        {
-          "handle": "fonsiloaizap.bsky.social",
-          "nombre": "Fonsi Loaiza",
-          "posts": 1,
-          "likes": 759,
-          "reposts": 440,
-          "respuestas": 59,
-          "engagement": 1258,
-          "ejemplo": "Tras quedarse fuera del Ayuntamiento de Madrid con menos del 3% de los votos, Begoña Villacís ha estrenado puerta giratoria: directora de la patronal de centros de datos en España."
-        },
         {
           "handle": "yayo2.bsky.social",
           "nombre": "Jorge Matías",
@@ -1459,118 +1456,128 @@
           "respuestas": 0,
           "engagement": 16,
           "ejemplo": "A primera vista: observaciones superficiales sobre las elecciones 29N, pero observaciones loquesomos.es/a-primera-vi..."
+        },
+        {
+          "handle": "humordificil.eurosky.social",
+          "nombre": "Humor Difícil",
+          "posts": 1,
+          "likes": 12,
+          "reposts": 3,
+          "respuestas": 0,
+          "engagement": 15,
+          "ejemplo": "Ojalá hubiese habido en el debate un bloque sobre la España vaciada para escuchar al fascio decir en voz alta que la culpa es de los inmigrantes."
         }
       ],
       "top": {
-        "texto": "Tras quedarse fuera del Ayuntamiento de Madrid con menos del 3% de los votos, Begoña Villacís ha estrenado puerta giratoria: directora de la patronal de centros de datos en España. Un lobby al servicio de Amazon y Micros",
-        "likes": 759,
-        "reposts": 440,
-        "respuestas": 59,
-        "engagement": 1258,
-        "autor": "fonsiloaizap.bsky.social",
-        "nombre": "Fonsi Loaiza",
-        "fecha": "2026-11-22T12:24:12.548Z"
+        "texto": "Vivo en un pueblo de la España vaciada,  en el hay una empresa con 20 empleados que cobran en sueldo minimo.  Aproximadamente la mitad de los empleados son inmigrantes,  nacidos en  sudamerica, muchos de los cuales estan",
+        "likes": 38,
+        "reposts": 12,
+        "respuestas": 8,
+        "engagement": 58,
+        "autor": "albper.bsky.social",
+        "nombre": "Alberto Pérez",
+        "fecha": "2026-11-30T20:50:34.621Z"
       }
     },
     "facha": {
       "consulta": "facha",
-      "posts": 87,
-      "likes": 175,
-      "reposts": 36,
-      "respuestas": 33,
-      "engagement": 244,
-      "engagement_medio": 2.8,
+      "posts": 83,
+      "likes": 308,
+      "reposts": 73,
+      "respuestas": 39,
+      "engagement": 420,
+      "engagement_medio": 5.1,
       "autores": [
         {
-          "handle": "senyorq.bsky.social",
-          "nombre": "🍁 Señor Musgo 🍁",
+          "handle": "slifante.bsky.social",
+          "nombre": "Quetzal",
           "posts": 1,
-          "likes": 24,
-          "reposts": 7,
-          "respuestas": 2,
-          "engagement": 33,
-          "ejemplo": "🎶¡¡¡AYUSO, FACHA PUTÍSIMA BORRACHA!!!🎶"
+          "likes": 82,
+          "reposts": 13,
+          "respuestas": 3,
+          "engagement": 98,
+          "ejemplo": "\"Israel Díaz Abuso\": Estúpido, sin gracia, feo de pronunciar, intenta ser ocurrente y da alipori.  \"Ayuso, Facha, Putísima Borracha\": Rima, da gusto de decir e insulta claramente a"
         },
         {
-          "handle": "pabloariste.bsky.social",
-          "nombre": "PABLO ARISTE",
+          "handle": "gonzalotorne.bsky.social",
+          "nombre": "Gonzalo Torné",
           "posts": 1,
-          "likes": 13,
-          "reposts": 9,
-          "respuestas": 2,
-          "engagement": 24,
-          "ejemplo": "Recordad, no le gusta que la llamen \"Ayuso, facha, frutísima borracha\"... NO SE LO DIGÁIS, REPITO, NO SE LO DIGÁIS."
+          "likes": 36,
+          "reposts": 6,
+          "respuestas": 1,
+          "engagement": 43,
+          "ejemplo": "Que tu abuelo facha fuese muy tierno y bueno contigo puedo o no ser relevante para ti (es tu problema), pero es irrelevante para el juicio moral y político de sus decisiones y de s"
         },
         {
-          "handle": "burusoilausarta.bsky.social",
-          "nombre": "BinterFanAccount",
+          "handle": "lurgabe.bsky.social",
+          "nombre": "Lur Gabe",
+          "posts": 1,
+          "likes": 18,
+          "reposts": 10,
+          "respuestas": 0,
+          "engagement": 28,
+          "ejemplo": "Cuando un facha te diga de que los musulmanes hacen no sé qué a los homosexuales, que es cierto, les ponéis esto que se hace en la cristiana España."
+        },
+        {
+          "handle": "senorcito.bsky.social",
+          "nombre": "Darío Gael  🇵🇸",
           "posts": 1,
           "likes": 20,
-          "reposts": 0,
-          "respuestas": 4,
-          "engagement": 24,
-          "ejemplo": "El enfermero... Pfff se viene nueva telenovela pero está vez sin que sea con un facha y además es un amor"
-        },
-        {
-          "handle": "perfectoasuncion.bsky.social",
-          "nombre": "Perfecto de la Asunción",
-          "posts": 2,
-          "likes": 6,
           "reposts": 4,
-          "respuestas": 2,
-          "engagement": 12,
-          "ejemplo": "Ayuso facha, putísssima borracha 🎶🎼🎵🎶🎼🎵 Ayuso facha, putísssima borracha🎵🎼🎶🎼🎵🎼🎶 Ayuso facha, putísssima borracha 🎵🎼🎶🎼🎵 Ayuso facha, putísssima borracha 🎵🎼🎶🎵"
+          "respuestas": 1,
+          "engagement": 25,
+          "ejemplo": "Soy hijo de una señora que repudió a su padre maltratador (y más bien facha) hasta el punto de cambiarse el orden de los apellidos teniendo que pasar un auténtico vía crucis para e"
         },
         {
-          "handle": "leon49.bsky.social",
-          "nombre": "Luis León",
-          "posts": 5,
-          "likes": 7,
-          "reposts": 3,
+          "handle": "elnapo.bsky.social",
+          "nombre": "El Napo-litólogo",
+          "posts": 1,
+          "likes": 16,
+          "reposts": 5,
           "respuestas": 0,
-          "engagement": 10,
-          "ejemplo": "Que encierren a los inventores del bulo. Han destrozado la vida de esta mujer. Y, por supuesto, al imbécil del juez Peinado, ese facha."
+          "engagement": 21,
+          "ejemplo": "Yo veo razonable pasar a cvchillo al puto facha \"moderao\" que me cruce pero esto va de que el mundo no sea el salvaje oeste y de respetar derechos fundamentales. Al final siempre s"
         },
         {
-          "handle": "cristinazdbrg.bsky.social",
-          "nombre": "La de los MiniGuiris y el eyeliner۞",
+          "handle": "misimags.bsky.social",
+          "nombre": "MISIMAGS",
           "posts": 1,
-          "likes": 7,
-          "reposts": 1,
+          "likes": 10,
+          "reposts": 4,
           "respuestas": 1,
-          "engagement": 9,
-          "ejemplo": "El hijo de Manolo: jaja los morosnozecuantos, amego zegarronoseq  Manolo: jaja  Dos Doritos después, también Manolo: el niño me ha salido facha pq la madre no le hace caso"
-        },
-        {
-          "handle": "wizardhugger29.bsky.social",
-          "nombre": "Gatite ordenadores",
-          "posts": 1,
-          "likes": 7,
-          "reposts": 1,
-          "respuestas": 1,
-          "engagement": 9,
-          "ejemplo": "Mi pareja: \"¿Por qué es bisexual?\" Os prometo que el arte facha me supera, es increíble. Echo de menos cuando no había IA."
+          "engagement": 15,
+          "ejemplo": "AYUSO FACHA \"FRUTISIMA\" BORRACHA  #AyusoFachaPutísimaBorracha"
         },
         {
           "handle": "anisalan1.bsky.social",
           "nombre": "@anisalan1 🌹",
           "posts": 1,
           "likes": 9,
-          "reposts": 0,
+          "reposts": 4,
           "respuestas": 0,
-          "engagement": 9,
-          "ejemplo": "Qué bueno! Y Ayuso facha putísima borracha sale tal cual, borracha."
+          "engagement": 13,
+          "ejemplo": "Ayuso facha, putísima borracha, sigue despreciando a la educación pública madrileña. Puede ser más mezquino y más vil ese gobierno? Para qué cojones sirve esa señora? Para viajar g"
+        },
+        {
+          "handle": "mrshipderiparia.bsky.social",
+          "nombre": "Emilio Rodriguez-Diaz / Mr. Ship",
+          "posts": 1,
+          "likes": 10,
+          "reposts": 0,
+          "respuestas": 2,
+          "engagement": 12,
+          "ejemplo": "Van a salirme úlceras d 2 en 2, como me aguante el: “a mamarla, FACHA!!”"
         }
       ],
       "top": {
-        "texto": "🎶¡¡¡AYUSO, FACHA PUTÍSIMA BORRACHA!!!🎶",
-        "likes": 24,
-        "reposts": 7,
-        "respuestas": 2,
-        "engagement": 33,
-        "autor": "senyorq.bsky.social",
-        "nombre": "🍁 Señor Musgo 🍁",
-        "fecha": "2026-12-08T17:04:54.244Z"
+        "texto": "\"Israel Díaz Abuso\": Estúpido, sin gracia, feo de pronunciar, intenta ser ocurrente y da alipori.  \"Ayuso, Facha, Putísima Borracha\": Rima, da gusto de decir e insulta claramente a la putísima borracha. Además fomenta la",
+        "likes": 82,
+        "reposts": 13,
+        "respuestas": 3,
+        "engagement": 98,
+        "autor": "slifante.bsky.social",
+        "nombre": "Quetzal",
+        "fecha": "2026-12-09T19:42:23.246Z"
       }
     }
   }
