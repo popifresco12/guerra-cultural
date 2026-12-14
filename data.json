@@ -1,39 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T08:02:12+01:00",
+    "generated_at": "2026-12-14T08:24:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al pacto de investidura PP Vox Feijoo Abascal tras elecciones generales 29N sondeos escaños campaña (desde 2026-12-10) -> spending-limit",
-      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE cloacas comision (desde 2026-12-10) -> spending-limit",
-      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-10) -> spending-limit",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-10) -> spending-limit"
+      "debate en X esta semana reacciones al pacto de investidura PP Vox Feijoo Abascal tras elecciones generales 29N sondeos escaños campaña (desde 2026-12-11)",
+      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE cloacas comision (desde 2026-12-11)",
+      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-11)",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-11)",
+      "debate en X esta semana Desokupa okupacion desalojo vecinos propietarios ocupas (desde 2026-12-11)",
+      "debate en X esta semana independentismo Cataluña procés Puigdemont presupuestos autodeterminación retorno (desde 2026-12-11)",
+      "debate en X esta semana memoria histórica ley nietos exhumación Franco concordia (desde 2026-12-11)",
+      "debate en X esta semana feminismo abolicionista prostitución Irene Montero ley solo sí es sí (desde 2026-12-11)",
+      "debate en X esta semana ideología woke corrección política cultura polémica (desde 2026-12-11)",
+      "polémica en X esta semana cultura de la cancelación linchamiento digital censura Lorca Valladolid Rosalía (desde 2026-12-11)",
+      "polémica en X esta semana ley trans autodeterminación menores bloqueadores protocolo Madrid (desde 2026-12-11)",
+      "debate en X esta semana despoblación España vaciada Teruel Existe incendios mundo rural (desde 2026-12-11)",
+      "tuiteros llamando fachas a PP Vox esta semana insulto político España pacto investidura (desde 2026-12-11)",
+      "publicaciones recientes y actividad de @profsecundario @dianitanoticias @Tagelca @elxokas (desde 2026-12-08)",
+      "publicaciones recientes y actividad de @TemplarExtre @geoestratego @13mescribano @VictorLapuente (desde 2026-12-08)",
+      "publicaciones recientes y actividad de @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost (desde 2026-12-08)",
+      "publicaciones recientes y actividad de @billkilgore_ @elmundotoday @littleragergirl @LaBugsBunnyIA (desde 2026-12-08)",
+      "tweets virales de @billkilgore_ @Tagelca @geoestratego @armesillaconde con enlaces y engagement likes retweets (desde 2026-12-10)"
     ],
-    "stale_topics": [
-      "acampada-sol",
-      "sanchismo",
-      "inmigracion",
-      "okupacion",
-      "independentismo",
-      "memoria",
-      "feminismo",
-      "woke",
-      "cultura-cancelacion",
-      "ley-trans",
-      "elecciones",
-      "espana-vaciada",
-      "facha"
-    ],
+    "stale_topics": [],
     "inactive_accounts": [
       "@dianitanoticias",
       "@VictorLapuente",
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-12T08:00:49+01:00",
+    "previous_generated_at": "2026-12-13T08:02:12+01:00",
     "previous_source": "cron 09f22b3f6f78",
-    "fallback": "full",
-    "blocked_streak_days": 6,
-    "notes": "Fallback total 13-12-2026: la primera tanda de 4 busquedas (elecciones, sanchismo, inmigracion, acampada-sol) devolvio spending-limit en las 4 llamadas identicas, confirmando credito xAI agotado en la cuenta (dia 6 del bloqueo; el ultimo run operativo fue el 07-12 con 13/13). Se reutilizan topics, news, trends, accounts y virals verbatim del commit anterior; stale_topics = los 13 ids canonicos. No se anade snapshot a history.json para no fabricar un punto en el grafico de evolucion. meta.inactive_accounts se mantiene EXACTAMENTE igual. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows. Recarga necesaria en https://grok.com/?_s=usage"
+    "blocked_streak_days": 0,
+    "notes": "Recuperación tras seis días de fallback total (08→13-12): la primera tanda de 4 búsquedas devolvió análisis completo y el run cerró 13/13 tópicos en fresco, 4 tandas de actividad y 1 búsqueda de virales (18 llamadas). Se añade snapshot a history.json, que no tenía punto desde el 07-12. @TemplarExtre queda sin verificar (el handle resuelve como @TemplarExtrem y no devuelve posts), no inactiva. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
   },
   "topics": [
     {
@@ -42,23 +41,23 @@
       "icon": "⛺",
       "tag": "🔥 Tendencia moderada",
       "tagClass": "tag-moderate",
-      "intensity": 68,
-      "momentum": 62,
+      "intensity": 66,
+      "momentum": 58,
       "momentumDir": "right",
-      "summary": "La acampada del Sindicato de Inquilinas, desmantelada a principios de noviembre, se ha convertido en el arma arrojadiza de la izquierda contra sí misma: media cuenta progresista pregunta «¿dónde están ahora?» tras la victoria de PP y Vox. El sindicato responde con casos concretos —la VPO de Natalia acosada por Desokupa— mientras la derecha lo acusa de haber destruido la oferta de alquiler y de blanquear okupas.",
-      "quote": "«¿Por dónde anda el Sindicato de Inquilinas? Sí, ese que organizó una acampada muy chula en Sol y que montó una Huelga General en plena precampaña electoral» — @Balentxegi, cientos de likes y reposts.",
+      "summary": "La acampada de Sol queda ya como referencia pasada («hace unas semanas»): el foco de la semana es la lona del Sindicato de Inquilinas sobre el cartel de Idealista junto al teatro de La Latina, con el eslogan cambiado a «Rentista, quiero techo, no necesito especulación». Idealista denuncia la acción y culpa a la regulación de la caída de oferta (-44% de anuncios desde 2018), y la polémica se cruza con el apoyo del Sindicat de Llogateres a Puigdemont, que abre una grieta interna en la izquierda.",
+      "quote": "«Desplegamos una lona sobre el anuncio de Idealista» — @InquilinatoMad, 11 dic, con vídeo y aplausos de vecinos.",
       "details": [
         [
           "Volumen en X",
-          "Alto, en retroceso tras el desmontaje"
+          "Medio-alto, pico el 11 dic con la lona"
         ],
         [
           "Sentimiento",
-          "Crítico desde la izquierda, hostil desde la derecha"
+          "Dividido: apoyo a la acción frente a crítica al «rentismo»"
         ],
         [
           "Impulsado por",
-          "Sindicato de Inquilinas, caso Natalia y reproches postelectorales"
+          "Sindicato de Inquilinas, Idealista y el Sindicat de Llogateres"
         ]
       ]
     },
@@ -68,15 +67,15 @@
       "icon": "👑",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 94,
-      "momentum": 90,
+      "intensity": 95,
+      "momentum": 91,
       "momentumDir": "right",
-      "summary": "El informe de la UCO sobre las «cloacas del PSOE» —unas 150 páginas y una veintena de episodios— domina la semana: Cerdán guardando capturas de conversaciones con «el one», mensajes borrados recuperados y Zapatero en el foco de Anticorrupción por las joyas. La defensa socialista se limita a hablar de informe «manipulado», indicios y lawfare, mientras X da por certificada la caída del sanchismo.",
-      "quote": "«La UCO destapa el nido de víboras en Ferraz: Cerdán contactó con Ábalos durante los cinco días de reflexión para frenar un golpe interno de Montero» — @natadevesa.",
+      "summary": "La UCO y el juez Pedraz marcan el ritmo: análisis de facturas, audios y reuniones de la trama de cloacas (Cerdán, Leire Díez, Pérez Dolset), aval judicial a la investigación y ultimátum al PSOE hasta el 21 de diciembre para entregar datos de abogados, con posible elevación al Supremo. En paralelo circula la conexión Zapatero-Boye-Leire a cambio del apoyo a la investidura de 2023, y la contra-narrativa de «Desmontando las cloacas» denuncia un intento de comprar grabaciones fuera del procedimiento. El relato dominante da por certificada la caída del sanchismo.",
+      "quote": "«Las cloacas de Ferraz»: Cerdán como pieza clave tras la carta de Sánchez y las diligencias contra Begoña, el eje de los hilos más compartidos de la semana (@eldebate_com, @CTajadura, @PCorazonAlado).",
       "details": [
         [
           "Volumen en X",
-          "Muy alto, sostenido toda la semana"
+          "Muy alto, alimentado a diario por la UCO"
         ],
         [
           "Sentimiento",
@@ -84,7 +83,7 @@
         ],
         [
           "Impulsado por",
-          "Informe UCO, Cerdán, Zapatero y la gestora del PSOE"
+          "Pedraz, Cerdán, Zapatero-Boye y la gestora del PSOE"
         ]
       ]
     },
@@ -94,23 +93,23 @@
       "icon": "🚧",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 92,
-      "momentum": 88,
+      "intensity": 93,
+      "momentum": 89,
       "momentumDir": "right",
-      "summary": "El Hierro se consolida como epicentro: se habla de ~17.000 llegadas en 2026 frente a 12.000 habitantes, con fines de semana de 17 cayucos y 1.261 personas. Canarias cierra noviembre con 15.000-16.000 entradas irregulares y traslados a la península, en un debate donde la crítica a la gestión saliente se mezcla con bulos desmentidos y con la exigencia de «remigración» del próximo Gobierno.",
-      "quote": "«Un cayuco de madera con 150 personas y un motor de 15 caballos no recorre 1.800 km: alguien los deja cerca» — @laliagorda, uno de los hilos virales de la semana.",
+      "summary": "Los datos mandan: 15.754 llegadas irregulares a Canarias en noviembre (+154% sobre octubre y +482% interanual, según Interior) y El Hierro descrito como «colapsado», con traslados masivos y críticas a que el Ejército haga de «taxi». En Ceuta, despliegue de la Policía Nacional en el campamento de Los Rosales y denuncias de pasaportes prestados en los ferris; el gasto en centros de menas (550.000 € a una ONG en Ceuta, 431.464 € en Canarias) alimenta el marco del «negocio de las ONG».",
+      "quote": "«15.754 llegadas irregulares a Canarias en noviembre: +154% respecto a octubre y +482% sobre el año anterior» — @comovaespana, con datos de Interior.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto, pico de llegadas a El Hierro"
+          "Alto y fragmentado entre Ceuta, Canarias y menas"
         ],
         [
           "Sentimiento",
-          "Crítico dominante, con minoría humanitaria"
+          "Crítico mayoritario, con bloque humanitario minoritario"
         ],
         [
           "Impulsado por",
-          "Llegadas a El Hierro y Canarias, traslados y bulo del muro en Ceuta"
+          "Cifras de Interior, El Hierro y el campamento de Los Rosales"
         ]
       ]
     },
@@ -118,25 +117,25 @@
       "id": "okupacion",
       "name": "Okupación",
       "icon": "🏠",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 76,
-      "momentum": 82,
+      "tag": "🔥 Tendencia alta",
+      "tagClass": "tag-hot",
+      "intensity": 80,
+      "momentum": 85,
       "momentumDir": "right",
-      "summary": "El giro político se traduce en vídeos de desalojos exprés celebrados como justicia y en listas de medidas que circulan con el hastag #OkuparEsRobar: desalojo en 24-48 horas, suministros a cargo del ocupante y sanciones a quienes promuevan okupaciones. Enfrente, el Sindicato de Inquilinas y Público denuncian el «acoso inmobiliario» de Desokupa contra inquilinos con contrato, y se matiza que la inquiokupación no se arregla con un desalojo exprés.",
-      "quote": "«Los propietarios españoles quieren recuperar sus casas tras años de desprotección» — @RaulAragonLoya, junto a un vídeo de desalojo con policía en la puerta.",
+      "summary": "El debate ya no es de casos sueltos sino de ley: HazteOir y cuentas de derecha presionan a Feijóo para aprobar en los primeros 100 días el desalojo exprés en 48 horas, y se discute la propuesta del PP de que las comunidades de vecinos puedan pedir directamente al juez el desalojo. Los abogados avisan de que «habrá que ver cómo se articula» y los afectados por inquiokupas piden que la norma les cubra también; Desokupa sigue como actor polémico y motivo de meme.",
+      "quote": "«Tu casa ya no es tuya si un okupa entra»: el argumento que domina los hilos de propietarios, frente a la crítica de que se criminaliza la pobreza (@delgad_za).",
       "details": [
         [
           "Volumen en X",
-          "Alto y al alza tras el 29-N"
+          "Alto, traccionado por la campaña de firmas"
         ],
         [
           "Sentimiento",
-          "Pro-desalojo mayoritario, con contracrítica activista"
+          "Pro-propietario dominante"
         ],
         [
           "Impulsado por",
-          "Vídeos de Desokupa, #OkuparEsRobar y el caso de la VPO de Natalia"
+          "Ley antiokupa de 48h, comunidades de vecinos y Desokupa"
         ]
       ]
     },
@@ -144,25 +143,25 @@
       "id": "independentismo",
       "name": "Independentismo / Procés",
       "icon": "🗺️",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 74,
-      "momentum": 56,
+      "tag": "🔥 Tendencia alta",
+      "tagClass": "tag-hot",
+      "intensity": 88,
+      "momentum": 60,
       "momentumDir": "right",
-      "summary": "Toda la conversación mira al 12-D: Puigdemont vuelve a Cataluña tras casi nueve años en Bélgica para «relligar el passat i el futur», con acto en el Parlament y ausencia anunciada de PSC, PP, Vox y Aliança Catalana. El independentismo llega débil —40-43% según el CEO, sin mayoría— y el debate es si el retorno relanza algo o solo certifica el declive, con Orriols recordando que el president legítimo es Illa.",
-      "quote": "«Vuelve sin pedir permiso ni perdón; los que pagaron son los otros» — resumen del reproche más repetido, frente al «president a l'exili» de @VilaWeb.",
+      "summary": "El regreso de Puigdemont tras nueve años de exilio, habilitado por la amnistía, es el tema de la semana: aterrizó el sábado 12, entró en el Parlament entre aplausos y «Els Segadors» y reivindicó el 1-O y la DUI como «actos democráticos», además de pedir reactivar la autodeterminación. El independentismo llega dividido y bajo mínimos (40-43% según el CEO) y su discurso se cruza con la negociación de presupuestos y el posible gobierno PP-Vox. La muerte de Pasqual Maragall aplazó parte de los actos.",
+      "quote": "«Un Estado que no puede legalmente fusilar a Puigdemont y compinches es un Estado débil» — @armesillaconde, 1.611 likes, 259 RTs y 161K views.",
       "details": [
         [
           "Volumen en X",
-          "Medio-alto, concentrado en el 12-D"
+          "Muy alto desde el 12 de diciembre"
         ],
         [
           "Sentimiento",
-          "Escéptico dominante, entusiasta en el núcleo juntista"
+          "Crítico mayoritario, con celebración soberanista"
         ],
         [
           "Impulsado por",
-          "Retorno de Puigdemont, Rull y el 40-43% del CEO"
+          "Retorno de Puigdemont y la amnistía del Supremo"
         ]
       ]
     },
@@ -172,23 +171,23 @@
       "icon": "📜",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 82,
-      "momentum": 88,
+      "intensity": 84,
+      "momentum": 89,
       "momentumDir": "right",
-      "summary": "PP y Vox confirman que derogarán la Ley de Memoria Democrática de 2022 y la sustituirán por una «Ley de Concordia» que deje la historia a los historiadores. La derecha lo celebra como fin de la ley «revanchista» y de los comisarios políticos; las asociaciones de víctimas avisan de que se frenarán exhumaciones e identificaciones en fosas, y se pregunta qué pasa con la Fundación Franco y con el ministerio.",
-      "quote": "«PP y VOX CONFIRMAN que derogarán la Ley de Memoria Democrática. Por cosas como esta, he votado a VOX» — @jmsclavero, uno de los posts más compartidos de la semana.",
+      "summary": "El plan de Feijóo de derogar la Ley de Memoria Democrática y sustituirla por una «Ley de Concordia» es el eje, con el ministro Ángel Víctor Torres como cuenta más difundida de la semana preguntando qué pasa con Cuelgamuros y con la identificación de restos. La izquierda habla de blanqueo e involución; la derecha, de ley «revanchista» que divide y de concordia para todas las víctimas. La Ley de Nietos aparece como daño colateral y la Fundación Franco sigue dirimiéndose en los tribunales.",
+      "quote": "«¿Cuelgamuros seguirá siendo un homenaje al totalitarismo?»: el hilo de @avtorresp del 11 de diciembre, uno de los más respondidos de la semana.",
       "details": [
         [
           "Volumen en X",
-          "Alto y en fuerte subida"
+          "Alto, empujado por el pacto PP-Vox"
         ],
         [
           "Sentimiento",
-          "Euforia en derecha, alarma en asociaciones de víctimas"
+          "Muy polarizado, con ventaja crítica"
         ],
         [
           "Impulsado por",
-          "Derogación confirmada, Ley de Concordia y fosas pendientes"
+          "Derogación de la ley, Cuelgamuros y la Ley de Nietos"
         ]
       ]
     },
@@ -196,25 +195,25 @@
       "id": "feminismo",
       "name": "Feminismo Radical",
       "icon": "⚡",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 66,
-      "momentum": 66,
+      "tag": "📌 Estable",
+      "tagClass": "tag-stable",
+      "intensity": 64,
+      "momentum": 64,
       "momentumDir": "right",
-      "summary": "La semana la marca el choque dentro del propio feminismo: las abolicionistas usan la debacle electoral para ajustar cuentas con Ada Colau e Irene Montero, acusándolas de considerar la prostitución un trabajo y de tapar el «borrado del sexo biológico». La ley del «solo sí es sí» sigue como arma arrojadiza —1.233 rebajas de pena y 126 excarcelaciones en las cifras que se repiten— entre quienes la defienden como avance de consentimiento y quienes la llaman fracaso.",
-      "quote": "«La prostitución ni es trabajo ni es libre; el feminismo que la defiende no es feminismo» — argumento repetido en los hilos abolicionistas de la semana.",
+      "summary": "El debate se centra en la ley del solo sí es sí y su lectura tras sentencias mediáticas como la de Dani Alves: el sector de Podemos defiende que «el problema nunca fue la ley, sino la interpretación de una justicia patriarcal», mientras las críticas repiten la cifra de más de 1.400 beneficiados por rebajas y excarcelaciones y recuerdan la reforma posterior del PSOE. El abolicionismo sobre prostitución aparece de forma doctrinal, como definición del «feminismo de verdad», sin choque masivo propio esta semana.",
+      "quote": "«Pusieron contadores y montaron una campaña feroz diciendo que la ley del solo sí es sí soltaba violadores. El problema nunca fue la ley, sino la interpretación de una justicia patriarcal» — @santiyana31 (~840 likes, 500+ RTs).",
       "details": [
         [
           "Volumen en X",
-          "Medio, sostenido por cuentas abolicionistas"
+          "Medio, sostenido por el caso Alves"
         ],
         [
           "Sentimiento",
-          "Crítico con el feminismo institucional"
+          "Polarizado con crítica mayoritaria"
         ],
         [
           "Impulsado por",
-          "Colau, Montero, ley del solo sí es sí y el modelo nórdico"
+          "Ley del solo sí es sí, Irene Montero y las rebajas de condena"
         ]
       ]
     },
@@ -224,23 +223,23 @@
       "icon": "🌿",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 86,
-      "momentum": 88,
+      "intensity": 82,
+      "momentum": 87,
       "momentumDir": "right",
-      "summary": "La negociación PP-Vox convierte la cultura en campo de batalla: circula con fuerza que Vox gestionará Cultura, Agricultura, Familia y Defensa más una vicepresidencia, y el resumen viral es «se acabaron las subvenciones al relato progresista». La derecha celebra el fin del wokismo en cine, educación y medios públicos y reivindica toros y patrimonio; la izquierda alerta de censura, pin parental y recortes en igualdad y LGTBI.",
-      "quote": "«Cultura: se acabaron las subvenciones al relato progresista. Agricultura: producto nacional. Familia: preferencia nacional. Defensa: fronteras. ¿Lo firmas? Yo sí» — @eldelaoposicion, +800 likes y decenas de miles de views.",
+      "summary": "Flujo anti-woke constante: el woke como «psyop» de élites que distrae de la vivienda y los salarios, su presencia en The Witcher, Doctor Who, Los Simpson o los Game Awards, y el caso del presidente Abelardo de la Espriella obligado a rectificar por llamarlo «cáncer». Se cuela el marco de Sánchez exportando wokismo con dinero español a República Dominicana. Las defensas abiertas del término son residuales: domina la crítica a la corrección política como censura selectiva.",
+      "quote": "«La izquierda woke lleva años hablando de problemas secundarios: se ha gastado más tiempo en lenguaje inclusivo, trans o LGTBQI que en la vivienda» — @conde_negro.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto, en pico desde el 29-N"
+          "Alto, con mezcla España-Latam"
         ],
         [
           "Sentimiento",
-          "Anti-woke dominante y celebratorio"
+          "Anti-woke dominante"
         ],
         [
           "Impulsado por",
-          "Reparto de ministerios PP-Vox, Cultura y tauromaquia"
+          "Cultura pop, rectificación de de la Espriella y Sánchez"
         ]
       ]
     },
@@ -248,25 +247,25 @@
       "id": "cultura-cancelacion",
       "name": "Cultura de la Cancelación",
       "icon": "🔇",
-      "tag": "📌 Estable",
-      "tagClass": "tag-stable",
-      "intensity": 54,
-      "momentum": 50,
+      "tag": "🔥 Tendencia moderada",
+      "tagClass": "tag-moderate",
+      "intensity": 72,
+      "momentum": 55,
       "momentumDir": "center",
-      "summary": "Semana sin boicot ni cancelación nueva: el debate se reactiva por un hilo sobre identidad andaluza que vuelve a poner a Rosalía en el centro —«una catalana haciendo flamenco para exportarlo como cultura española»— y por la pelea sobre quién puede reivindicar ferias, sevillanas y Semana Santa. Las críticas a Rosalía son las de siempre desde 2017; no hay campaña coordinada ni conciertos cancelados.",
-      "quote": "«Andalucía no tiene cultura, pero bien que mamáis Semana Santa, ferias y sevillanas y lo vendéis como cultura española» — hilo viral que reabrió el debate sobre Rosalía.",
+      "summary": "El caso de Valladolid es el más simétrico y caliente: un colegio concertado suspende el viaje de fin de curso a alumnos de Bachillerato por cantar el «Cara al Sol», con la derecha hablando de «censura roja» y la izquierda de dignidad antifascista. En paralelo, CCOO Castilla y León denuncia la cancelación de una obra sobre Lorca y el programa Horizonte reabre el debate sobre cómo murió el poeta. Rosalía queda en ruido de fandom por LUX, sin linchamiento masivo.",
+      "quote": "«Todo mi apoyo al colegio… Los fascistas de Falange se quejan» — @manelmarquez, más de 9.000 likes y 2.600 RTs.",
       "details": [
         [
           "Volumen en X",
-          "Medio-bajo, sin caso nuevo"
+          "Alto: pico por el caso de Valladolid"
         ],
         [
           "Sentimiento",
-          "Dividido entre identidad andaluza y defensa de Rosalía"
+          "Cruzado: cada bando grita censura"
         ],
         [
           "Impulsado por",
-          "Hilo sobre apropiación del flamenco y la marca España"
+          "Cara al Sol en Valladolid, Lorca en CyL y Horizonte"
         ]
       ]
     },
@@ -274,25 +273,25 @@
       "id": "ley-trans",
       "name": "Ley Trans",
       "icon": "⚧️",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 78,
-      "momentum": 86,
+      "tag": "🔥 Tendencia alta",
+      "tagClass": "tag-hot",
+      "intensity": 80,
+      "momentum": 87,
       "momentumDir": "right",
-      "summary": "Con el pacto PP-Vox en marcha, la autodeterminación registral queda a tiro: el PP habla de «modificar» y Vox de derogar, con la prohibición de bloqueadores y hormonas en menores como línea roja. HazteOir lo mete en sus exigencias del pacto y califica la ley de «corruptora de menores»; Plataforma Trans y activistas avisan de desprotección e inseguridad jurídica para infancias y adolescencias trans, y recuerdan que la ley ya prohíbe cirugías a menores.",
-      "quote": "«El primer punto de preocupación de Plataforma Trans son los niños: es una aberración que atenta contra la infancia y la salud pública» — @CristinaSegui, llamando a PP y Vox a actuar.",
+      "summary": "La negociación PP-Vox reabre el choque: HazteOir y cuentas conservadoras exigen incluir en el pacto la derogación de la ley trans y la prohibición de bloqueadores de pubertad, apoyándose en el informe Cass y en los giros de Suecia, Finlandia y Reino Unido. Los defensores recuerdan que la ley de 2023 regula el cambio registral y no obliga a ningún tratamiento médico, y señalan la paradoja de que la ley madrileña de 2016, con el PP, sí contemplaba atención sanitaria. Un vídeo de una doctora ofreciendo bloqueadores a una niña de 11 años es de lo más compartido.",
+      "quote": "«Momento perfecto para empezar bloqueadores»: el vídeo viral que reaviva el debate sobre menores y medicalización.",
       "details": [
         [
           "Volumen en X",
-          "Alto, ligado a la negociación de Gobierno"
+          "Alto y creciente con el pacto"
         ],
         [
           "Sentimiento",
-          "Crítico con la ley, con defensa activista minoritaria"
+          "Crítico mayoritario hacia la ley"
         ],
         [
           "Impulsado por",
-          "Pacto PP-Vox, menores y bloqueadores, HazteOir"
+          "HazteOir, informe Cass y la ley madrileña de 2016"
         ]
       ]
     },
@@ -302,23 +301,23 @@
       "icon": "🗳️",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 98,
-      "momentum": 76,
+      "intensity": 97,
+      "momentum": 78,
       "momentumDir": "right",
-      "summary": "El escrutinio del 29-N deja al PP en 132-134 escaños, al PSOE en 117 y a Vox en 52: PP+Vox suman mayoría absoluta y la investidura se negocia para enero. La semana la define el reparto de poder —Cultura, Agricultura, Familia y Defensa para Vox, con vicepresidencia— mientras la izquierda digiere la derrota entre sospechas de «pucherazo» por la afluencia a los mítines de Sánchez y un PSOE en manos de una gestora.",
-      "quote": "«Algo no cuadra: llenábamos los mítines y no salen los diputados» — la sospecha que la izquierda repite en X frente al «cambio de ciclo» de la derecha.",
+      "summary": "El pacto de investidura PP-Vox domina: mayoría absoluta (PP 132-134 + Vox 52), negociaciones aceleradas para cerrar el acuerdo programático antes de Navidad e ir a investidura a mediados de enero, con Vox exigiendo un «giro de 180 grados» en inmigración y entrada en el Consejo de Ministros. Hoy se reúnen Sánchez y Feijóo para el traspaso de poderes «sin crispación». La izquierda habla de «extrema derecha en el Gobierno por primera vez desde Franco» y la derecha presiona a Abascal para no regalar la Moncloa.",
+      "quote": "«España tendrá un Gobierno Fascista gracias a Vox y la inoperancia de un PP cobarde» — @PanamaSuiza, el marco de la oposición en X.",
       "details": [
         [
           "Volumen en X",
-          "Máximo del ciclo, sin bajar tras el escrutinio"
+          "Máximo del ciclo: negociación diaria"
         ],
         [
           "Sentimiento",
-          "Euforia en derecha, duelo y sospechas en izquierda"
+          "Derecha eufórica, izquierda en alerta"
         ],
         [
           "Impulsado por",
-          "Reparto de ministerios, investidura de enero y gestora del PSOE"
+          "Pacto PP-Vox, traspaso de poderes y sondeos"
         ]
       ]
     },
@@ -328,23 +327,23 @@
       "icon": "🏘️",
       "tag": "📌 Estable",
       "tagClass": "tag-stable",
-      "intensity": 60,
-      "momentum": 52,
+      "intensity": 58,
+      "momentum": 54,
       "momentumDir": "center",
-      "summary": "La Revuelta de la España Vaciada exige un Pacto de Estado contra la despoblación a la nueva legislatura, mientras Teruel Existe presenta 248 enmiendas a los presupuestos de PP-Vox en Aragón —unos 130 millones— y denuncia que Madrid-Teruel sigue sin conexión ferroviaria directa. Los incendios de Huelva y la caída de explotaciones agrarias —más de 110.000 en tres años— se leen ya como causa y síntoma del abandono.",
-      "quote": "«El mundo rural no se muere: lo estamos dejando morir» — @oscar_GimenoG, con el dato de que el 80,2% de los municipios pierde población.",
+      "summary": "Teruel Existe centra el debate en el clúster eólico del Maestrazgo (~120 aerogeneradores): denuncia prisa de la DGA y de alcaldes por evitar que caduque la DIA el 23 de diciembre pese a los recursos, habla de «fraude de ley» y ha acudido a la Fiscalía. A eso se suma la financiación municipal rural vetada en el Congreso y el hilo clásico abandono rural-incendios, con pastoreo y renaturalización como antídoto. Sin pico viral masivo: conversación sostenida en nichos aragoneses y ruralistas.",
+      "quote": "«Los alcaldes actúan como comerciales de Forestalia y CIP» — @TeruelExiste_, sobre el clúster del Maestrazgo.",
       "details": [
         [
           "Volumen en X",
-          "Medio, estable"
+          "Medio-bajo, nicho aragonés y ruralista"
         ],
         [
           "Sentimiento",
-          "Reivindicativo, transversal"
+          "Denuncia y defensa del territorio"
         ],
         [
           "Impulsado por",
-          "Pacto de Estado, enmiendas de Teruel Existe e incendios"
+          "Clúster del Maestrazgo, DIA del 23-D y despoblación"
         ]
       ]
     },
@@ -354,127 +353,127 @@
       "icon": "🗣️",
       "tag": "🔥 Tendencia moderada",
       "tagClass": "tag-moderate",
-      "intensity": 74,
-      "momentum": 58,
+      "intensity": 76,
+      "momentum": 57,
       "momentumDir": "right",
-      "summary": "Tras el 29-N el insulto se convierte en moneda de cambio: la izquierda mantiene el «facha» contra votantes de PP y Vox —«habéis votado de la mano de esta peña»— y la derecha responde con la «política del insulto», las fases del duelo y el «hay 14 millones de fachas». Aparecen casos cotidianos, como niños llamados fachos en clase por el voto de sus padres, y exvotantes de izquierda hartos de la etiqueta fácil.",
-      "quote": "«Llamáis facha a cualquiera que no cumple vuestra ideología al 100%; hoy es casi una medalla» — @Reich_atm, en el hilo que resume la respuesta de la derecha.",
+      "summary": "El insulto político vuelve a ser el marco de la investidura: desde cuentas de izquierda se llama «fachas» y «fascistas» a PP y Vox por pactar («se está sentando con los fascistas de Vox a negociar el gobierno del país»), con posts de bajo engagement pero constantes. El patrón es simétrico al «rojo/separatista/etarra» de la derecha y el volumen sube con cada paso de la negociación. El insulto ya no nace de un caso de violencia concreto sino del propio pacto.",
+      "quote": "«El PP se sienta a pactar con quien sea necesario… con los fascistas de Vox a negociar el gobierno del país» — @matusaln.",
       "details": [
         [
           "Volumen en X",
-          "Alto, en pico postelectoral"
+          "Alto por la investidura"
         ],
         [
           "Sentimiento",
-          "Muy polarizado, con la derecha a la ofensiva"
+          "Insulto cruzado y eco-cámaras"
         ],
         [
           "Impulsado por",
-          "Resultado del 29-N, «14 millones de fachas» y casos en aulas"
+          "Pacto PP-Vox y traspaso de poderes"
         ]
       ]
     }
   ],
   "news": [
     {
-      "title": "El informe de la UCO sitúa a Cerdán en el centro de las «cloacas» y apunta a Sánchez",
-      "date": "5 dic 2026",
-      "summary": "Un documento de unas 150 páginas reconstruye una veintena de episodios de la trama de Ferraz: contactos cifrados, mensajes borrados recuperados y capturas que Cerdán guardó días antes del estallido. La oposición habla de «organización criminal» y el PSOE de informe «manipulado» y lawfare.",
-      "source": "X / @labanderaes, @eltorotv",
-      "tags": [
-        "Sanchismo",
-        "UCO"
-      ]
-    },
-    {
-      "title": "PP y Vox confirman la derogación de la Ley de Memoria Democrática y una «Ley de Concordia»",
-      "date": "6 dic 2026",
-      "summary": "Ambos partidos reafirman como prioridad sustituir la ley de 2022 por una norma de reconciliación que «deje la historia a los historiadores». Las asociaciones de víctimas temen que se frenen exhumaciones e identificaciones y que desaparezca el ministerio.",
-      "source": "X / @jmsclavero, @AVFrenteLevante",
-      "tags": [
-        "Memoria Histórica",
-        "PP-Vox"
-      ]
-    },
-    {
-      "title": "El Hierro supera las 17.000 llegadas en 2026, más que su población de 12.000 habitantes",
-      "date": "6 dic 2026",
-      "summary": "La isla encadena fines de semana de 17 cayucos y más de 1.200 personas, con traslados a la península y un hospital de campaña. Canarias cierra noviembre con 15.000-16.000 entradas irregulares, récord del año.",
-      "source": "X / @contrastado, @LicenciadoVdd",
-      "tags": [
-        "Inmigración",
-        "El Hierro"
-      ]
-    },
-    {
-      "title": "Feijóo ofrece a Vox Cultura, Agricultura, Familia y Defensa más una vicepresidencia",
-      "date": "5 dic 2026",
-      "summary": "El reparto que circula en X convierte la negociación en un pulso cultural: «se acabaron las subvenciones al relato progresista» es el resumen viral. La izquierda lo lee como censura y regresión en igualdad y LGTBI.",
-      "source": "X / @eldelaoposicion, @tumandotv",
+      "title": "Sánchez y Feijóo se reúnen para el traspaso de poderes mientras PP y Vox negocian la investidura",
+      "date": "14 dic 2026",
+      "summary": "Los equipos técnicos de Moncloa y Génova se ven «sin crispación» en plena negociación del acuerdo programático entre PP y Vox, con Vox exigiendo inmigración y entrada en el Consejo de Ministros. Feijóo quiere cerrar antes de Navidad e investir a mediados de enero.",
+      "source": "X / @Fgarea, @UHN_Plus",
       "tags": [
         "Elecciones",
-        "Wokismo"
+        "Investidura"
       ]
     },
     {
-      "title": "Puigdemont vuelve a Cataluña tras nueve años: acto en el Parlament el 12 de diciembre",
-      "date": "6 dic 2026",
-      "summary": "Junts y ERC arropan el retorno, con PSC, PP, Vox y Aliança Catalana anunciando que no asistirán. El independentismo llega al acto con el 40-43% del CEO y sin mayoría, y el debate es si el regreso relanza el procés o certifica su declive.",
-      "source": "X / @VilaWeb, @JuntsParlament",
+      "title": "Puigdemont vuelve a Cataluña amparado por la amnistía y reivindica el 1-O en el Parlament",
+      "date": "12 dic 2026",
+      "summary": "Tras nueve años de exilio, el expresidente entra en el Parlament entre aplausos y «Els Segadors», defiende la legitimidad del referéndum y de la DUI y pide reactivar la autodeterminación. El independentismo llega dividido y bajo mínimos según el CEO.",
+      "source": "X / @eldiarioes, @nmasunivision",
       "tags": [
         "Independentismo",
-        "Puigdemont"
+        "Amnistía"
+      ]
+    },
+    {
+      "title": "El Sindicato de Inquilinas cubre con una lona el cartel de Idealista en La Latina",
+      "date": "11 dic 2026",
+      "summary": "Activistas del sindicato y Acciones en Altura sustituyen el eslogan del anuncio por «Rentista, quiero techo, no necesito especulación». Idealista denuncia la acción y atribuye a la regulación una caída del 44% de la oferta de anuncios desde 2018.",
+      "source": "X / @InquilinatoMad, @eldiarioes",
+      "tags": [
+        "Vivienda",
+        "Acampada de Sol"
+      ]
+    },
+    {
+      "title": "Canarias registra 15.754 llegadas irregulares en noviembre (+154%) y El Hierro se declara colapsado",
+      "date": "12 dic 2026",
+      "summary": "Los datos de Interior multiplican por 2,5 las llegadas de octubre y por casi seis las del año anterior. En Ceuta, la Policía Nacional interviene en el campamento de Los Rosales y el gasto en centros de menas dispara la polémica sobre las ONG.",
+      "source": "X / @comovaespana, @CanarioToday",
+      "tags": [
+        "Inmigración",
+        "Canarias"
+      ]
+    },
+    {
+      "title": "Un colegio de Valladolid suspende el viaje de fin de curso a alumnos por cantar el «Cara al Sol»",
+      "date": "12 dic 2026",
+      "summary": "El castigo a varios alumnos de Bachillerato de un centro concertado abre el debate sobre censura y doble rasero: la derecha habla de «censura roja» y la izquierda defiende la dignidad antifascista del colegio. Es el caso de cancelación más simétrico de la semana.",
+      "source": "X / El Debate, Público",
+      "tags": [
+        "Cultura de la Cancelación",
+        "Falange"
       ]
     }
   ],
   "trends": [
     {
-      "name": "Memoria histórica / derogación",
-      "change": "up",
-      "pct": "+15%",
-      "detail": "PP y Vox confirman la Ley de Concordia y las asociaciones de víctimas responden."
-    },
-    {
-      "name": "Sanchismo / informe UCO",
+      "name": "Elecciones / pacto PP-Vox",
       "change": "up",
       "pct": "+12%",
-      "detail": "Cerdán, «el one» y Zapatero centran los hilos más compartidos."
+      "detail": "Negociación diaria del acuerdo de investidura y reunión Sánchez-Feijóo para el traspaso."
     },
     {
-      "name": "Wokismo / Ministerio de Cultura",
+      "name": "Independentismo / retorno Puigdemont",
       "change": "up",
-      "pct": "+11%",
-      "detail": "El reparto PP-Vox coloca Cultura en el centro del choque cultural."
+      "pct": "+35%",
+      "detail": "Vuelta a Cataluña amparado por la amnistía y discurso en el Parlament el 12-D."
     },
     {
-      "name": "Elecciones / investidura",
+      "name": "Cultura de la cancelación / Valladolid",
+      "change": "up",
+      "pct": "+40%",
+      "detail": "El castigo por cantar el «Cara al Sol» dispara el volumen desde ambos bandos."
+    },
+    {
+      "name": "Sanchismo / UCO Cerdán",
+      "change": "stable",
+      "pct": "+2%",
+      "detail": "Pedraz avala la investigación y da ultimátum al PSOE hasta el 21-D."
+    },
+    {
+      "name": "Inmigración / Canarias y El Hierro",
+      "change": "stable",
+      "pct": "+3%",
+      "detail": "Cifra récord de noviembre y operativos en Ceuta, sin pico nuevo de engagement."
+    },
+    {
+      "name": "Okupación / ley antiokupa 48h",
       "change": "up",
       "pct": "+9%",
-      "detail": "Del escrutinio al reparto de carteras y a la investidura de enero."
+      "detail": "HazteOir y el PP elevan la presión con la propuesta para comunidades de vecinos."
     },
     {
-      "name": "Independentismo / vuelta de Puigdemont",
-      "change": "up",
-      "pct": "+8%",
-      "detail": "El 12-D concentra el debate catalán de la semana."
-    },
-    {
-      "name": "Inmigración / El Hierro",
-      "change": "up",
-      "pct": "+5%",
-      "detail": "17.000 llegadas frente a 12.000 habitantes y traslados a la península."
-    },
-    {
-      "name": "Acampada de Sol / Inquilinas",
+      "name": "Wokismo / ideología woke",
       "change": "down",
-      "pct": "-6%",
-      "detail": "Desmontada la acampada, el foco pasa al reproche por su silencio."
+      "pct": "-8%",
+      "detail": "Sin caso español nuevo: el flujo se sostiene con cultura pop y Latam."
     },
     {
-      "name": "Facha / insulto político",
-      "change": "stable",
-      "pct": "0%",
-      "detail": "El pico del 29-N se aplana; sigue el intercambio diario de etiquetas."
+      "name": "España Vaciada / Maestrazgo",
+      "change": "down",
+      "pct": "-5%",
+      "detail": "Conversación de nicho aragonés sin pico viral tras la denuncia de Teruel Existe."
     }
   ],
   "accounts": [
@@ -483,162 +482,162 @@
       "name": "Profe de historia",
       "category": "Muy derecha",
       "color": "#003399",
-      "desc": "Doctor en Historia y profesor (~61,6K seguidores). Activo 29-30 nov: «Hemos esquivado una bala» (1,5K likes) y «Ganador.» (670 likes). Sin verificación fresca esta semana: la búsqueda de actividad devolvió solo la introducción."
+      "desc": "Doctor en Historia y profesor (~62K seguidores). Activo el 14 dic con un post personal sobre su perro (~155 likes, 2,4K views) y respuestas sobre educación; menos política dura esta semana."
     },
     {
       "handle": "@dianitanoticias",
       "name": "Dianita",
       "category": "Muy derecha",
       "color": "#003399",
-      "desc": "Cuenta de actualidad y soberanía (~16,7K seguidores). Marcada como INACTIVA: sin publicaciones detectables en la ventana 4-7 dic. Se mantiene en el directorio y en meta.inactive_accounts."
+      "desc": "Cuenta de actualidad y soberanía (~16,6K seguidores). Marcada como INACTIVA: sin publicaciones detectables en la ventana 8-14 dic. Se mantiene en el directorio y en meta.inactive_accounts."
     },
     {
       "handle": "@Tagelca",
       "name": "Tage",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Humor negro y actualidad (~68K seguidores). Muy activa en la resaca electoral: quote sobre Bertrand Ndongo («será deportado en business», 6,3K likes) y vídeos sobre Lamine Yamal. Sin verificación fresca esta semana: búsqueda truncada."
+      "desc": "Humor y actualidad (~68K seguidores). Semana de alto engagement: quote a Messi (3.741 likes, 181K views), a Pedro Pascal (343 likes, 17K views) y «hay que echar de España a estos dos energúmenos» por el vídeo de Vinicius y Mbappé (2.970 likes)."
     },
     {
       "handle": "@elxokas",
       "name": "ElXokas",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Streamer (~1,53M seguidores). Protagonista del 29-N con el post a Irene Montero («a mamar, y tú calladita»): 118,9K likes, 17,9K RTs y 1,9M de views. Sin verificación fresca esta semana (búsqueda truncada), pero sin señales de inactividad."
+      "desc": "Streamer (~1,55M seguidores). Actividad reciente basada en RTs (crítica feminista y elogios propios, 8 dic), pocos originales: sigue más pendiente del directo que de X."
     },
     {
       "handle": "@TemplarExtre",
       "name": "Templar Extremeño",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Cuenta conservadora-cristiana (~1,3K seguidores). Celebraba la «victoria aplastante» tras «8 putos años de lucha». Esta semana la búsqueda vuelve a resolver el handle como @TemplarExtrem y no devuelve posts: sin verificar, no se marca inactiva."
+      "desc": "Cuenta conservadora-cristiana (~1,3K seguidores). La búsqueda vuelve a resolver el handle como @TemplarExtrem y no devuelve posts: sin verificar esta semana, no se marca inactiva."
     },
     {
       "handle": "@geoestratego",
       "name": "Pedro Baños",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Analista de geopolítica (~455K seguidores). Su post de la semana, en apoyo de Rubén Gisbert por su labor en la DANA: 924 likes, 237 RTs y 45,3K views. El resto, RTs de actualidad y entrevistas."
+      "desc": "Analista de geopolítica (~455K seguidores). Activo el 9 dic anunciando la presentación del libro de Margarita Torres en San Isidoro (218 likes, 55 RTs, 14K views); el resto, RTs del acto y de pronósticos electorales."
     },
     {
       "handle": "@13mescribano",
       "name": "Luis Escribano",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Crítica sistémica a la partidocracia (~8K seguidores). Semana monotemática contra el 48º aniversario de la Constitución: «una celebración inmerecida» (26 likes, 17 RTs) y decenas de repeticiones sobre corrupción sistémica."
+      "desc": "Crítica sistémica a la partidocracia (~8K seguidores). Muy combativo en replies: listas cerradas, corrupción desde 1978 y debates sobre la II República; engagement bajo-moderado (10-25 likes)."
     },
     {
       "handle": "@VictorLapuente",
       "name": "Víctor Lapuente",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Politólogo (~21K seguidores), Banco de España. Marcado como INACTIVO: sin publicaciones ni RTs detectables en la ventana 4-7 dic. Se mantiene en el directorio y en meta.inactive_accounts."
+      "desc": "Politólogo (~21K seguidores), Banco de España. Marcado como INACTIVO: sin publicaciones ni RTs detectables en la ventana 8-14 dic. Se mantiene en meta.inactive_accounts."
     },
     {
       "handle": "@EstefMolina_",
       "name": "Estefanía Molina",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Politóloga y columnista (~64,8K seguidores). Su hilo sobre el déficit contributivo de las pensiones es de los más virales de la semana: 1.055 likes, 371 RTs y 29,2K views."
+      "desc": "Politóloga y columnista (~65K seguidores). Activa el 14 dic con el templo de los Darumas (Katsuoji) y RTs sobre Pasqual Maragall, Santa Lucía y empleo; semana más cultural que política."
     },
     {
       "handle": "@nicolasdepedro",
       "name": "Nicolás de Pedro",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Analista de geopolítica (~15K seguidores, IStatecraft). Casi todo RTs: espías marroquíes en Ceuta, Ucrania, Moldavia y Bukele; un original sobre Mike Waltz y Rusia (20 likes)."
+      "desc": "Analista de geopolítica (~15K seguidores, IStatecraft). Casi todo RTs: sabotaje ferroviario Alemania-Países Bajos, artillería y drones, turistas rusos en Schengen; un original sobre Modi y el ataque de 2001."
     },
     {
       "handle": "@armesillaconde",
       "name": "Santiago Armesilla",
       "category": "Izquierda",
       "color": "#e84700",
-      "desc": "Rector y divulgador (~130K seguidores). Semana de altísimo engagement: «se está instaurando en España un Vox State Of Mind» (1.695 likes, 145K views) y su tesis de que el antisionismo será masivo tras EEUU (494 likes)."
+      "desc": "Rector y divulgador (~130K seguidores). Semana de gran engagement: «Un Estado que no puede legalmente fusilar a Puigdemont es un Estado débil» (1.611 likes, 161K views) y «deportación inmediata» por el vídeo Vinicius-Mbappé (2.813 likes, 441 RTs)."
     },
     {
       "handle": "@Anujbost",
       "name": "Anuj",
       "category": "Izquierda",
       "color": "#e84700",
-      "desc": "Análisis político en directo (~84K seguidores). Directos sobre la negociación PP-Vox, corrupción del PP y política internacional; los anuncios rondan 6-11K views y 58 likes."
+      "desc": "Análisis político en directo (~84K seguidores). Directos del 12-13 dic sobre la negociación PP-Vox, el regreso de Puigdemont y el consumo energético de los centros de datos en Aragón."
     },
     {
       "handle": "@billkilgore_",
       "name": "Kilgore de Lezo",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Humor y sátira política (~285K seguidores). Su post de la semana es la reply a Petro: «que dice este borracho» (498 likes, 15,9K views)."
+      "desc": "Humor y fútbol (~287K seguidores). Su post más viral de la semana es la reply a Puigdemont: «venga a Linea de Cal, Carles» (5.568 likes, 93 RTs, 73K views)."
     },
     {
       "handle": "@elmundotoday",
       "name": "El Mundo Today",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Medio satírico (~1,4M seguidores). Marcado como INACTIVO: sin publicaciones recientes recuperables en la ventana 4-7 dic. Se mantiene en meta.inactive_accounts."
+      "desc": "Medio satírico (~1,42M seguidores). Marcado como INACTIVO: la búsqueda de posts no devuelve resultados en la ventana 8-14 dic. Se mantiene en meta.inactive_accounts."
     },
     {
       "handle": "@littleragergirl",
       "name": "Abby",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Cuenta pequeña de streamer (~108 seguidores en el handle exacto). Marcada como INACTIVA: sin actividad detectada en 4-7 dic. Se mantiene en meta.inactive_accounts."
+      "desc": "Cuenta pequeña de streamer (~174 seguidores en el handle exacto). Marcada como INACTIVA: sin actividad detectada en 8-14 dic. Se mantiene en meta.inactive_accounts."
     },
     {
       "handle": "@LaBugsBunnyIA",
       "name": "Fábrica de Memes",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Fábrica de memes (~40K seguidores). Activa a diario pero casi todo política argentina y fútbol (peronismo, Boca, Patagonia); originales de 16-43 likes y RTs de cuentas grandes."
+      "desc": "Fábrica de memes (~40K seguidores). Activa a diario pero volcada en política argentina y fútbol: memes anti-Kicillof y RTs de denuncias electorales (originales de 84-223 likes)."
     }
   ],
   "virals": [
     {
-      "author": "@EstefMolina_",
-      "date": "6 dic 2026",
-      "text": "«De repente, descubrimos que las pensiones ya no solo se pagan con cotizaciones: hay que añadir cada año más de 60.000 millones de los Presupuestos, dinero que sale de emitir deuda y de que haya menos para infraestructuras, vivienda o sanidad. Se llama coste de oportunidad. Se llama déficit contributivo.»",
-      "engagement": "1.055 likes · 371 RTs · 29,2K views",
-      "topic": "Elecciones",
-      "link": "https://x.com/EstefMolina_/status/2129718319402156476"
+      "author": "@billkilgore_",
+      "date": "12 dic 2026",
+      "text": "«venga a Linea de Cal, Carles»",
+      "engagement": "5.568 likes · 93 RTs · 73K views",
+      "topic": "Independentismo / Procés",
+      "link": "https://x.com/billkilgore_/status/2131687722368581939"
     },
     {
-      "author": "@geoestratego",
-      "date": "5 dic 2026",
-      "text": "«Durante la catástrofe de la DANA, si alguien se entregó por completo para ayudar a los perjudicados fue Rubén Gisbert. Puso dinero de su bolsillo y ha asistido a las víctimas en el proceso judicial. A pesar de ello sigue siendo víctima de un ataque personal para desprestigiarle. Tiene todo mi apoyo.»",
-      "engagement": "924 likes · 237 RTs · 45,3K views",
-      "topic": "Facha / Insulto Político",
-      "link": "https://x.com/geoestratego/status/2129189221663424632"
+      "author": "@Tagelca",
+      "date": "10 dic 2026",
+      "text": "«Hay que echar de España urgentemente a estos dos energúmenos» (quote al vídeo de Vinicius y Mbappé con bandera de Marruecos)",
+      "engagement": "2.970 likes · 175 RTs · 49K views",
+      "topic": "Inmigración",
+      "link": "https://x.com/Tagelca/status/2130950109122924748"
     },
     {
       "author": "@armesillaconde",
-      "date": "6 dic 2026",
-      "text": "«Se está instaurando en España un “Vox State Of Mind”. Podemos jamás logró algo así con sus ideas.»",
-      "engagement": "1.695 likes · 139 RTs · 145K views",
-      "topic": "Wokismo / Ideología Woke",
-      "link": "https://x.com/armesillaconde/status/2129543900985475158"
+      "date": "10 dic 2026",
+      "text": "«Deportación inmediata de estos tres (incluyo a Ester Expósito, por ser la ideóloga detrás de Mbappe).»",
+      "engagement": "2.813 likes · 441 RTs · 98K views",
+      "topic": "Inmigración",
+      "link": "https://x.com/armesillaconde/status/2130955526682870186"
     },
     {
-      "author": "@jmsclavero",
-      "date": "6 dic 2026",
-      "text": "«PP y VOX CONFIRMAN que derogarán la Ley de Memoria Democrática. Por cosas como esta, he votado a VOX.»",
-      "engagement": "Miles de likes y cientos de RTs",
-      "topic": "Memoria Histórica",
-      "link": "https://x.com/jmsclavero/status/2129115067215974910"
+      "author": "@armesillaconde",
+      "date": "12 dic 2026",
+      "text": "«Un Estado que no puede legalmente fusilar a Puigdemont y compinches es un Estado débil.»",
+      "engagement": "1.611 likes · 259 RTs · 161K views",
+      "topic": "Independentismo / Procés",
+      "link": "https://x.com/armesillaconde/status/2131707771120705762"
     },
     {
-      "author": "@eldelaoposicion",
-      "date": "5 dic 2026",
-      "text": "«Cultura: se acabaron las subvenciones al relato progresista. Agricultura: producto nacional. Familia: preferencia nacional. Defensa: fronteras. ¿Lo firmas? Yo sí.»",
-      "engagement": "+800 likes · decenas de miles de views",
-      "topic": "Wokismo / Ideología Woke",
-      "link": "https://x.com/eldelaoposicion/status/2129172548021587974"
+      "author": "@Tagelca",
+      "date": "12 dic 2026",
+      "text": "«Jonathan Viera volviendo por 1363782 vez a Las Palmas» (quote al vídeo del regreso de Puigdemont)",
+      "engagement": "1.603 likes · 61 RTs · 23K views",
+      "topic": "Independentismo / Procés",
+      "link": "https://x.com/Tagelca/status/2131755150486163727"
     },
     {
-      "author": "@billkilgore_",
-      "date": "6 dic 2026",
-      "text": "«que dice este borracho»",
-      "engagement": "498 likes · 15,9K views",
-      "topic": "Facha / Insulto Político",
-      "link": "https://x.com/billkilgore_/status/2129672464980484529"
+      "author": "@manelmarquez",
+      "date": "12 dic 2026",
+      "text": "«Todo mi apoyo al colegio… Los fascistas de Falange se quejan» (sobre el castigo por el «Cara al Sol» en Valladolid)",
+      "engagement": "+9.000 likes · 2.600 RTs",
+      "topic": "Cultura de la Cancelación",
+      "link": "https://x.com/manelmarquez/status/2132117294851461349"
     }
   ]
 }
