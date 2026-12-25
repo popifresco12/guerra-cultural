@@ -1,38 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T08:15:00+01:00",
+    "generated_at": "2026-12-25T08:00:55+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al pacto de investidura PP Vox Feijoo Abascal elecciones generales 29N sondeos escaños campaña (desde 2026-12-18)",
-      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE cloacas comision (desde 2026-12-18)",
-      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-18)",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-18)",
-      "debate en X esta semana Desokupa okupacion desalojo vecinos propietarios (desde 2026-12-18)",
-      "debate en X esta semana independentismo Cataluña proces Puigdemont presupuestos autodeterminacion (desde 2026-12-18)",
-      "debate en X esta semana memoria historica ley nietos exhumacion Franco concordia (desde 2026-12-18)",
-      "debate en X esta semana feminismo abolicionista prostitucion Irene Montero ley solo si es si (desde 2026-12-18)",
-      "debate en X esta semana ideologia woke correccion politica cultura polemica (desde 2026-12-18)",
-      "debate en X esta semana cultura de la cancelacion linchamiento digital censura Lorca Valladolid (desde 2026-12-18) [TRUNCADO]",
-      "debate en X esta semana ley trans autodeterminacion menores bloqueadores protocolo Madrid (desde 2026-12-18)",
-      "debate en X esta semana despoblacion España vaciada Teruel Existe incendios mundo rural (desde 2026-12-18)",
-      "polémica en X esta semana cancelación obra teatro Lorca Valladolid Rebeca Arroyo Fundación Siglo dimisión censura PP Vox (desde 2026-12-18)",
-      "tuiteros llamando fachas a PP Vox esta semana insulto político España campaña pacto investidura (desde 2026-12-18)",
-      "publicaciones recientes y actividad de @profsecundario @dianitanoticias @Tagelca @elxokas esta semana (desde 2026-12-15)",
-      "publicaciones recientes y actividad de @TemplarExtre @geoestratego @13mescribano @VictorLapuente esta semana (desde 2026-12-15)",
-      "publicaciones recientes y actividad de @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost esta semana (desde 2026-12-15)",
-      "publicaciones recientes y actividad de @billkilgore_ @elmundotoday @littleragergirl @LaBugsBunnyIA esta semana (desde 2026-12-15)",
-      "cuenta @TemplarExtre Templario Extremadura publicaciones recientes diciembre 2026 (desde 2026-12-15)",
-      "tweets virales de @profsecundario @Tagelca @armesillaconde @Anujbost @billkilgore_ @13mescribano con enlaces y engagement esta semana (desde 2026-12-15)"
+      "debate en X esta semana reacciones al pacto de investidura PP Vox Feijoo Abascal elecciones generales 29N sondeos escaños campaña (desde 2026-12-22) [spending-limit]",
+      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE cloacas comision (desde 2026-12-22) [spending-limit]",
+      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-22) [spending-limit]",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-22) [spending-limit]"
     ],
-    "stale_topics": [],
+    "stale_topics": [
+      "acampada-sol",
+      "sanchismo",
+      "inmigracion",
+      "okupacion",
+      "independentismo",
+      "memoria",
+      "feminismo",
+      "woke",
+      "cultura-cancelacion",
+      "ley-trans",
+      "elecciones",
+      "espana-vaciada",
+      "facha"
+    ],
     "inactive_accounts": [
       "@dianitanoticias",
       "@VictorLapuente",
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-20T08:05:00+01:00",
-    "notes": "Recuperación tras 5 días de bloqueo por crédito xAI (fallbacks completos 16-12 a 20-12): la tanda 1 de 4 x_search volvió con análisis completo 4/4 -> 13/13 tópicos medidos en fresco, stale_topics vacío. cultura-cancelacion salió truncado en el primer intento y se reformuló con el caso Lorca/Rebeca Arroyo. History: se añade snapshot de hoy (16-12 a 20-12 no tuvieron snapshot). Cuentas: misma lista de 4 inactivas (dianitanoticias, VictorLapuente, elmundotoday, littleragergirl); se corrige el handle @TemplarExtre (no existe) por el real @TemplarExtrem, verificado activo. Grounding RAG omitido: el entorno guerra-cultural-rag no existe en Windows."
+    "previous_generated_at": "2026-12-21T08:15:00+01:00",
+    "previous_source": "cron 09f22b3f6f78",
+    "fallback": "full",
+    "blocked_streak_days": 1,
+    "notes": "Fallback completo 25-12-2026: la tanda 1 de 4 x_search devolvio 4/4 personal-team-blocked:spending-limit identico -> credito xAI de cuenta agotado (no es query ni token; no se gasto sonda extra). 0/13 medidos, topics/news/trends/accounts/virals reutilizados verbatim del commit del 2026-12-21T08:15:00+01:00 (ultima run operativa, 21-12-2026). meta.inactive_accounts sin tocar (sin verificacion). history.json NO se modifica: sin medicion fresca no se anade snapshot. Ultima run operativa: 21-12-2026; 22-24-12 sin commit de datos. Recarga en https://grok.com/?_s=usage (un recharge suele dar 1-2 dias operativos)."
   },
   "topics": [
     {
