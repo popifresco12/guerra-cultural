@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T08:00:55+01:00",
+    "generated_at": "2026-12-26T08:01:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al pacto de investidura PP Vox Feijoo Abascal elecciones generales 29N sondeos escaños campaña (desde 2026-12-22) [spending-limit]",
-      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE cloacas comision (desde 2026-12-22) [spending-limit]",
-      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-22) [spending-limit]",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-22) [spending-limit]"
+      "debate en X esta semana reacciones al pacto de investidura PP Vox Feijoo Abascal elecciones generales 29N sondeos escaños campaña (desde 2026-12-23) [spending-limit]",
+      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE cloacas comision (desde 2026-12-23) [spending-limit]",
+      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-23) [spending-limit]",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-23) [spending-limit]"
     ],
     "stale_topics": [
       "acampada-sol",
@@ -32,8 +32,8 @@
     "previous_generated_at": "2026-12-21T08:15:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
     "fallback": "full",
-    "blocked_streak_days": 1,
-    "notes": "Fallback completo 25-12-2026: la tanda 1 de 4 x_search devolvio 4/4 personal-team-blocked:spending-limit identico -> credito xAI de cuenta agotado (no es query ni token; no se gasto sonda extra). 0/13 medidos, topics/news/trends/accounts/virals reutilizados verbatim del commit del 2026-12-21T08:15:00+01:00 (ultima run operativa, 21-12-2026). meta.inactive_accounts sin tocar (sin verificacion). history.json NO se modifica: sin medicion fresca no se anade snapshot. Ultima run operativa: 21-12-2026; 22-24-12 sin commit de datos. Recarga en https://grok.com/?_s=usage (un recharge suele dar 1-2 dias operativos)."
+    "blocked_streak_days": 2,
+    "notes": "Fallback completo 26-12-2026: la tanda 1 de 4 x_search devolvio 4/4 personal-team-blocked:spending-limit identico -> credito xAI de cuenta agotado (no es query ni token; no se gasto sonda extra). 0/13 medidos, topics/news/trends/accounts/virals reutilizados verbatim del commit anterior. meta.inactive_accounts sin tocar (sin verificacion). history.json NO se modifica: sin medicion fresca no se anade snapshot. Ultima run operativa: 21-12-2026. Racha de bloqueo consecutiva: 2 dias (25-12, 26-12). Recarga en https://grok.com/?_s=usage."
   },
   "topics": [
     {
