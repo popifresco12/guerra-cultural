@@ -1,39 +1,43 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T08:05:00+01:00",
+    "generated_at": "2026-12-28T08:15:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al pacto de investidura PP Vox Feijoo Abascal elecciones generales 29N sondeos escaños campaña (desde 2026-12-24) [spending-limit]",
-      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE cloacas comision (desde 2026-12-24) [spending-limit]",
-      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-24) [spending-limit]",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-24) [spending-limit]"
+      "debate en X esta semana reacciones al pacto de investidura Feijóo Abascal PP Vox investidura Sánchez elecciones generales 29N escaños (desde 2026-12-25) [ok 97]",
+      "debate en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE cloacas comisión (desde 2026-12-25) [ok 96]",
+      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-25) [ok 92]",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-25) [ok 74]",
+      "debate en X esta semana Desokupa okupación desalojo vecinos propietarios ocupas (desde 2026-12-25) [truncada]",
+      "debate en X esta semana independentismo Cataluña procés Puigdemont presupuestos autodeterminación (desde 2026-12-25) [ok 85]",
+      "debate en X esta semana memoria histórica ley nietos exhumación Franco concordia (desde 2026-12-25) [ok 88]",
+      "debate en X esta semana feminismo abolicionista prostitución Irene Montero ley solo sí es sí (desde 2026-12-25) [ok 72]",
+      "polémica en X esta semana ideología woke corrección política cultura polémica (desde 2026-12-25) [ok 82]",
+      "debate en X esta semana cultura de la cancelación linchamiento digital censura Lorca Valladolid (desde 2026-12-25) [ok 84]",
+      "debate en X esta semana ley trans autodeterminación menores bloqueadores protocolo Madrid (desde 2026-12-25) [ok 83]",
+      "debate en X esta semana despoblación España vaciada Teruel Existe incendios mundo rural (desde 2026-12-25) [ok 62]",
+      "tuiteros llamando fachas a PP Vox esta semana insulto político España campaña (desde 2026-12-25) [title-only]",
+      "debate en X esta semana okupación ilegal viviendas España ocupas desalojo propietarios ley (desde 2026-12-25) [title-only]",
+      "debate en X esta semana facha fascista PP Vox izquierda tuiteros (rephrasing) [title-only]",
+      "polémica en X esta semana ocupación de viviendas propietarios desalojos okupas víctimas allanamiento leyes España (desde 2026-12-25) [ok 82, 3er intento]",
+      "polémica en X esta semana insulto facha fascista PP Vox izquierda tuiteros debate político España (desde 2026-12-25) [ok 76, 2º intento]",
+      "actividad: @profsecundario @dianitanoticias @Tagelca @elxokas (desde 2026-12-25) [truncada; reintento OK]",
+      "actividad: @TemplarExtre @geoestratego @13mescribano @VictorLapuente (desde 2026-12-25) [ok]",
+      "actividad: @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost (desde 2026-12-25) [ok]",
+      "actividad: @billkilgore_ @elmundotoday @littleragergirl @LaBugsBunnyIA (desde 2026-12-25) [parcial: solo billkilgore_]",
+      "tweets virales de esta semana sobre política España con enlaces y engagement (desde 2026-12-24) [ok]",
+      "actividad: @elmundotoday @littleragergirl @LaBugsBunnyIA (desde 2026-12-25) [spending-limit]"
     ],
-    "stale_topics": [
-      "acampada-sol",
-      "sanchismo",
-      "inmigracion",
-      "okupacion",
-      "independentismo",
-      "memoria",
-      "feminismo",
-      "woke",
-      "cultura-cancelacion",
-      "ley-trans",
-      "elecciones",
-      "espana-vaciada",
-      "facha"
-    ],
+    "stale_topics": [],
     "inactive_accounts": [
       "@dianitanoticias",
       "@VictorLapuente",
+      "@TemplarExtrem",
       "@elmundotoday",
       "@littleragergirl"
     ],
     "previous_generated_at": "2026-12-21T08:15:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
-    "fallback": "full",
-    "blocked_streak_days": 3,
-    "notes": "Fallback completo 27-12-2026: la tanda 1 de 4 x_search devolvio 4/4 personal-team-blocked:spending-limit identico -> credito xAI de cuenta agotado (no es query ni token; no se gasto sonda extra). 0/13 medidos, topics/news/trends/accounts/virals reutilizados verbatim del commit anterior. meta.inactive_accounts sin tocar (sin verificacion). history.json NO se modifica: sin medicion fresca no se anade snapshot. Ultima run operativa: 21-12-2026. Racha de bloqueo consecutiva: 3 dias (25-12, 26-12, 27-12). Recarga en https://grok.com/?_s=usage."
+    "notes": "Recuperacion tras 3 dias de bloqueo (25, 26 y 27-12, fallback completo): la tanda 1 de 4 x_search devolvio 4/4 analisis completo -> credito xAI activo de nuevo. 13/13 topicos medidos en fresco (okupacion y facha necesitaron 2-3 reformulaciones: primer intento truncado o title-only, nunca se marco stale). El credito se agoto a mitad de la ultima tanda de actividad (3 handles: elmundotoday, littleragergirl, LaBugsBunnyIA -> spending-limit). Esas tres cuentas quedan SIN verificar: se conserva su desc anterior con aviso y meta.inactive_accounts mantiene la marca previa de elmundotoday y littleragergirl (LaBugsBunnyIA no se marca: ausencia de verificacion no es inactividad). Verificadas hoy: dianitanoticias y VictorLapuente sin actividad; TemplarExtrem se anade a inactive_accounts (sin posts ni RTs en 25-28 dic); elxokas con actividad baja (ultimo post 23 dic) pero no inactivo. Snapshot de history.json anadido (13/13 medidos)."
   },
   "topics": [
     {
@@ -43,22 +47,22 @@
       "tag": "🔥 Tendencia moderada",
       "tagClass": "tag-moderate",
       "intensity": 74,
-      "momentum": 56,
+      "momentum": 58,
       "momentumDir": "right",
-      "summary": "El Sindicato de Inquilinas carga contra el anuncio de Feijóo de derogar la ley de vivienda, eliminar las zonas tensionadas y los índices de precios, y amenaza con nuevas huelgas de impagos. La acampada de Puerta del Sol sigue de fondo —ABC habla de «larga acampada» que llega a fin de año— mientras la derecha acusa al sindicato de querer expropiar y la izquierda más radical lo tacha de reformista. Circula el dato de que el alquiler se come más del 40% de nueve de cada diez salarios de convenio.",
-      "quote": "«Nos quedamos: las casas son para vivir» — campaña del Sindicato de Inquilinas ante el giro de Feijóo sobre la ley de vivienda; @InquilinatoMad convoca asamblea el 8 de enero.",
+      "summary": "Resaca post-electoral: el Sindicato de Inquilinas queda en el centro del debate interno de la izquierda por haber señalado a Sánchez en vez de a Ayuso. El post viral de @elnocturno («cumplieron su papel y se esfumaron») domina las citas, mientras las defensas recuerdan los desahucios de la Comunidad de Madrid (caso Maricarmen y una embarazada antes de Nochebuena). @InquilinatoMad mantiene el discurso de huelga general «casas para vivir» y desobediencia para 2027.",
+      "quote": "«Dicen que la acampada hizo el juego a la derecha; la realidad es que el gobierno falló en vivienda con precios disparados y cero oferta pública» — hilo de réplica a la acusación de pinza contra el Sindicato.",
       "details": [
         [
           "Volumen en X",
-          "Medio-alto: el choque Feijóo-Sindicato reactiva la vivienda"
+          "Medio: debate intraizquierda más que polémica nacional"
         ],
         [
           "Sentimiento",
-          "Polarizado: derecho a la vivienda vs. defensa de la propiedad"
+          "Crítico con la acampada, con defensas de autonomía del movimiento"
         ],
         [
           "Impulsado por",
-          "Sindicato de Inquilinas, Feijóo y los datos de alquiler de El País"
+          "@elnocturno, @Anhgi_, @InquilinatoMad y datos de alquiler"
         ]
       ]
     },
@@ -68,23 +72,23 @@
       "icon": "👑",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 95,
-      "momentum": 91,
+      "intensity": 96,
+      "momentum": 92,
       "momentumDir": "right",
-      "summary": "La semana la domina la oleada de informes y audios de la UCO sobre las cloacas del PSOE: comisiones de unos 620.000 € atribuidas a Santos Cerdán por obra pública, la trama de Leire Díez y las notas contra jueces. El juez Pedraz cita a declarar a Cerdán y Díez en enero y el PSOE afronta un ultimátum hasta el 21-D para entregar documentación. El debate es casi monolítico en la crítica desde la derecha; la defensa socialista es reactiva (lawfare, comparación con la Kitchen).",
-      "quote": "«Lo del indulto a García Ortiz es el gran chimpún del sanchismo» — @profsecundario, 21 dic, en un hilo con ~950 likes y 400+ RTs.",
+      "summary": "El informe UCO 180/2026, remitido al juez Pedraz, atribuye a Sánchez un «papel relevante y de responsabilidad» en la presunta trama de cloacas de Cerdán, Leire Díez y Pérez Dolset. Circulan los 22 indicios —capturas de Signal borradas, «el one», comité de crisis— y se apunta a las declaraciones de enero: si los investigados declaran, la causa podría elevarse al Supremo (Sánchez aún no está imputado). En paralelo, la empresa de Susana Sumelzo y el indulto de Zapatero alimentan el relato de corrupción estructural.",
+      "quote": "«La UCO describe 22 indicios y el PSOE responde hablando de una noticia falsa; enero decide si la causa contra Sánchez acaba en el Supremo» — resumen viral de @natadevesa.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto: informes UCO y audios de Leire Díez en todos los hilos"
+          "Muy alto: el tema con más engagement de la semana"
         ],
         [
           "Sentimiento",
-          "Crítica dominante; defensa del PSOE reducida a lawfare/Kirchen"
+          "Crítico mayoritario; casi sin defensa visible en los top"
         ],
         [
           "Impulsado por",
-          "@ucedilla, Libertad Digital, La Razón, Vox y cuentas anti-sanchismo"
+          "Informe UCO 180/2026, @AltoConsciente, @natadevesa, @jusapolmadrid"
         ]
       ]
     },
@@ -94,23 +98,23 @@
       "icon": "🚧",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 94,
-      "momentum": 90,
+      "intensity": 92,
+      "momentum": 88,
       "momentumDir": "right",
-      "summary": "Los datos del Interior disparan el debate: Canarias suma 31.668 llegadas irregulares hasta el 15 de diciembre (+80,4% interanual) y El Hierro escolta cayucos con hasta 296 personas. En Ceuta circulan vídeos de MENAs manifestándose ante la Jefatura pidiendo un centro de menores y se reabre el recuerdo del episodio de julio. Un piloto de Vueling que se negó a trasladar migrantes indocumentados a la península se convierte en símbolo para la derecha.",
-      "quote": "«Canarias registra 31.668 llegadas irregulares hasta el 15 de diciembre, un +80,4% respecto a 2025» — dato del Ministerio del Interior que repiten @TribunaLibreES y @rubnpulido.",
+      "summary": "El hilo de @rubnpulido sobre el colapso de plazas de MENAS estalla: 3.985 menores atendidos en Ceuta con 29 plazas y 3.713 en Canarias con 782. Se citan 198 expedientes de retorno enviados a Marruecos sin respuesta (0 retornos) y el plan de repartir ~6.000 por toda España. En paralelo, el reportaje de elDiario.es sobre El Hierro contra el expresidente de la cofradía de pescadores se lee como ataque ad hominem y reaviva la disputa sobre el «bulo de la invasión»; El Faro de Ceuta alimenta el relato de inseguridad y casas patera.",
+      "quote": "«Ceuta: 3.985 menas y 29 plazas. Canarias: 3.713 menas y 782 plazas. Y llaman desamparo a esto» — vídeo viral de @rubnpulido.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto: récord de llegadas y vídeos de Ceuta y El Hierro"
+          "Muy alto: cifras de MENAS y acogida en el foco diario"
         ],
         [
           "Sentimiento",
-          "Alarma dominante; «invasión» vs. «crisis humanitaria»"
+          "Muy crítico: colapso, efecto llamada y falta de retornos"
         ],
         [
           "Impulsado por",
-          "@rubnpulido (La Gaceta), El Mundo, Vox y cuentas de derecha"
+          "@rubnpulido, @ElFarodeCeuta y el contraataque de @eldiarioes"
         ]
       ]
     },
@@ -118,25 +122,25 @@
       "id": "okupacion",
       "name": "Okupación",
       "icon": "🏠",
-      "tag": "🔥 Tendencia moderada",
-      "tagClass": "tag-moderate",
-      "intensity": 79,
-      "momentum": 85,
+      "tag": "🔥 Tendencia alta",
+      "tagClass": "tag-hot",
+      "intensity": 82,
+      "momentum": 87,
       "momentumDir": "right",
-      "summary": "El caso más viral es la agresión denunciada por una empresa «tipo Desokupa» en un intento de desahucio extrajudicial de una madre y su hija menor en Alicante, recogido por El Salto y amplificado por @m_tere_perez (Podemos) con más de 470 RTs. Enfrente, Vox propone desalojo exprés en menos de 24 horas y asistencia jurídica gratuita, y se acumulan relatos de propietarios indefensos, incluida una anciana de 86 años.",
-      "quote": "«En Alicante las empresas como Desokupa campan a sus anchas intimidando y agrediendo a personas vulnerables. Son grupos parapoliciales fascistas» — @m_tere_perez, ~577 likes y 471 RTs.",
+      "summary": "Caso viral de @CCivicaCatalana: unos exinquilinos que dejaron de pagar convierten el piso en alquiler turístico (~56 €/noche), permanecen como «vulnerables» y la multa de Hacienda (~5.000 €) cae sobre el propietario legítimo. El hilo se llena de casos de dobles okupaciones (un exfuncionario de 75 años en Madrid) y de la distinción legal entre allanamiento de morada (desalojo inmediato) y usurpación civil. Con el giro político se da por hecha una reforma de desalojo exprés (48 h) y la derogación de partes de la Ley de Vivienda.",
+      "quote": "«Los okupas se hacen socios del club de golf mientras Hacienda me embarga la nómina: la España de Sánchez» — post de @CCivicaCatalana, miles de likes y RTs.",
       "details": [
         [
           "Volumen en X",
-          "Alto: caso Alicante y propuesta de desalojo exprés de Vox"
+          "Alto: caso viral con miles de RTs y citas"
         ],
         [
           "Sentimiento",
-          "Muy polarizado: agresión parapolicial vs. indefensión del propietario"
+          "Claramente favorable al propietario; indignación por la multa al dueño"
         ],
         [
           "Impulsado por",
-          "@m_tere_perez, Vox/Abascal, Desokupa y @daniesdsk"
+          "@CCivicaCatalana, @CLSaavedra1, expectativa de reforma legal"
         ]
       ]
     },
@@ -146,23 +150,23 @@
       "icon": "🗺️",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 86,
-      "momentum": 55,
+      "intensity": 85,
+      "momentum": 56,
       "momentumDir": "right",
-      "summary": "El retorno de Puigdemont tras nueve años de exilio reactiva el procés: interviene sin límite de tiempo en el Parlament, da por cerrado el «ciclo del exilio» y renuncia a su escaño con «más calle que escaño». Vox abandona el pleno en protesta y Sílvia Orriols (Aliança Catalana) le tiende la mano para «recuperar la unidad del independentismo». De fondo, el agravio por la inversión estatal sin ejecutar en Cataluña y el refuerzo de la política lingüística de Illa.",
-      "quote": "«Recuperemos la unidad del independentismo. Luchemos juntos por la restitución del Estado catalán» — Sílvia Orriols (Aliança Catalana), compartido por @loranquismo.",
+      "summary": "El regreso de Puigdemont tras la amnistía —recepción en Girona, Camp Nou y Palau— con discurso anunciado para el 14 de enero concentra el debate. Las encuestas que dan a Junts una caída de ~35 a 18 escaños y a Aliança Catalana un salto de 2 a 24 disparan las acusaciones de fariseísmo processista frente al «verdadero» soberanismo de Orriols. Cataluña entra en 2027 sin presupuestos nuevos (prórroga) porque ERC niega las cuentas a Illa mirando a las municipales de mayo.",
+      "quote": "«Orriols representa la verdadera defensa de la lengua y la soberanía; los que pactaron con Sánchez dedicándose a procesismo son botiflers» — hilo viral de cuentas de Aliança.",
       "details": [
         [
           "Volumen en X",
-          "Alto: discurso y renuncia de escaño de Puigdemont"
+          "Alto y muy polarizado entre independentistas y unionistas"
         ],
         [
           "Sentimiento",
-          "Polarizado: euforia independentista vs. indignación unionista"
+          "Fragmentación: Junts/ERC/CUP contra el empuje de Aliança"
         ],
         [
           "Impulsado por",
-          "@parlamentcat, @elpaiscatalunya, Vox Catalunya y Orriols"
+          "Puigdemont, Sílvia Orriols, encuestas a Junts y la prórroga presupuestaria"
         ]
       ]
     },
@@ -172,23 +176,23 @@
       "icon": "📜",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 87,
-      "momentum": 88,
+      "intensity": 88,
+      "momentum": 87,
       "momentumDir": "right",
-      "summary": "La derogación de la Ley de Memoria Democrática y su sustitución por una «Ley de Concordia» centra el debate ante la negociación PP-Vox. A ello se suma la polémica de la Ley de Nietos (nacionalidad concedida a mexicanos ya fallecidos por irregularidades) y el futuro de Cuelgamuros, con 26-31 millones invertidos en su resignificación. La izquierda lo lee como blanqueo de la dictadura; la derecha como fin del «adoctrinamiento».",
-      "quote": "«¿Cómo hacer memoria sin arma arrojadiza?» — @Idaean, en un hilo que contrapone la Ley de Concordia a la memoria democrática.",
+      "summary": "El anuncio de que el nuevo gobierno PP-Vox derogará la Ley de Memoria Democrática para sustituirla por una «Ley de Concordia» monopoliza el debate. Público y asociaciones de memoria denuncian blanqueo del franquismo (Fundación Franco, Cuelgamuros, fosas, símbolos) y el relator de la ONU Bernard Duhaime sentencia que derogarla «no es una buena decisión política, moral ni jurídica». La derecha responde con «memoria tuerta» y defensa de una historia sin imposición estatal; el TC ya «mutiló» la Ley de Concordia valenciana y la Ley de Nietos aparece ligada a la suerte de la norma.",
+      "quote": "«Hablan de concordia, pero lo que quieren es olvido: ni olvido ni perdón» — lema compartido junto al vídeo de Consolación Barroso (AMEHIS Utrera).",
       "details": [
         [
           "Volumen en X",
-          "Alto: Concordia, Ley de Nietos y Cuelgamuros en la misma semana"
+          "Muy alto: derogación anunciada y respuesta del relator de la ONU"
         ],
         [
           "Sentimiento",
-          "Muy polarizado: justicia a las víctimas vs. revancha ideológica"
+          "Choque frontal: «olvido» frente a «memoria tuerta»"
         ],
         [
           "Impulsado por",
-          "PP y Vox, asociaciones de memoria, @HelsinkiAcab y @antroperplejo"
+          "@publico_es, asociaciones de memoria, @LaVanguardia y el TC"
         ]
       ]
     },
@@ -198,23 +202,23 @@
       "icon": "⚡",
       "tag": "🔥 Tendencia moderada",
       "tagClass": "tag-moderate",
-      "intensity": 70,
-      "momentum": 64,
+      "intensity": 72,
+      "momentum": 68,
       "momentumDir": "right",
-      "summary": "El caso del influencer argentino Martín Cirio —vídeos sobre pagar por sexo de forma coercitiva— reaviva la disputa abolicionista: «la plata no compra consentimiento». Al mismo tiempo se reedita el balance de Irene Montero y la ley del solo sí es sí, con las rebajas de condenas como argumento principal de la crítica. Las radfems abolicionistas marcan distancia explícita del feminismo de Podemos y los sectores pro-regulación defienden la agencia y el «trabajo sexual».",
-      "quote": "«La plata no compra consentimiento… lo que estás defendiendo es el privilegio del comprador» — @La_anticrista, 19 dic, en plena oleada abolicionista.",
+      "summary": "Un post abolicionista (@no_women_rights) con un estudio de 9 países —68% de mujeres prostituidas con criterios de estrés postraumático— dispara el debate sobre prostitución y explotación. Los regulacionistas responden con Farley y la dudosa procedencia del dato ONU, mientras el feminismo radical abolicionista se desmarca del feminismo institucional. Irene Montero sigue siendo el sparring: las 1.200 rebajas y 100 excarcelaciones tras el solo sí es sí, la acusación de antipunitivismo y el doble rasero en un caso del Supremo con víctima hombre marcan los hilos más citados.",
+      "quote": "«La que hizo Irene Montero no representa al feminismo: las feministas estamos en contra de su antipunitivismo» — @LolaSsomoza, feminista abolicionista.",
       "details": [
         [
           "Volumen en X",
-          "Medio-alto: caso Cirio y balance de la ley del solo sí es sí"
+          "Medio: pico por el dato de prostitución y TEPT, sin tendencia principal"
         ],
         [
           "Sentimiento",
-          "Combativo: abolicionistas vs. pro-regulación y anti-Montero"
+          "Mayoritariamente crítico con el feminismo institucional"
         ],
         [
           "Impulsado por",
-          "@La_anticrista, @stopabolicion, @alberto1gr y cuentas anti-woke"
+          "@no_women_rights, @JartivistaPower y @LolaSsomoza"
         ]
       ]
     },
@@ -224,23 +228,23 @@
       "icon": "🌿",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 83,
-      "momentum": 87,
+      "intensity": 82,
+      "momentum": 86,
       "momentumDir": "right",
-      "summary": "Vuelve la lista viral de «frases woke» («no normalicemos», «hablas desde el privilegio», «te falta deconstruirte») como termómetro del adoctrinamiento, y arranca la polémica sobre el cine español subvencionado como «propaganda» ideológica. El hilo más compartido repasa el programa de AfD en Alemania como reversión de la corrección política tras el intento de ilegalizarlo. La contraargumentación de izquierda —el anti-woke como excusa para recortar derechos— tiene mucho menos alcance.",
-      "quote": "«Corre al oír “no normalicemos”, “hablas desde el privilegio” o “te falta deconstruirte”» — @larocanrolSM, listado viral de frases de la corrección política.",
+      "summary": "La narrativa dominante es el «fracaso de la era woke»: la campaña de cancelación a Rowling y Harry Potter habría fortalecido al adversario, y el casting de Snape (Paapa Essiedu) en la nueva serie de HBO reabre la guerra por la fidelidad. El otro gran hilo es el escándalo de 13.555 papers fraudulentos detectados por auditoría de IA en medicina y biología (Harvard, Washington, Johns Hopkins), que se enlaza con las «declaraciones DEI» como jaula ideológica de la universidad. Musk y su hija trans añaden la capa familiar.",
+      "quote": "«Go woke, go broke: sustituyeron la persuasión por la censura y la ciencia por el moralismo. Ahora una auditoría de IA destapa 13.555 papers falsos» — post viral de @elorwelliano.",
       "details": [
         [
           "Volumen en X",
-          "Alto: listas de frases woke, cine subvencionado y AfD"
+          "Alto: Harry Potter/HBO y fraude académico tirando del tema"
         ],
         [
           "Sentimiento",
-          "Anti-woke dominante; la defensa es residual"
+          "Predominio anti-woke; defensas escasas en los top"
         ],
         [
           "Impulsado por",
-          "Cuentas conservadoras españolas y el hilo de @ChGefaell sobre AfD"
+          "@elorwelliano, @pasotti, @Nanisimo, @PeriklesGREAT"
         ]
       ]
     },
@@ -250,23 +254,23 @@
       "icon": "🔇",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 86,
-      "momentum": 38,
+      "intensity": 84,
+      "momentum": 40,
       "momentumDir": "left",
-      "summary": "Rebeca Arroyo, directora de la Fundación Siglo (Junta de Castilla y León, PP-Vox), dimite después de que su cancelación de una obra sobre Lorca en Valladolid —por «falta de neutralidad ideológica» y «no levantar viejas heridas»— se convirtiera en escándalo nacional. La compañía denunció ante la Fiscalía y en X domina el rechazo: se le reprocha censurar a Lorca, su sueldo público de ~70.000 € y su militancia en Vox. La conversación es mayoritariamente de izquierda y contra la censura cultural.",
-      "quote": "«Directora de Vox que canceló a Lorca por “falta de neutralidad ideológica y no levantar viejas heridas”… y ahora dimite» — @FonsiLoaiza, con miles de likes y RTs.",
+      "summary": "El centenario de la Generación del 27 convierte a Lorca en campo de batalla: el Ayuntamiento de Valladolid propone un homenaje «despolitizado» que la izquierda lee como borrado del contexto (represaliados, exilio, fusilamiento) y se denuncian vetos a obras de teatro sobre Lorca y Josefina Aldecoa en programaciones influidas por Vox. La derecha replica con revisionismo sobre la muerte de Lorca y acusa a la izquierda de apropiarse de su figura. De fondo, el despido de la directora de la Fundación Siglo y el programa de la SER «De Lorca a Rosalía, de la censura a la IA».",
+      "quote": "«No homenajean, insultan y borran: un 27 sin Lorca ni represaliados es una censura con presupuesto municipal» — @palabraesarma en el hilo de El País sobre Valladolid.",
       "details": [
         [
           "Volumen en X",
-          "Alto: dimisión de Arroyo y caso Lorca/Valladolid"
+          "Alto: el 27 y los vetos culturales sostienen los hilos"
         ],
         [
           "Sentimiento",
-          "Rechazo mayoritario a la censura ejercida desde PP-Vox"
+          "Dominio crítico con la derecha cultural; réplica revisionista"
         ],
         [
           "Impulsado por",
-          "@FonsiLoaiza, elDiario.es, El País, RNE y cuentas culturales"
+          "@ElviraSivelo, @palabraesarma, @publico_es, @abc_es"
         ]
       ]
     },
@@ -276,23 +280,23 @@
       "icon": "⚧️",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 80,
+      "intensity": 83,
       "momentum": 88,
       "momentumDir": "right",
-      "summary": "Se reaviva el caso Madrid de 2024: al menos seis hombres inscritos como agresores en VioGén cambiaron de sexo legal con la ley trans y tres pidieron acceso a los servicios para víctimas donde estaban sus exparejas. Sobre los bloqueadores de pubertad, los defensores alegan protocolos pluridisciplinares mientras los críticos usan la sentencia del Supremo de Ohio como precedente. Vox y PP vuelven a pedir derogación o reforma y se discuten los protocolos sanitarios de la Comunidad de Madrid.",
-      "quote": "«Al menos 6 hombres inscritos como agresores en VioGén cambiaron de sexo legal vía Ley Trans; tres pidieron acceso a los refugios de sus víctimas» — carta de Ana Dávila (Familia, Madrid), viralizada esta semana.",
+      "summary": "La investidura de Feijóo convierte la Ley Trans en moneda de cambio: las listas de «leyes a tumbar» de la derecha incluyen la autodeterminación, y el activismo LGTBI llama a movilizarse ante lo que pacte el PP con Vox. El hilo más caliente es científico: bloqueadores y hormonas en menores, con las revisiones Cass (UK), SBU (Suecia) y COHERE (Finlandia) como argumento crítico y la respuesta de que son reversibles y con alta satisfacción. El enfoque restrictivo de la Comunidad de Madrid se cita como modelo o como «transfobia institucional» según el bando.",
+      "quote": "«Un menor no puede comprar alcohol ni votar, pero sí hormonarse: eso es lo que la Ley Trans llama derecho» — post con cientos de likes de @impurityemeth.",
       "details": [
         [
           "Volumen en X",
-          "Alto: caso Madrid/VioGén, bloqueadores y sentencia de Ohio"
+          "Alto: negociación PP-Vox y evidencia sobre bloqueadores"
         ],
         [
           "Sentimiento",
-          "Crítico mayoritario con la autodeterminación en menores"
+          "Mayoritariamente crítico con la autodeterminación en menores"
         ],
         [
           "Impulsado por",
-          "@grok, @JMSanchis70, @williamsubstack y @carnecrudaradio"
+          "Negociaciones de investidura, @impurityemeth, @clarrepsicologo"
         ]
       ]
     },
@@ -303,22 +307,22 @@
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
       "intensity": 97,
-      "momentum": 80,
+      "momentum": 81,
       "momentumDir": "right",
-      "summary": "PP y Vox negocian la investidura con 184-186 escaños, con la constitución de las Cortes fijada para el 23-D y disputas por las Mesas del Congreso y Senado. Los escollos son la «remigración», el programa y si Vox entra en el Ejecutivo o apoya desde fuera. El fracaso del CIS, que daba ~10 puntos de ventaja al PSOE mientras el PP ganó por 3,6, centra los hilos sobre sondeos y microdatos electorales.",
-      "quote": "«Negociación viento en popa» — @AlfonsoRojoPD, resumen optimista del pacto PP-Vox que la izquierda replica con «gobierno Frankestein».",
+      "summary": "El Rey abre la ronda de consultas el 28 y 29 de diciembre y Feijóo apunta a una investidura en la semana del 11 de enero. PP, Vox y UPN suman ~186 escaños, pero Abascal enfría las prisas: apoyará «si el pacto es profundo y de cambio real» y aún no decide si entra en el Consejo de Ministros o apoya desde fuera. Vox exige Interior, Exteriores y Migraciones para derogar «leyes sanchistas» y aplicar la remigración; el PP se impacienta porque quiere atar hasta cinco Presupuestos. Sánchez sigue en funciones.",
+      "quote": "«Vox tiene la llave y el PP espera en la puerta: si el pacto es solo para cubrir el expediente, Abascal no entrará» — hilo con encuestas sobre Gobierno o apoyo externo.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto: investidura, constitución de Cortes y fracaso del CIS"
+          "Muy alto: ronda del Rey y precio del pacto abierto"
         ],
         [
           "Sentimiento",
-          "Optimismo de la derecha frente a alarma de la izquierda"
+          "Expectativa de cambio; fricción PP-Vox por ministerios y plazos"
         ],
         [
           "Impulsado por",
-          "@AlfonsoRojoPD, @Mcuquerella, elDiario.es y PSOE"
+          "@TribunaLibreES, @MarsElectrik, @mundiario, cuentas de Vox y PP"
         ]
       ]
     },
@@ -328,23 +332,23 @@
       "icon": "🏘️",
       "tag": "📌 Estable",
       "tagClass": "tag-stable",
-      "intensity": 60,
+      "intensity": 62,
       "momentum": 50,
       "momentumDir": "center",
-      "summary": "El Clúster del Maestrazgo (eólica y solar) es el tema caliente: el MITECO ordena paralizar las obras y CHA, IU y Aragón-Teruel Existe exigen explicaciones al Gobierno de Azcón. Teruel Existe denuncia que la OCA de Muniesa lleva más de 800 días sin servicio al 100% con el lema «ser pocos no resta derechos». De la temporada de incendios queda el balance de 22 muertos y 302.131 ha quemadas y las críticas a la prevención tardía.",
-      "quote": "«Ser pocos no resta derechos» — @TeruelExiste_, por el cierre de la Oficina Comarcal Agroalimentaria de Muniesa.",
+      "summary": "La cifra de 302.131 hectáreas quemadas en 2026 (478 incendios, 42,8% del total de la UE, 61 días de ola de calor) se repite como síntoma del abandono rural: falta de gestión de combustible y pérdida de ganadería extensiva, con expertos pidiendo 2.134 M€ en prevención. En Teruel el eje es otro: alcaldes del Maestrazgo defienden eólicas por ingresos fiscales frente a opositores que denuncian daño neto, atravesado por el caso Forestalia. Teruel Existe pesa poco esta semana.",
+      "quote": "«El paisaje mosaico y la ganadería extensiva previenen fuegos; abandonamos los pueblos y luego nos extraña que arda el monte» — post de @arainfonoticias sobre Riglos.",
       "details": [
         [
           "Volumen en X",
-          "Medio: Clúster Maestrazgo, cierre de la OCA y balance de incendios"
+          "Medio: difusión mediática masiva de la cifra de incendios"
         ],
         [
           "Sentimiento",
-          "Queja transversal al olvido institucional; poca disputa partidista"
+          "Alarma y frustración rural; polarización por las renovables"
         ],
         [
           "Impulsado por",
-          "@TeruelExiste_, @paisajes_teruel, @jcyl y @diariodesoria"
+          "@eldebate_com, @arainfonoticias, @EANAMaestrazgo"
         ]
       ]
     },
@@ -354,132 +358,135 @@
       "icon": "🗣️",
       "tag": "🔥 Tendencia moderada",
       "tagClass": "tag-moderate",
-      "intensity": 78,
-      "momentum": 57,
+      "intensity": 76,
+      "momentum": 56,
       "momentumDir": "right",
-      "summary": "La investidura de PP-Vox multiplica el uso de «facha», «fascista» y «franquista» como insulto político: hilos que anuncian «gobierno fascista» el miércoles y llamados a ilegalizar a Vox. Desde la derecha se responde que el término «ya no cala» y que es un insulto vacío de la izquierda. El grosor del volumen corresponde a cuentas pequeñas; lo que más tracción logra son los tuits que enlazan el pacto con el traspaso de poderes.",
-      "quote": "«Los franquistas fundaron un partido y va a estar en el gobierno. Y llegó Abascal y le pareció poco fascista» — @peperez6, 20 dic.",
+      "summary": "Sin escándalo nuevo, pero con intensificación del tono en cada hilo de presupuestos PP-Vox y de investidura. Un hilo documenta las declaraciones de la exnúmero dos del PSOE Adriana Lastra («¡Fascistas, son fascistas!», «Son ustedes un partido fascista») y las respuestas acusan el doble rasero: se exige moderación a la derecha mientras la izquierda usa el insulto a diario. Del otro lado se justifica como descripción precisa ante ex-Falange en Vox y el giro autoritario; la derecha lo presenta como estigma moral que sustituye al debate de ideas.",
+      "quote": "«Os ponéis muy pesaditos defendiendo la verdad: llamar facha a todo cierra cualquier argumento» — quote recurrente en el hilo de @profsecundario.",
       "details": [
         [
           "Volumen en X",
-          "Alto por la investidura, con mucho post de cuentas pequeñas"
+          "Alto y constante, sin pico único"
         ],
         [
           "Sentimiento",
-          "Insulto de trinchera en ambos sentidos; la derecha lo da por gastado"
+          "Toxicidad máxima en ambos bandos"
         ],
         [
           "Impulsado por",
-          "@CarlosRaval, @PilarAlcalaGarc, @GABRIELASOMFEL1 y respuestas de la derecha"
+          "@Juanluischencho, @Statsatm, @luquers1 y cuentas de ambos lados"
         ]
       ]
     }
   ],
   "news": [
     {
-      "title": "Rebeca Arroyo dimite como directora de la Fundación Siglo tras cancelar una obra sobre Lorca en Valladolid",
-      "date": "18 dic 2026",
-      "summary": "La ya exdirectora de la Fundación Siglo —vinculada a Vox— cesa «por motivos personales» tras haber cancelado una obra sobre Federico García Lorca en el Auditorio Miguel Delibes por «falta de neutralidad ideológica». La compañía teatral había denunciado los hechos ante la Fiscalía y la polémica había rebotado contra el gobierno PP-Vox de Castilla y León.",
-      "source": "X / El País / elDiario.es",
-      "tags": [
-        "Cultura de la Cancelación",
-        "Lorca",
-        "Castilla y León"
-      ]
-    },
-    {
-      "title": "Puigdemont vuelve al Parlament, interviene sin límite de tiempo y renuncia a su escaño",
-      "date": "18 dic 2026",
-      "summary": "Tras nueve años de exilio, Puigdemont da por cerrado el «ciclo de la represión», reclama «más calle que escaño» y anuncia que pilotará el independentismo al margen de Junts. Vox abandona el pleno en protesta y Sílvia Orriols le propone recuperar la unidad del independientismo.",
-      "source": "X / Parlament de Catalunya / El País",
-      "tags": [
-        "Independentismo",
-        "Procés",
-        "Puigdemont"
-      ]
-    },
-    {
-      "title": "La UCO atribuye a Cerdán comisiones de ~620.000 € y Pedraz cita a declarar en enero con ultimátum al PSOE",
-      "date": "18 dic 2026",
-      "summary": "Los nuevos informes y audios de la UCO sitúan a Santos Cerdán y Leire Díez en el centro de las «cloacas» del PSOE, con notas contra jueces y pagos encubiertos. El juez Pedraz cita a ambos en enero mientras el PSOE se enfrenta al plazo del 21-D para entregar documentación requerida.",
-      "source": "X / Libertad Digital / La Razón",
+      "title": "El informe UCO 180/2026 atribuye a Sánchez un «papel relevante» en la trama Cerdán",
+      "date": "26 dic 2026",
+      "summary": "La UCO remite al juez Pedraz 22 indicios sobre la supuesta organización criminal de Ferraz: reuniones con Cerdán, Leire Díez y Pérez Dolset, «el one» en comunicaciones interceptadas y capturas de Signal borradas. Las declaraciones de los investigados están fijadas para enero, y de ellas depende elevar la causa contra Sánchez al Supremo (no está imputado).",
+      "source": "UCO / Audiencia Nacional / X",
       "tags": [
         "Sanchismo",
-        "UCO",
-        "Corrupción"
+        "Corrupción",
+        "UCO"
       ]
     },
     {
-      "title": "Canarias suma 31.668 llegadas irregulares hasta el 15-D (+80,4%) y El Hierro escolta cayucos con 296 personas",
-      "date": "19 dic 2026",
-      "summary": "Los datos del Ministerio del Interior muestran un 47,8% más de entradas a nivel nacional y un aumento del 80,4% en Canarias. En El Hierro, Salvamento Marítimo escolta dos cayucos con 296 ocupantes y otro con 43 —seis menores— tras ocho días en el mar, mientras en Ceuta se viralizan protestas de MENAs.",
-      "source": "X / El Mundo / La Gaceta",
+      "title": "El Rey abre la ronda de consultas el 28 y 29 de diciembre",
+      "date": "28 dic 2026",
+      "summary": "Felipe VI consulta a los grupos tras el 29N con el PP de Feijóo como líder y un bloque de 186 escaños con Vox y UPN. Feijóo busca la investidura en la semana del 11 de enero, antes del Consejo Europeo, y atar hasta cinco Presupuestos; Vox aún debate gobierno de coalición o apoyo externo.",
+      "source": "Casa del Rey / Tribuna Libre / X",
       "tags": [
-        "Inmigración",
-        "Canarias",
-        "MENAs"
+        "Elecciones",
+        "Investidura",
+        "PP",
+        "Vox"
       ]
     },
     {
-      "title": "PP y Vox negocian la investidura con 184-186 escaños y la constitución de las Cortes fijada para el 23-D",
-      "date": "20 dic 2026",
-      "summary": "Feijóo y Abascal ultiman el reparto de las Mesas del Congreso y Senado y el programa de gobierno, con la «remigración» y la entrada de Vox en el Ejecutivo como principales escollos. En paralelo, el fracaso del CIS —que daba ~10 puntos al PSOE— sigue centrando los hilos sobre sondeos y microdatos.",
-      "source": "X / Estrella Digital / laSexta",
+      "title": "Vox exige Interior, Exteriores y Migraciones para «derogar las leyes sanchistas»",
+      "date": "27 dic 2026",
+      "summary": "Abascal condiciona el apoyo a que el pacto sea «profundo y de cambio real» y avisa de que si solo sirve para cubrir el expediente de la investidura, no entrará. Sus votantes advierten de que aceptar ministerios menores y anunciar «remigración» forman parte del precio. El PP acusa a Vox de alargar plazos más allá de Reyes.",
+      "source": "X / @The_Heronation / Mundiario",
       "tags": [
         "Elecciones",
         "PP",
-        "Vox"
+        "Vox",
+        "Pacto"
+      ]
+    },
+    {
+      "title": "@rubnpulido destapa el colapso de plazas de MENAS: 3.985 en Ceuta con 29 plazas",
+      "date": "27 dic 2026",
+      "summary": "El vídeo del analista supera 2.000 likes y 1.000 reposts: Canarias tiene 3.713 menores con 782 plazas, de 198 expedientes de retorno a Marruecos no hubo respuesta «y el plan del Gobierno es repartir 6.000 por España». En paralelo, el reportaje de elDiario.es contra el expresidente de la cofradía de El Hierro se lee como ataque ad hominem al debate «invasión». El Faro de Ceuta cubre casas patera e inseguridad.",
+      "source": "X / @rubnpulido / @ElFarodeCeuta / elDiario.es",
+      "tags": [
+        "Inmigración",
+        "MENAS",
+        "Ceuta",
+        "Canarias"
+      ]
+    },
+    {
+      "title": "Valladolid propone un homenaje «despolitizado» a la Generación del 27 y se reabre la guerra por Lorca",
+      "date": "20 dic 2026",
+      "summary": "El Ayuntamiento plantea actividades sin contexto histórico; el País y asociaciones recuerdan que buena parte del 27 fue represaliada, exiliada o fusilada. Se denuncian vetos a obras sobre Lorca y Aldecoa y la derecha acusa a la izquierda de apropiarse de su figura. Con la derogación de la Ley de Memoria anunciada, fosas, Cuelgamuros y la Fundación Franco vuelven al foco.",
+      "source": "El País / Público / X",
+      "tags": [
+        "Cultura de la Cancelación",
+        "Memoria Histórica",
+        "Lorca"
       ]
     }
   ],
   "trends": [
     {
-      "name": "Elecciones / pacto PP-Vox",
+      "name": "Elecciones / investidura PP-Vox",
       "change": "up",
-      "pct": "+6%",
-      "detail": "Investidura con 184-186 escaños y constitución de las Cortes el 23-D."
+      "pct": "+18%",
+      "detail": "Ronda del Rey el 28-29 dic y precio del pacto de investidura aún abierto."
     },
     {
-      "name": "Sanchismo / UCO Cerdán",
-      "change": "stable",
-      "pct": "+2%",
-      "detail": "Sigue altísimo: informes de comisiones, audios de Leire Díez y citación de Pedraz."
-    },
-    {
-      "name": "Inmigración / Ceuta y Canarias",
-      "change": "up",
-      "pct": "+9%",
-      "detail": "Dato de +80,4% de llegadas en Canarias y cayucos con 296 personas en El Hierro."
-    },
-    {
-      "name": "Cultura de la Cancelación / Lorca",
-      "change": "up",
-      "pct": "+25%",
-      "detail": "Dimisión de Rebeca Arroyo tras cancelar la obra sobre Lorca en Valladolid."
-    },
-    {
-      "name": "Independentismo / retorno Puigdemont",
+      "name": "Sanchismo / informe UCO Cerdán",
       "change": "up",
       "pct": "+14%",
-      "detail": "Discurso sin límite de tiempo en el Parlament y renuncia a su escaño."
+      "detail": "Informe 180/2026 con 22 indicios y declaraciones previstas para enero."
+    },
+    {
+      "name": "Inmigración / MENAS Ceuta y Canarias",
+      "change": "up",
+      "pct": "+12%",
+      "detail": "Hilo viral de @rubnpulido: 3.985 menores en Ceuta con 29 plazas."
+    },
+    {
+      "name": "Okupación / desalojo exprés",
+      "change": "up",
+      "pct": "+9%",
+      "detail": "Caso viral de @CCivicaCatalana y expectativa de reforma de 48 horas."
     },
     {
       "name": "Memoria Histórica / Ley de Concordia",
       "change": "up",
-      "pct": "+5%",
-      "detail": "Derogación de la ley, fraudes de la Ley de Nietos y debate sobre Cuelgamuros."
+      "pct": "+8%",
+      "detail": "Anuncio de derogación de la Memoria Democrática y respuesta del relator de la ONU."
     },
     {
-      "name": "Okupación / Desokupa Alicante",
+      "name": "Woke / Harry Potter y fraude académico",
       "change": "up",
-      "pct": "+4%",
-      "detail": "Agresión en un desahucio extrajudicial y propuesta de Vox de desalojo en 24h."
+      "pct": "+6%",
+      "detail": "Casting de Snape en HBO y 13.555 papers fraudulentos detectados por IA."
     },
     {
-      "name": "Wokismo",
-      "change": "stable",
-      "pct": "0%",
-      "detail": "Listas de «frases woke» y polémica sobre el cine español subvencionado."
+      "name": "Acampada de Sol",
+      "change": "down",
+      "pct": "-7%",
+      "detail": "El foco se desplaza a la investidura; queda el ajuste de cuentas intraizquierda."
+    },
+    {
+      "name": "España vaciada",
+      "change": "down",
+      "pct": "-4%",
+      "detail": "La cifra de 302.131 ha quemadas sigue circulando sin pico nuevo."
     }
   ],
   "accounts": [
@@ -488,162 +495,162 @@
       "name": "Profe de historia",
       "category": "Muy derecha",
       "color": "#003399",
-      "desc": "Doctor en Historia y profesor (~62K seguidores). Activo el 20-21 dic: hilo contra el indulto a García Ortiz («el gran chimpún del sanchismo», ~950 likes, 400+ RTs) y quotes sobre educación."
+      "desc": "Doctor en Historia y profesor (~62K seguidores). Muy activo el 28 dic: hilo sobre cómo lo personal «redime» a figuras públicas, quote a la portada de El País en cuatro lenguas y crítica a las presidentas del Congreso por el Diario de Sesiones."
     },
     {
       "handle": "@dianitanoticias",
       "name": "Dianita",
       "category": "Muy derecha",
       "color": "#003399",
-      "desc": "Cuenta de actualidad y soberanía (~16,6K seguidores). Marcada como INACTIVA: sin publicaciones detectables en la ventana 15-21 dic. Se mantiene en el directorio y en meta.inactive_accounts."
+      "desc": "Cuenta de actualidad y soberanía (~16,6K seguidores). Marcada como INACTIVA: sin publicaciones detectables en la ventana 25-28 dic (verificado). Se mantiene en el directorio y en meta.inactive_accounts."
     },
     {
       "handle": "@Tagelca",
       "name": "Tage",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Humor y actualidad (~68K seguidores). Muy activo en replies: 4.745 likes y 188K views por la quote sobre IlloJuan y ~890 likes por la ruptura con Lola Índigo."
+      "desc": "Humor y actualidad (~68K seguidores). Activo el 25-27 dic: valora bien los dos primeros capítulos de la serie de Harry Potter (incluido el Snape negro), vídeo navideño y quote a Bertrand Ndongo."
     },
     {
       "handle": "@elxokas",
       "name": "ElXokas",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Streamer (~1,55M seguidores). Semana viral: 14,8K likes y 1,3M views desde Riazor y choque con Ibai Llanos (90K likes, 6,6M views)."
+      "desc": "Streamer (~1,55M seguidores). Actividad baja esta semana: su último post visible es del 23 dic (promo de stream «Papá Xokel» con más de 20.000 € en regalos)."
     },
     {
       "handle": "@TemplarExtrem",
       "name": "Templar Extremeño",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Cuenta conservadora-cristiana (~1,3K seguidores). Activa el 19-20 dic con RTs sobre corrupción, inmigración y Negreira, y respuestas sobre historia ibérica."
+      "desc": "Cuenta conservadora-cristiana (~1,3K seguidores). Marcada como INACTIVA: sin publicaciones ni RTs detectables en la ventana 25-28 dic (verificado). Se mantiene en meta.inactive_accounts."
     },
     {
       "handle": "@geoestratego",
       "name": "Pedro Baños",
       "category": "Derecha",
       "color": "#0055cc",
-      "desc": "Analista de geopolítica (~455K seguidores). Actividad moderada: RTs de colaboradores y promoción de sus libros por Navidad (393 likes en su vídeo del 17 dic)."
+      "desc": "Analista de geopolítica (~455K seguidores). Actividad moderada: RTs navideños y vídeo de felicitación de Nochebuena (~1.052 likes); pocos posts originales."
     },
     {
       "handle": "@13mescribano",
       "name": "Luis Escribano",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Crítica sistémica a la partidocracia (~8K seguidores). Muy prolífico el 20 dic: indultos, sanidad andaluza y abusos de poder; engagement moderado."
+      "desc": "Crítica sistémica a la partidocracia (~8K seguidores). Muy activo el 25-27 dic: crítica a Feijóo («¡Váyase a paseo!»), el TC como «tribunal político» y la legitimidad de la Corona."
     },
     {
       "handle": "@VictorLapuente",
       "name": "Víctor Lapuente",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Politólogo (~21K seguidores), Banco de España. Marcado como INACTIVO: sin publicaciones ni RTs detectables en la ventana 15-21 dic. Se mantiene en meta.inactive_accounts."
+      "desc": "Politólogo (~21K seguidores), Banco de España. Marcado como INACTIVO: sin publicaciones ni RTs detectables en la ventana 25-28 dic (verificado). Se mantiene en meta.inactive_accounts."
     },
     {
       "handle": "@EstefMolina_",
       "name": "Estefanía Molina",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Politóloga y columnista (~65K seguidores). Promoción de la cuarta edición de su libro (188 likes) y RTs sobre lotería, apagones y cine de la Guerra Civil."
+      "desc": "Politóloga y columnista (~65K seguidores). Activa el 27 dic: ironía sobre Langley/CIA y RTs sobre Ucrania y el «Madrid de los 8 millones»."
     },
     {
       "handle": "@nicolasdepedro",
       "name": "Nicolás de Pedro",
       "category": "Neutro",
       "color": "#666699",
-      "desc": "Analista de geopolítica (~15K seguidores). Fuerte foco en Rusia: sabotaje del GRU en Serbia, Serbia como «colonia rusa» y moral de las tropas ucranianas."
+      "desc": "Analista de geopolítica (~15K seguidores). Activo el 26-28 dic: Rusia y la OTAN, espacio aéreo finlandés, drones a Cuba y Sheikh Hasina en la frontera de Bangladesh."
     },
     {
       "handle": "@armesillaconde",
       "name": "Santiago Armesilla",
       "category": "Izquierda",
       "color": "#e84700",
-      "desc": "Rector y divulgador (~130K seguidores). «Bien, otro partido a ilegalizar» sobre Agila Extremadura (270 likes, 26,5K views) y 495 likes por la quote sobre los laboristas."
+      "desc": "Rector y divulgador (~130K seguidores). Activo el 26-28 dic: solidaridad con Cuba frente a Trump («ya tiene sus armas de destrucción masiva») y sarcasmo sobre Le Pen."
     },
     {
       "handle": "@Anujbost",
       "name": "Anuj",
       "category": "Izquierda",
       "color": "#e84700",
-      "desc": "Análisis político en directo (~84K seguidores). Hilo crítico sobre la operación de la UDEF en la sede de Vox y 5.025 likes por «Daniel coñete»."
+      "desc": "Análisis político (~84K seguidores). Un hilo del 25 dic sobre IA, creadores de contenido y el valor de lo humano frente al producto final."
     },
     {
       "handle": "@billkilgore_",
       "name": "Kilgore de Lezo",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Humor y fútbol (~287K seguidores). Semana tranquila: su post más visto es la reply sobre el «show de roscón» (395 likes, 11K views)."
+      "desc": "Humor y fútbol (~287K seguidores). Activo el 27 dic: reply «perdón?» en el hilo sobre perros e integración (~2K likes, 42K views)."
     },
     {
       "handle": "@elmundotoday",
       "name": "El Mundo Today",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Medio satírico (~1,42M seguidores). Marcado como INACTIVO: la búsqueda de posts no devuelve resultados en la ventana 15-21 dic. Se mantiene en meta.inactive_accounts."
+      "desc": "Medio satírico (~1,42M seguidores). Sin verificación fresca esta semana (crédito xAI agotado en la última tanda); se mantiene la marca de inactividad del run anterior."
     },
     {
       "handle": "@littleragergirl",
       "name": "Abby",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Cuenta pequeña de streamer (~174 seguidores en el handle exacto). Marcada como INACTIVA: sin actividad detectada en 15-21 dic. Se mantiene en meta.inactive_accounts."
+      "desc": "Cuenta pequeña de streamer (~174 seguidores en el handle exacto). Sin verificación fresca esta semana (crédito xAI agotado); se mantiene la marca de inactividad anterior."
     },
     {
       "handle": "@LaBugsBunnyIA",
       "name": "Fábrica de Memes",
       "category": "Joker 🃏",
       "color": "#996633",
-      "desc": "Fábrica de memes (~40K seguidores). Muy activa a diario: Formosa como «Venezuela chavista», corrupción en San Luis y RTs anti-Kicillof."
+      "desc": "Fábrica de memes (~40K seguidores). Sin verificación fresca esta semana (crédito xAI agotado en la última tanda de actividad)."
     }
   ],
   "virals": [
     {
-      "author": "@FonsiLoaiza",
-      "date": "18 dic 2026",
-      "text": "Directora de Vox que canceló a Lorca por «falta de neutralidad ideológica y no levantar viejas heridas»… y ahora dimite. Su sueldo era de unos 70.000 € públicos.",
-      "engagement": "miles de likes y RTs",
-      "topic": "Cultura de la Cancelación",
-      "link": "https://x.com/FonsiLoaiza/status/2133969737772396817"
-    },
-    {
-      "author": "@profsecundario",
-      "date": "21 dic 2026",
-      "text": "Hilo sobre el indulto al exfiscal general García Ortiz: «el gran chimpún del sanchismo» y crítica a la separación de poderes.",
-      "engagement": "~950 likes · 400+ RTs",
-      "topic": "Sanchismo",
-      "link": "https://x.com/profsecundario/status/2134858700565209569"
-    },
-    {
-      "author": "@m_tere_perez",
-      "date": "19 dic 2026",
-      "text": "«En Alicante las empresas como Desokupa campan a sus anchas intimidando y agrediendo a personas vulnerables. Son grupos parapoliciales fascistas que actúan con total impunidad.»",
-      "engagement": "~577 likes · 471 RTs",
-      "topic": "Okupación",
-      "link": "https://x.com/m_tere_perez/status/2133995748014403746"
+      "author": "@IdiazAyuso",
+      "date": "26 dic 2026",
+      "text": "«Nos lo debemos y os lo debemos a los más jóvenes: dejar atrás la división» — cita del discurso del Rey Felipe VI.",
+      "engagement": "10.255 likes · 1.778 RTs · ~444K views",
+      "topic": "Elecciones",
+      "link": "https://x.com/IdiazAyuso/status/2136197549778469074"
     },
     {
       "author": "@rubnpulido",
-      "date": "18 dic 2026",
-      "text": "Análisis de la «debacle» migratoria de 2026: contratos de emergencia y parches en lugar de control de fronteras, CIE y devoluciones.",
-      "engagement": "cientos de RTs y likes",
+      "date": "27 dic 2026",
+      "text": "«Ceuta: 3.985 menas atendidos con 29 plazas. Canarias: 3.713 menas con 782 plazas. Y la solución es repartir 6.000 por España.»",
+      "engagement": ">2.000 likes · >1.000 RTs",
       "topic": "Inmigración",
-      "link": "https://x.com/rubnpulido/status/2134617697027596315"
+      "link": "https://x.com/rubnpulido/status/2137191336721653772"
     },
     {
-      "author": "@Tagelca",
-      "date": "18 dic 2026",
-      "text": "«La burbuja en la que vive este tío es digna de estudio…» — quote sobre IlloJuan en el campo.",
-      "engagement": "4.745 likes · 182 RTs · 188K views",
-      "topic": "Cultura pop",
-      "link": "https://x.com/Tagelca/status/2133883841626706217"
+      "author": "@CCivicaCatalana",
+      "date": "27 dic 2026",
+      "text": "«Unos okupas ponen el piso en alquiler turístico, Hacienda multa al propietario y le retiene la nómina. Los okupas, socios del club de golf: la España de Sánchez.»",
+      "engagement": "miles de likes y RTs",
+      "topic": "Okupación",
+      "link": "https://x.com/CCivicaCatalana/status/2136590105989296214"
     },
     {
-      "author": "@elxokas",
-      "date": "20 dic 2026",
-      "text": "«Vine al templo. A Riazor. A ver palmar al Real Madrid.» — vídeo desde el estadio del Deportivo.",
-      "engagement": "~14,8K likes · 1,3M views",
-      "topic": "Cultura pop",
-      "link": "https://x.com/elxokas/status/2134740114211225993"
+      "author": "@no_women_rights",
+      "date": "27 dic 2026",
+      "text": "«Un estudio en 9 países encontró que el 68% de las mujeres prostituidas cumplían criterios de trastorno de estrés postraumático, nivel similar al de víctimas de tortura.»",
+      "engagement": "miles de likes · 35K+ views",
+      "topic": "Feminismo",
+      "link": "https://x.com/i/status/2136454628589924713"
+    },
+    {
+      "author": "@AltoConsciente",
+      "date": "27 dic 2026",
+      "text": "Hilo sobre el informe UCO 180/2026: «22 indicios sitúan a Sánchez como beneficiario de la organización criminal que operaba desde Ferraz».",
+      "engagement": "cientos de likes y RTs",
+      "topic": "Sanchismo",
+      "link": "https://x.com/AltoConsciente/status/2136866629615047149"
+    },
+    {
+      "author": "@RamonLopez_G",
+      "date": "26 dic 2026",
+      "text": "«Ocho años insultando a Pedro Sánchez. Ahora piden educación y compostura. Son unos cínicos.»",
+      "engagement": "3.076 likes · 985 RTs",
+      "topic": "Facha",
+      "link": "https://x.com/RamonLopez_G/status/2137164258014109879"
     }
   ]
 }
