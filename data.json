@@ -1,33 +1,28 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T08:15:00+01:00",
+    "generated_at": "2026-12-29T08:05:00+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al pacto de investidura Feijóo Abascal PP Vox investidura Sánchez elecciones generales 29N escaños (desde 2026-12-25) [ok 97]",
-      "debate en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE cloacas comisión (desde 2026-12-25) [ok 96]",
-      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares menas (desde 2026-12-25) [ok 92]",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler precio (desde 2026-12-25) [ok 74]",
-      "debate en X esta semana Desokupa okupación desalojo vecinos propietarios ocupas (desde 2026-12-25) [truncada]",
-      "debate en X esta semana independentismo Cataluña procés Puigdemont presupuestos autodeterminación (desde 2026-12-25) [ok 85]",
-      "debate en X esta semana memoria histórica ley nietos exhumación Franco concordia (desde 2026-12-25) [ok 88]",
-      "debate en X esta semana feminismo abolicionista prostitución Irene Montero ley solo sí es sí (desde 2026-12-25) [ok 72]",
-      "polémica en X esta semana ideología woke corrección política cultura polémica (desde 2026-12-25) [ok 82]",
-      "debate en X esta semana cultura de la cancelación linchamiento digital censura Lorca Valladolid (desde 2026-12-25) [ok 84]",
-      "debate en X esta semana ley trans autodeterminación menores bloqueadores protocolo Madrid (desde 2026-12-25) [ok 83]",
-      "debate en X esta semana despoblación España vaciada Teruel Existe incendios mundo rural (desde 2026-12-25) [ok 62]",
-      "tuiteros llamando fachas a PP Vox esta semana insulto político España campaña (desde 2026-12-25) [title-only]",
-      "debate en X esta semana okupación ilegal viviendas España ocupas desalojo propietarios ley (desde 2026-12-25) [title-only]",
-      "debate en X esta semana facha fascista PP Vox izquierda tuiteros (rephrasing) [title-only]",
-      "polémica en X esta semana ocupación de viviendas propietarios desalojos okupas víctimas allanamiento leyes España (desde 2026-12-25) [ok 82, 3er intento]",
-      "polémica en X esta semana insulto facha fascista PP Vox izquierda tuiteros debate político España (desde 2026-12-25) [ok 76, 2º intento]",
-      "actividad: @profsecundario @dianitanoticias @Tagelca @elxokas (desde 2026-12-25) [truncada; reintento OK]",
-      "actividad: @TemplarExtre @geoestratego @13mescribano @VictorLapuente (desde 2026-12-25) [ok]",
-      "actividad: @EstefMolina_ @nicolasdepedro @armesillaconde @Anujbost (desde 2026-12-25) [ok]",
-      "actividad: @billkilgore_ @elmundotoday @littleragergirl @LaBugsBunnyIA (desde 2026-12-25) [parcial: solo billkilgore_]",
-      "tweets virales de esta semana sobre política España con enlaces y engagement (desde 2026-12-24) [ok]",
-      "actividad: @elmundotoday @littleragergirl @LaBugsBunnyIA (desde 2026-12-25) [spending-limit]"
+      "debate en X esta semana reacciones al mitin de Sanchez Feijoo Abascal campana elecciones generales 29N sondeos escanos Espana (desde 2026-12-26) [spending-limit]",
+      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE Espana (desde 2026-12-26) [spending-limit]",
+      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares Espana (desde 2026-12-26) [spending-limit]",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler Espana (desde 2026-12-26) [spending-limit]"
     ],
-    "stale_topics": [],
+    "stale_topics": [
+      "acampada-sol",
+      "sanchismo",
+      "inmigracion",
+      "okupacion",
+      "independentismo",
+      "memoria",
+      "feminismo",
+      "woke",
+      "cultura-cancelacion",
+      "ley-trans",
+      "elecciones",
+      "espana-vaciada",
+      "facha"
+    ],
     "inactive_accounts": [
       "@dianitanoticias",
       "@VictorLapuente",
@@ -35,9 +30,11 @@
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-21T08:15:00+01:00",
+    "previous_generated_at": "2026-12-28T08:15:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
-    "notes": "Recuperacion tras 3 dias de bloqueo (25, 26 y 27-12, fallback completo): la tanda 1 de 4 x_search devolvio 4/4 analisis completo -> credito xAI activo de nuevo. 13/13 topicos medidos en fresco (okupacion y facha necesitaron 2-3 reformulaciones: primer intento truncado o title-only, nunca se marco stale). El credito se agoto a mitad de la ultima tanda de actividad (3 handles: elmundotoday, littleragergirl, LaBugsBunnyIA -> spending-limit). Esas tres cuentas quedan SIN verificar: se conserva su desc anterior con aviso y meta.inactive_accounts mantiene la marca previa de elmundotoday y littleragergirl (LaBugsBunnyIA no se marca: ausencia de verificacion no es inactividad). Verificadas hoy: dianitanoticias y VictorLapuente sin actividad; TemplarExtrem se anade a inactive_accounts (sin posts ni RTs en 25-28 dic); elxokas con actividad baja (ultimo post 23 dic) pero no inactivo. Snapshot de history.json anadido (13/13 medidos)."
+    "fallback": "full",
+    "blocked_streak_days": 1,
+    "notes": "Fallback completo 29-12-2026: la tanda 1 de 4 x_search devolvio 4/4 personal-team-blocked:spending-limit identico -> credito xAI de cuenta agotado (no es query ni token; no se gasto sonda extra). 0/13 medidos; topics/news/trends/accounts/virals reutilizados verbatim del commit anterior (run operativa del 28-12-2026: el credito murio en la llamada 20, la tanda tail de actividad). meta.inactive_accounts sin tocar (sin verificacion). history.json NO se modifica: sin medicion fresca no se anade snapshot. Ultima run operativa: 28-12-2026. Racha de bloqueo consecutiva: 1 dia (29-12). Recarga en https://grok.com/?_s=usage."
   },
   "topics": [
     {
