@@ -1,17 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T08:05:00+01:00",
+    "generated_at": "2026-12-30T08:07:49+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al mitin de Sanchez Feijoo Abascal campana elecciones generales 29N sondeos escanos Espana (desde 2026-12-26) [spending-limit]",
-      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE Espana (desde 2026-12-26) [spending-limit]",
-      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares Espana (desde 2026-12-26) [spending-limit]",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler Espana (desde 2026-12-26) [spending-limit]"
+      "debate en X esta semana reacciones al mitin de Sánchez Feijóo Abascal campaña elecciones generales 29N sondeos escaños investidura España (desde 2026-12-27)",
+      "debate en X esta semana UCO Cerdán Zapatero sanchismo corrupción PSOE informe 180/2026 España (desde 2026-12-27)",
+      "debate en X esta semana inmigración Ceuta Canarias El Hierro llegadas irregulares MENAS España (desde 2026-12-27)",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler España (desde 2026-12-27) [spending-limit]"
     ],
     "stale_topics": [
       "acampada-sol",
-      "sanchismo",
-      "inmigracion",
       "okupacion",
       "independentismo",
       "memoria",
@@ -19,7 +17,6 @@
       "woke",
       "cultura-cancelacion",
       "ley-trans",
-      "elecciones",
       "espana-vaciada",
       "facha"
     ],
@@ -30,11 +27,9 @@
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-28T08:15:00+01:00",
+    "previous_generated_at": "2026-12-29T08:05:00+01:00",
     "previous_source": "cron 09f22b3f6f78",
-    "fallback": "full",
-    "blocked_streak_days": 1,
-    "notes": "Fallback completo 29-12-2026: la tanda 1 de 4 x_search devolvio 4/4 personal-team-blocked:spending-limit identico -> credito xAI de cuenta agotado (no es query ni token; no se gasto sonda extra). 0/13 medidos; topics/news/trends/accounts/virals reutilizados verbatim del commit anterior (run operativa del 28-12-2026: el credito murio en la llamada 20, la tanda tail de actividad). meta.inactive_accounts sin tocar (sin verificacion). history.json NO se modifica: sin medicion fresca no se anade snapshot. Ultima run operativa: 28-12-2026. Racha de bloqueo consecutiva: 1 dia (29-12). Recarga en https://grok.com/?_s=usage."
+    "notes": "Run parcial 30-12-2026: tras el fallback completo de ayer (29-12), la tanda 1 de 4 x_search devolvió 3 análisis completos (elecciones, sanchismo, inmigracion) y la 4ª llamada murió con personal-team-blocked:spending-limit -> ventana de crédito de 3 llamadas. No se gastó sonda extra (el error idéntico confirma crédito de cuenta). 3/13 medidos frescos; los otros 10 reutilizan los valores del commit anterior (run operativa del 28-12) y van en stale_topics. news[] y trends[] rehechos con las 3 búsquedas frescas; los temas no medidos van marcados stable 0% 'sin medición fresca'. accounts[] y virals[] se arrastran verbatim del 28-12 (no se pudieron ejecutar las tandas de actividad ni de virales) y meta.inactive_accounts queda exactamente como estaba: sin verificación no hay evidencia ni de actividad ni de inactividad. Snapshot de history.json añadido (run parcial con 3 mediciones reales). Recarga en https://grok.com/?_s=usage."
   },
   "topics": [
     {
@@ -69,23 +64,23 @@
       "icon": "👑",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 96,
+      "intensity": 95,
       "momentum": 92,
       "momentumDir": "right",
-      "summary": "El informe UCO 180/2026, remitido al juez Pedraz, atribuye a Sánchez un «papel relevante y de responsabilidad» en la presunta trama de cloacas de Cerdán, Leire Díez y Pérez Dolset. Circulan los 22 indicios —capturas de Signal borradas, «el one», comité de crisis— y se apunta a las declaraciones de enero: si los investigados declaran, la causa podría elevarse al Supremo (Sánchez aún no está imputado). En paralelo, la empresa de Susana Sumelzo y el indulto de Zapatero alimentan el relato de corrupción estructural.",
-      "quote": "«La UCO describe 22 indicios y el PSOE responde hablando de una noticia falsa; enero decide si la causa contra Sánchez acaba en el Supremo» — resumen viral de @natadevesa.",
+      "summary": "El informe de la UCO con «22 secuencias de hechos» sigue siendo el motor del debate: sitúa a Sánchez como beneficiario de la organización y señala reuniones en Moncloa y Ferraz. El juez Pedraz cita en enero a Cerdán, Leire Díez y Pérez Dolset, y Bolaños suspende el acceso al expediente del indulto de Zapatero a un perito vinculado a Cerdán. La inocentada del Día de los Santos Inocentes («confesión total» de Sánchez) se coló como si fuera real.",
+      "quote": "«El informe UCO señala a Sánchez como beneficiario de la actividad de la organización y con participación activa en la toma de decisiones» — el párrafo que X replica desde el 28 de diciembre.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto: el tema con más engagement de la semana"
+          "Muy alto"
         ],
         [
           "Sentimiento",
-          "Crítico mayoritario; casi sin defensa visible en los top"
+          "Crítico casi unánime; defensas escasas"
         ],
         [
           "Impulsado por",
-          "Informe UCO 180/2026, @AltoConsciente, @natadevesa, @jusapolmadrid"
+          "Informe UCO, citaciones de Pedraz para enero y el indulto de Zapatero"
         ]
       ]
     },
@@ -98,20 +93,20 @@
       "intensity": 92,
       "momentum": 88,
       "momentumDir": "right",
-      "summary": "El hilo de @rubnpulido sobre el colapso de plazas de MENAS estalla: 3.985 menores atendidos en Ceuta con 29 plazas y 3.713 en Canarias con 782. Se citan 198 expedientes de retorno enviados a Marruecos sin respuesta (0 retornos) y el plan de repartir ~6.000 por toda España. En paralelo, el reportaje de elDiario.es sobre El Hierro contra el expresidente de la cofradía de pescadores se lee como ataque ad hominem y reaviva la disputa sobre el «bulo de la invasión»; El Faro de Ceuta alimenta el relato de inseguridad y casas patera.",
-      "quote": "«Ceuta: 3.985 menas y 29 plazas. Canarias: 3.713 menas y 782 plazas. Y llaman desamparo a esto» — vídeo viral de @rubnpulido.",
+      "summary": "El reparto de los ~6.000 MENAS sigue siendo el eje (Ceuta: 3.985 menores con 29 plazas; Canarias: 3.713 con 782) tras 53.115 llegadas irregulares en 2026, un 47,8% más, con El Hierro en emergencia social. A ello se suma el aval del Tribunal de Estrasburgo a cerrar fronteras reconociendo el uso de la inmigración como arma de presión. De los 198 expedientes enviados a Marruecos no llegó ninguna respuesta.",
+      "quote": "«Repartir no es resolver. Es extender el colapso» — @rubnpulido, en el hilo que acumula miles de likes y RTs.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto: cifras de MENAS y acogida en el foco diario"
+          "Muy alto"
         ],
         [
           "Sentimiento",
-          "Muy crítico: colapso, efecto llamada y falta de retornos"
+          "Crítico con el reparto y el «efecto llamada»"
         ],
         [
           "Impulsado por",
-          "@rubnpulido, @ElFarodeCeuta y el contraataque de @eldiarioes"
+          "Hilo de @rubnpulido, emergencia en El Hierro y fallo de Estrasburgo"
         ]
       ]
     },
@@ -303,23 +298,23 @@
       "icon": "🗳️",
       "tag": "🔥 Tendencia alta",
       "tagClass": "tag-hot",
-      "intensity": 97,
-      "momentum": 81,
+      "intensity": 96,
+      "momentum": 82,
       "momentumDir": "right",
-      "summary": "El Rey abre la ronda de consultas el 28 y 29 de diciembre y Feijóo apunta a una investidura en la semana del 11 de enero. PP, Vox y UPN suman ~186 escaños, pero Abascal enfría las prisas: apoyará «si el pacto es profundo y de cambio real» y aún no decide si entra en el Consejo de Ministros o apoya desde fuera. Vox exige Interior, Exteriores y Migraciones para derogar «leyes sanchistas» y aplicar la remigración; el PP se impacienta porque quiere atar hasta cinco Presupuestos. Sánchez sigue en funciones.",
-      "quote": "«Vox tiene la llave y el PP espera en la puerta: si el pacto es solo para cubrir el expediente, Abascal no entrará» — hilo con encuestas sobre Gobierno o apoyo externo.",
+      "summary": "La investidura de Feijóo queda fijada para el 12 y 13 de enero por la presidenta del Congreso, con PP y Vox sumando en torno a 186 escaños. Abascal confirmó ante el Rey el sí de Vox «bajo cualquier circunstancia» mientras sigue en el aire su entrada en el Gobierno. El foco en X pasa de los mitines al precio del pacto y a los plazos de la investidura.",
+      "quote": "«Voy a votar a favor de la investidura de Feijóo aunque me lance adoquines a la cabeza» — Santiago Abascal, entre el sí garantizado y la duda de entrar en el Ejecutivo.",
       "details": [
         [
           "Volumen en X",
-          "Muy alto: ronda del Rey y precio del pacto abierto"
+          "Muy alto"
         ],
         [
           "Sentimiento",
-          "Expectativa de cambio; fricción PP-Vox por ministerios y plazos"
+          "Celebración en la derecha, escepticismo en la izquierda"
         ],
         [
           "Impulsado por",
-          "@TribunaLibreES, @MarsElectrik, @mundiario, cuentas de Vox y PP"
+          "Investidura del 12-13 de enero y el vídeo de los «adoquines» de Abascal"
         ]
       ]
     },
@@ -378,21 +373,10 @@
   ],
   "news": [
     {
-      "title": "El informe UCO 180/2026 atribuye a Sánchez un «papel relevante» en la trama Cerdán",
-      "date": "26 dic 2026",
-      "summary": "La UCO remite al juez Pedraz 22 indicios sobre la supuesta organización criminal de Ferraz: reuniones con Cerdán, Leire Díez y Pérez Dolset, «el one» en comunicaciones interceptadas y capturas de Signal borradas. Las declaraciones de los investigados están fijadas para enero, y de ellas depende elevar la causa contra Sánchez al Supremo (no está imputado).",
-      "source": "UCO / Audiencia Nacional / X",
-      "tags": [
-        "Sanchismo",
-        "Corrupción",
-        "UCO"
-      ]
-    },
-    {
-      "title": "El Rey abre la ronda de consultas el 28 y 29 de diciembre",
-      "date": "28 dic 2026",
-      "summary": "Felipe VI consulta a los grupos tras el 29N con el PP de Feijóo como líder y un bloque de 186 escaños con Vox y UPN. Feijóo busca la investidura en la semana del 11 de enero, antes del Consejo Europeo, y atar hasta cinco Presupuestos; Vox aún debate gobierno de coalición o apoyo externo.",
-      "source": "Casa del Rey / Tribuna Libre / X",
+      "title": "Feijóo fija su investidura para el 12 y 13 de enero con el sí de Abascal «bajo cualquier circunstancia»",
+      "date": "29 dic 2026",
+      "summary": "La presidenta del Congreso, Cayetana Álvarez de Toledo, fija el debate de investidura para el 12-13 de enero, después de que Felipe VI propusiera a Feijóo tras la ronda de consultas. Abascal ratificó ante el Rey el apoyo de Vox y admitió que su entrada en el Gobierno «está en duda»; Feijóo le da unos quince días para decidir. PP y Vox suman en torno a 186 escaños y Vox impugnó sin éxito los resultados de Melilla.",
+      "source": "Congreso / Casa del Rey / X",
       "tags": [
         "Elecciones",
         "Investidura",
@@ -401,89 +385,100 @@
       ]
     },
     {
-      "title": "Vox exige Interior, Exteriores y Migraciones para «derogar las leyes sanchistas»",
-      "date": "27 dic 2026",
-      "summary": "Abascal condiciona el apoyo a que el pacto sea «profundo y de cambio real» y avisa de que si solo sirve para cubrir el expediente de la investidura, no entrará. Sus votantes advierten de que aceptar ministerios menores y anunciar «remigración» forman parte del precio. El PP acusa a Vox de alargar plazos más allá de Reyes.",
-      "source": "X / @The_Heronation / Mundiario",
+      "title": "Abascal: «Voy a votar a favor de la investidura de Feijóo aunque me lance adoquines a la cabeza»",
+      "date": "29 dic 2026",
+      "summary": "La frase de Abascal a la salida de la Zarzuela se convierte en el meme de la semana en X: vídeos, citas y respuestas que mezclan el sí a la investidura con la sospecha de que Vox quedará fuera del Ejecutivo. La izquierda la usa para burlarse del «matrimonio de conveniencia» PP-Vox y la derecha para exigir que el pacto sea «profundo y de cambio real».",
+      "source": "X / @TateJBarcelo / medios",
       "tags": [
         "Elecciones",
-        "PP",
         "Vox",
-        "Pacto"
+        "Abascal",
+        "Investidura"
       ]
     },
     {
-      "title": "@rubnpulido destapa el colapso de plazas de MENAS: 3.985 en Ceuta con 29 plazas",
+      "title": "El informe UCO con «22 secuencias de hechos» y las citaciones de enero sitúan el cerco sobre Cerdán",
+      "date": "28 dic 2026",
+      "summary": "La UCO detalla una trama para desacreditar investigadores y obstaculizar causas (Koldo-Ábalos, Begoña Gómez) con Sánchez como «beneficiario» y participación activa en las decisiones, según los posts que circulan. El juez Santiago Pedraz cita a Cerdán, Leire Díez y Pérez Dolset en enero de 2027; Anticorrupción decidirá después si eleva la causa al Supremo. Sánchez no está imputado.",
+      "source": "UCO / Audiencia Nacional / X",
+      "tags": [
+        "Sanchismo",
+        "UCO",
+        "Corrupción"
+      ]
+    },
+    {
+      "title": "Bolaños suspende el acceso al expediente del indulto de Zapatero a un perito vinculado a Cerdán",
+      "date": "28 dic 2026",
+      "summary": "Justicia bloquea el acceso al expediente del indulto que Zapatero concedió a un técnico relacionado con Santos Cerdán, según denuncian en X cuentas críticas que lo leen como opacidad y protección del entorno sanchista. El caso se suma a la lista de frentes judiciales que el PSOE afronta en 2027.",
+      "source": "X / @pabloharour / El Debate",
+      "tags": [
+        "Sanchismo",
+        "Zapatero",
+        "Indulto"
+      ]
+    },
+    {
+      "title": "Ceuta: 3.985 MENAS para 29 plazas y 198 expedientes a Marruecos sin una sola respuesta",
       "date": "27 dic 2026",
-      "summary": "El vídeo del analista supera 2.000 likes y 1.000 reposts: Canarias tiene 3.713 menores con 782 plazas, de 198 expedientes de retorno a Marruecos no hubo respuesta «y el plan del Gobierno es repartir 6.000 por España». En paralelo, el reportaje de elDiario.es contra el expresidente de la cofradía de El Hierro se lee como ataque ad hominem al debate «invasión». El Faro de Ceuta cubre casas patera e inseguridad.",
-      "source": "X / @rubnpulido / @ElFarodeCeuta / elDiario.es",
+      "summary": "El hilo de @rubnpulido sobre la saturación de Ceuta y Canarias (3.713 menores con 782 plazas) vuelve a ser el post de referencia del debate migratorio, con más de 2.000 likes y 1.000 reposts. En paralelo circulan el balance de 53.115 llegadas irregulares en 2026 (+47,8%), la emergencia de El Hierro y el fallo de Estrasburgo que avala cerrar fronteras ante el uso de la inmigración como arma.",
+      "source": "X / @rubnpulido / Radio Libertad",
       "tags": [
         "Inmigración",
         "MENAS",
         "Ceuta",
         "Canarias"
       ]
-    },
-    {
-      "title": "Valladolid propone un homenaje «despolitizado» a la Generación del 27 y se reabre la guerra por Lorca",
-      "date": "20 dic 2026",
-      "summary": "El Ayuntamiento plantea actividades sin contexto histórico; el País y asociaciones recuerdan que buena parte del 27 fue represaliada, exiliada o fusilada. Se denuncian vetos a obras sobre Lorca y Aldecoa y la derecha acusa a la izquierda de apropiarse de su figura. Con la derogación de la Ley de Memoria anunciada, fosas, Cuelgamuros y la Fundación Franco vuelven al foco.",
-      "source": "El País / Público / X",
-      "tags": [
-        "Cultura de la Cancelación",
-        "Memoria Histórica",
-        "Lorca"
-      ]
     }
   ],
   "trends": [
     {
-      "name": "Elecciones / investidura PP-Vox",
+      "name": "Elecciones / investidura del 12-13 de enero",
       "change": "up",
-      "pct": "+18%",
-      "detail": "Ronda del Rey el 28-29 dic y precio del pacto de investidura aún abierto."
+      "pct": "+12%",
+      "detail": "Fecha de investidura fijada y sí de Abascal «bajo cualquier circunstancia»."
     },
     {
-      "name": "Sanchismo / informe UCO Cerdán",
+      "name": "Sanchismo / informe UCO y citaciones de enero",
       "change": "up",
-      "pct": "+14%",
-      "detail": "Informe 180/2026 con 22 indicios y declaraciones previstas para enero."
+      "pct": "+9%",
+      "detail": "Pedraz cita a Cerdán, Díez y Dolset; suspensión del expediente del indulto de Zapatero."
     },
     {
       "name": "Inmigración / MENAS Ceuta y Canarias",
       "change": "up",
-      "pct": "+12%",
-      "detail": "Hilo viral de @rubnpulido: 3.985 menores en Ceuta con 29 plazas."
+      "pct": "+10%",
+      "detail": "Hilo de @rubnpulido (3.985 MENAS, 29 plazas) sigue liderando el debate."
     },
     {
-      "name": "Okupación / desalojo exprés",
+      "name": "Inmigración / Estrasburgo y El Hierro",
       "change": "up",
-      "pct": "+9%",
-      "detail": "Caso viral de @CCivicaCatalana y expectativa de reforma de 48 horas."
-    },
-    {
-      "name": "Memoria Histórica / Ley de Concordia",
-      "change": "up",
-      "pct": "+8%",
-      "detail": "Anuncio de derogación de la Memoria Democrática y respuesta del relator de la ONU."
-    },
-    {
-      "name": "Woke / Harry Potter y fraude académico",
-      "change": "up",
-      "pct": "+6%",
-      "detail": "Casting de Snape en HBO y 13.555 papers fraudulentos detectados por IA."
+      "pct": "+7%",
+      "detail": "Aval del TEDH a cerrar fronteras y balance de 53.115 llegadas (+47,8%)."
     },
     {
       "name": "Acampada de Sol",
-      "change": "down",
-      "pct": "-7%",
-      "detail": "El foco se desplaza a la investidura; queda el ajuste de cuentas intraizquierda."
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy: el crédito xAI se agotó en la cuarta llamada."
     },
     {
-      "name": "España vaciada",
-      "change": "down",
-      "pct": "-4%",
-      "detail": "La cifra de 302.131 ha quemadas sigue circulando sin pico nuevo."
+      "name": "Okupación / desalojo exprés",
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy (crédito agotado); se conserva el valor del 28-12."
+    },
+    {
+      "name": "Ley Trans / protocolo Madrid",
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy (crédito agotado); se conserva el valor del 28-12."
+    },
+    {
+      "name": "Cultura de la Cancelación",
+      "change": "stable",
+      "pct": "0%",
+      "detail": "Sin medición fresca hoy (crédito agotado); se conserva el valor del 28-12."
     }
   ],
   "accounts": [
