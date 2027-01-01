@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T08:01:35+01:00",
+    "generated_at": "2027-01-01T08:01:22+01:00",
     "source": "cron 09f22b3f6f78",
     "queries": [
-      "debate en X esta semana reacciones al mitin de Sanchez Feijoo Abascal campana elecciones generales 29N sondeos escanos investidura Espana (desde 2026-12-28) [spending-limit]",
-      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE informe 180/2026 Espana (desde 2026-12-28) [spending-limit]",
-      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares MENAS Espana (desde 2026-12-28) [spending-limit]",
-      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler Espana (desde 2026-12-28) [spending-limit]"
+      "debate en X esta semana reacciones al mitin de Sanchez Feijoo Abascal campana elecciones generales 29N sondeos escanos Espana (desde 2026-12-29) [spending-limit]",
+      "debate en X esta semana UCO Cerdan Zapatero sanchismo corrupcion PSOE Espana (desde 2026-12-29) [spending-limit]",
+      "debate en X esta semana inmigracion Ceuta Canarias El Hierro llegadas irregulares Espana (desde 2026-12-29) [spending-limit]",
+      "debate en X esta semana Sindicato de Inquilinas acampada Puerta del Sol vivienda alquiler Espana (desde 2026-12-29) [spending-limit]"
     ],
     "stale_topics": [
       "acampada-sol",
@@ -30,11 +30,11 @@
       "@elmundotoday",
       "@littleragergirl"
     ],
-    "previous_generated_at": "2026-12-30T08:07:49+01:00",
+    "previous_generated_at": "2026-12-31T08:01:35+01:00",
     "previous_source": "cron 09f22b3f6f78",
     "fallback": "full",
-    "blocked_streak_days": 1,
-    "notes": "Fallback completo 31-12-2026: la tanda 1 de 4 x_search devolvio 4/4 identicos personal-team-blocked:spending-limit (credito xAI agotado; el credito ya murio en la 4a llamada del run parcial de ayer 30-12, que midio 3/13). 0/13 medidos hoy: topics, news, trends, accounts y virals se reutilizan verbatim del commit anterior (run del 30-12, que a su vez arrastro 10 topicos del 28-12). meta.inactive_accounts queda exactamente como estaba: sin verificacion no hay evidencia ni de actividad ni de inactividad. NO se anade snapshot a history.json (un punto sin medicion real falsea el grafico de evolucion). Recarga en https://grok.com/?_s=usage."
+    "blocked_streak_days": 2,
+    "notes": "Fallback completo 01-01-2027: la tanda 1 de 4 x_search devolvio 4/4 identicos personal-team-blocked:spending-limit (credito xAI agotado desde el 31-12; segundo dia consecutivo de bloqueo). 0/13 medidos hoy: topics, news, trends, accounts y virals se reutilizan verbatim del commit anterior (datos del run del 30-12, que a su vez arrastro 10 topicos del 28-12). meta.inactive_accounts queda exactamente como estaba: sin verificacion no hay evidencia ni de actividad ni de inactividad. NO se anade snapshot a history.json (un punto sin medicion real falsea el grafico de evolucion). Recarga en https://grok.com/?_s=usage."
   },
   "topics": [
     {
