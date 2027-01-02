@@ -28,6 +28,7 @@ AUTORES_POR_TEMA = 8  # autores destacados guardados por tema
 DIRECTORIO = 24       # cuentas en el directorio global
 
 TEMAS = {
+    "acampada-sol": "acampada Sol vivienda",
     "sanchismo": "sanchismo",
     "inmigracion": "inmigración España",
     "okupacion": "okupación",
@@ -259,6 +260,14 @@ def main():
     print("\nTop cuentas:")
     for a in directorio[:10]:
         print(f"  {a['handle']:36s} {a['posts']:3d} posts | eng {a['engagement']:6d} | temas {len(a['temas'])}")
+
+    # Índice abierto + historial, páginas de tema y boletín. Un fallo aquí no
+    # debe tumbar la medición de Bluesky, que ya está guardada.
+    for modulo in ("medir_abierto", "derivados"):
+        try:
+            __import__(modulo).main()
+        except Exception as exc:
+            print(f"! {modulo}: {type(exc).__name__}: {exc}")
 
 
 if __name__ == "__main__":

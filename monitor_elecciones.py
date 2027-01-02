@@ -41,7 +41,7 @@ FUENTES = [
 CLAVES = [
     "eleccion", "electoral", "29-n", "29n", "generales", "campana", "candidat",
     "urnas", "encuesta", "debate", "mitin", "votar", "voto", "escanos", "escano",
-    "congreso", "senado", "investidura", "disoluc", "boe", "junta electoral",
+    "congreso", "senado", "investidura", "gobierno", "disoluc", "boe", "junta electoral",
     "sanchez", "feijoo", "abascal", "puigdemont", "yolanda diaz", "ayuso",
     "psoe", "pp", "vox", "sumar", "podemos", "junts", "erc", "bildu",
 ]
@@ -61,6 +61,8 @@ HITOS = [
      "detalle": "Votacion en toda Espana."},
     {"fecha": "2026-12-24", "titulo": "Constitucion de las Cortes",
      "detalle": "Plazo maximo de 25 dias tras los comicios."},
+    {"fecha": "2027-01-12", "titulo": "Debate de investidura (12 y 13 de enero)",
+     "detalle": "Convocado por la presidenta del Congreso para el candidato Alberto Nunez Feijoo."},
 ]
 
 # Tweets destacados: se curan a mano. Un id por linea; el texto real se trae

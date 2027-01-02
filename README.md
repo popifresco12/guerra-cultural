@@ -39,8 +39,19 @@ Los datos se actualizan **automáticamente cada día a las 08:00** mediante un c
 ```
 ├── index.html      # Dashboard completo
 ├── data.json       # Datos actuales (13 temas, noticias, cuentas, virales)
-├── history.json    # Historial para la evolución semanal
+├── history.json    # Últimos 12 snapshots de X
+├── bluesky_monitor.py   # Mide Bluesky y, al terminar, lanza los dos siguientes
+├── medir_abierto.py     # abierto.json: índice con Bluesky + prensa, sin claves
+├── derivados.py         # Historial completo, frescura, noticias, boletín, RSS, páginas de tema y sitemap
+├── resultados.json      # Resultado del 29-N (a mano)
+├── gc.js / gc.css       # Evolución, semana y páginas de tema
 ```
+
+## Publicación diaria
+
+`bluesky_monitor.py` deja preparados (`git add`) los ficheros que generan `medir_abierto.py` y `derivados.py`.
+El commit diario debe incluirlos: usar `git commit` sin lista de rutas, o `git add -A` antes.
+`py -3 derivados.py --git` reconstruye todo el historial desde git.
 
 ## Desarrollo
 
