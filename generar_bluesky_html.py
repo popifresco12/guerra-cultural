@@ -20,6 +20,7 @@ SALIDA = os.path.join(AQUI, "bluesky.html")
 
 # id del tema -> nombre y emoji, identicos a los del dashboard de X
 TEMAS_UI = {
+    "acampada-sol": ("Acampada de Sol", "\u26FA"),
     "sanchismo": ("Sanchismo", "\U0001F451"),
     "inmigracion": ("Inmigración", "\U0001F6A7"),
     "okupacion": ("Okupación", "\U0001F3E0"),
@@ -145,9 +146,8 @@ def main():
         )
 
     aviso_hist = (
-        f'<p class="gc-aviso">La serie temporal empieza hoy: llevamos <b>{dias}</b> '
-        f'{"día" if dias == 1 else "días"}</b> de datos. Cada día a las 08:45 se añade un punto, '
-        f'así que en una semana ya se podrá dibujar la evolución como en el dashboard de X.</p>'
+        f'<p class="gc-aviso">Llevamos <b>{dias}</b> {"día" if dias == 1 else "días"} de datos. '
+        'La curva de cada tema está en <a href="evolucion.html?fuente=bluesky">Evolución</a>.</p>'
     )
 
     etiquetas = json.dumps([TEMAS_UI.get(r.get("id"), (r.get("id"), ""))[0].split(" /")[0] for r in ranking], ensure_ascii=False)
@@ -212,7 +212,7 @@ def main():
 {nav}
 <div class="gc-wrap">
   <h1 style="margin:.2rem 0 .1rem">\U0001F98B Termómetro de la Guerra Cultural</h1>
-  <p style="opacity:.7;font-size:.9rem;margin:0 0 1rem">Análisis de la conversación en Bluesky · Enfoque: España · Mismos 12 temas que el dashboard de X</p>
+  <p style="opacity:.7;font-size:.9rem;margin:0 0 1rem">Análisis de la conversación en Bluesky · Enfoque: España · Mismos temas que el dashboard de X</p>
   <p class="gc-aviso" style="margin-bottom:1rem">\u26A0\uFE0F Los volúmenes de Bluesky y de X <b>no se suman</b>: son poblaciones distintas. Lo que se compara son las posiciones relativas de cada tema dentro de cada plataforma.</p>
 
   <div class="gc-kpis">
@@ -242,7 +242,7 @@ def main():
   <hr style="margin:2rem 0 1rem;opacity:.2">
   <p style="font-size:.74rem;opacity:.6">Datos: {esc(meta.get('fuente',''))} · Actualizado: {esc(meta.get('generated_at',''))} · {esc(meta.get('nota',''))}</p>
 </div>
-<script src="chart.js"></script>
+<script src="vendor/chart.umd.min.js"></script>
 <script>
   (function () {{
     const ctx = document.getElementById('gcChart');

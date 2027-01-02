@@ -7,6 +7,7 @@
 <meta name="description" content="Intensidad y evolución semanal del debate cultural y político en España: Sanchismo, inmigración, okupación, ley trans y más. Datos abiertos, actualizados por tema.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://guerracultural.es/">
+<link rel="alternate" type="application/rss+xml" title="Resumen semanal" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Termómetro de la Guerra Cultural — España">
 <meta property="og:description" content="Intensidad y evolución semanal del debate cultural y político en España, por temas y con datos abiertos.">
@@ -270,9 +271,12 @@
 </style>
 <nav class="gc-nav">
   <a class="aqui" href="index.html">📊 Dashboard X</a>
-  <a href="elecciones.html">🗳️ Elecciones 29-N</a>
+  <a href="elecciones.html">🗳️ Elecciones</a>
   <a href="bluesky.html">🦋 Dashboard Bluesky</a>
   <a href="comparativa.html">⚖️ Comparativa X vs Bluesky</a>
+  <a href="evolucion.html">📈 Evolución</a>
+  <a href="semana.html">🗓️ Semana</a>
+  <a href="metodologia.html">Cómo se mide</a>
 </nav>
 <div id="metaBanner" style="display:none;max-width:1400px;margin:0 auto 1rem;background:rgba(255,149,0,0.12);border:1px solid #ff9500;border-radius:8px;padding:0.6rem 1rem;font-size:0.8rem;color:#ff9500"></div>
 <div class="header">
@@ -359,6 +363,10 @@ function fmtRelTime(isoStr) {
 }
 
 // --- DATA (loaded from data.json; render happens in renderAll()) ---
+let frescura = {}, abierto = { temas: {} }, hoyDatos = '';
+const opcional = (f, d) => fetch(f, { cache: 'no-store' }).then(r => r.ok ? r.json() : d).catch(() => d);
+const diaCorto = iso => new Date(iso.slice(0, 10) + 'T12:00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'short' });
+const atrasado = t => !!(frescura[t.id] && frescura[t.id] < hoyDatos);
 let topics = [], news = [], accounts = [], trends = [], virals = [];
 
 // --- HISTORY (server-side history.json first, localStorage fallback) ---
@@ -398,7 +406,7 @@ function renderMeta(meta) {
   }
   if (banner && meta.stale_topics && meta.stale_topics.length) {
     banner.style.display = 'block';
-    banner.textContent = '⚠️ ' + meta.stale_topics.length + ' tópico(s) sin datos frescos en esta actualización — se muestra el valor anterior: ' + meta.stale_topics.join(', ');
+    banner.textContent = '⚠️ ' + meta.stale_topics.length + ' de ' + topics.length + ' temas sin medir hoy en X. Cada tarjeta indica el día de su dato; el índice abierto sí se actualiza a diario.';
   }
 }
 
@@ -408,6 +416,8 @@ function renderMeta(meta) {
     const res = await fetch('data.json', { cache: 'no-store' });
     const d = await res.json();
     topics = d.topics; news = d.news; accounts = d.accounts; trends = d.trends; virals = d.virals;
+    hoyDatos = ((d.meta || {}).generated_at || '').slice(0, 10);
+    [frescura, abierto] = await Promise.all([opcional('frescura.json', {}), opcional('abierto.json', { temas: {} })]);
     renderMeta(d.meta);
     renderAll();
   } catch(e) {
@@ -458,10 +468,11 @@ function renderAll() {
     grid.innerHTML += `
       <div class="card">
         <div class="card-header">
-          <div class="card-title">${t.icon} ${t.name}</div>
+          <div class="card-title">${t.icon} <a href="temas/${t.id}.html" style="color:inherit">${t.name}</a></div>
           <span class="card-tag ${t.tagClass}">${t.tag}</span>
         </div>
         <div class="card-body">
+          <p style="font-size:0.78rem;color:${atrasado(t) ? 'var(--accent-orange)' : 'var(--muted)'}">X: ${t.intensity}/100${frescura[t.id] ? ' · dato del ' + diaCorto(frescura[t.id]) : ''}${(abierto.temas[t.id] || {}).indice != null ? ` · <a href="metodologia.html" style="color:inherit">Índice abierto</a>: ${abierto.temas[t.id].indice}/100 (${diaCorto(abierto.generado)})` : ''}</p>
           <p>${t.summary}</p>
           <div class="quote">${t.quote}</div>
           <div class="stats-row">
@@ -501,13 +512,13 @@ function renderAll() {
   new Chart(document.getElementById('intensityChart'), {
     type: 'bar',
     data: {
-      labels: topics.map(t => t.name),
+      labels: topics.map(t => t.name + (atrasado(t) ? ' (' + diaCorto(frescura[t.id]) + ')' : '')),
       datasets: [{
         label: 'Intensidad del debate (0-100)',
         data: topics.map(t => t.intensity),
         backgroundColor: topics.map(t =>
           t.intensity >= 80 ? '#ff4560' : t.intensity >= 65 ? '#ff9500' : t.intensity >= 50 ? '#a855f7' : '#45d480'
-        ),
+        ).map((c, i) => atrasado(topics[i]) ? c + '77' : c),
         borderRadius: 4,
       }]
     },
